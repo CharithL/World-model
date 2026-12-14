@@ -1,0 +1,26 @@
+                extra  recovered  joint
+seed condition                         
+1    missing       96         95     94
+     normal         0          0      0
+2    missing       95         93     93
+     normal         0          0      0
+            recovered      joint      pair_mae                zero_mae              
+                 mean sum   mean sum      mean       sum          mean           sum
+has_parents                                                                         
+0.0             0.950  19  0.950  19  0.008144  0.162875  2.306192e-17  4.612383e-16
+1.0             0.925  74  0.925  74  0.022396  1.791709  1.837439e-01  1.469951e+01
+                    seed  true_count  found  exact  fraction   gain1   gain4   gain8
+condition method                                                                    
+distinct  full      49.5         2.5    2.5    1.0    1.0000  0.2036  0.0838  0.0386
+          no_motor  49.5         2.5    6.5    0.0    0.9875  0.2713  0.0830  0.0310
+          shuffle   49.5         2.5    0.0    0.0    0.0000  0.0000  0.0000  0.0000
+same      full      49.5         2.5    2.5    1.0    0.5108  0.2193  0.0571  0.0097
+weak      full      49.5         2.5    0.0    0.0    0.0000  0.0000  0.0000  0.0000
+white     full      49.5         2.5    0.0    0.0    0.0000  0.0000  0.0000  0.0000
+true_count
+1    1.000000
+2    0.600000
+3    0.373333
+4    0.070000
+Name: fraction, dtype: float64
+total recovered same 90.0

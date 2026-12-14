@@ -1,0 +1,40 @@
+import pandas as pd,numpy as np,matplotlib.pyplot as plt
+e=pd.read_csv('evaluation.csv');p=pd.read_csv('probes.csv');a=pd.read_csv('initial.csv')
+assert len(e)==24*16*13 and len(p)==len(a)==384
+assert np.allclose(p.error,a.error)
+d=e.query('task==5').groupby(['arm','test','seed']).mean().sort_index()
+assert np.allclose(d.loc[1,0].life,d.loc[1,5].life)
+assert np.allclose(d.loc[0,0].life*0+1,d.loc[0,6].accuracy)
+x=p.groupby(['arm','seed']).mean();y=a.groupby(['arm','seed']).mean()
+s=pd.read_csv('matched.csv').groupby(['condition','seed']).mean()
+rng=np.random.default_rng(952);idx=rng.integers(24,size=(20000,24));rows=[]
+def ci(name,v):
+ v=np.asarray(v);assert v.shape==(24,) and np.isfinite(v).all()
+ rows.append([name,v.mean(),*np.percentile(v[idx].mean(1),[2.5,97.5]),(v>0).sum()])
+z=x.loc[0];u=d.loc[0,0]
+ci('primary Brier improvement',z.baseline-z.hidden)
+ci('hidden improvement over ancestors',y.loc[0].hidden-z.hidden)
+ci('hidden improvement over disagreement',z.disagreement-z.hidden)
+ci('added to disagreement',z.disagreement-z.both)
+ci('access vs motor-only life',u.life-d.loc[1,0].life)
+for j in range(1,8):ci('life over test '+str(j),u.life-d.loc[0,j].life)
+for j in ['single','common','opposite']:ci(j+' vs intact' if j!='opposite' else 'opposite vs agree',u[j]-(u.intact if j!='opposite' else u.agree))
+ci('matched swap',s.loc[0].energy);ci('also match disagreement',s.loc[1].energy)
+ci('gain over ancestors swap effect',z.energy_gain-y.loc[0].energy_gain)
+v=pd.DataFrame(rows,columns='contrast mean lo95 hi95 positive'.split());v.to_csv('intervals.csv',index=False)
+print(v.round(5).to_string());print(s.groupby(level=0).mean())
+print(e.query('arm==0 and test==0').groupby('task').life.mean())
+fig,(ax,bx)=plt.subplots(1,2,figsize=(11,4.5))
+for ax0 in (ax,bx):
+ ax0.spines[['right','top','left']].set_visible(False);ax0.grid(axis='y',color='#e2e6ea');ax0.set_axisbelow(True);ax0.tick_params(length=0,pad=6)
+def bars(ax,vals,labels,fmt,limit):
+ b=ax.bar(range(len(vals)),vals,.66,color=['#67788e','#9f7a45','#087968','#4f669d'])
+ ax.set_xticks(range(len(vals)),labels);ax.bar_label(b,fmt=fmt,padding=4);ax.set_ylim(0,limit)
+bars(ax,[z.baseline.mean(),y.loc[0].hidden.mean(),z.hidden.mean(),z.disagreement.mean()],['Motor +\nprice','Ancestor\nactivity','Evolved\nactivity','Disagreement\ncount'],'%.3f',.205)
+ax.set_title('Predicting errors on a new task',weight='bold',loc='left')
+ax.set_ylabel('Brier score (lower is better)')
+bars(bx,[100*u.intact.mean(),100*u.single.mean(),100*u.common.mean()],['Original','Primary vote\nflipped','All votes\nflipped'],'%.1f%%',62)
+bx.set_title('Did the organism seek help?',loc='left',weight='bold')
+bx.set_ylabel('Inspection rate')
+fig.text(.065,.025,'24 paired populations. Faults applied to initially correct decisions. The strength of the motor response stayed fixed.',fontsize=9)
+fig.tight_layout(rect=(0,.08,1,1),w_pad=3);fig.savefig('HCWM_20.png',dpi=160)

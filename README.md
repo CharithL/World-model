@@ -1,0 +1,46 @@
+# HCWM world-model experiments
+
+How far can local synaptic learning, evolutionary selection and sensory experience take an agent toward learning a causal model of its environment and itself?
+
+Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world experiment. The evolved agents adapted to recent remedy outcomes. A simple stay/switch policy survived slightly longer, so the experiment leaves open whether the agents represented the source of the fault.
+
+## Reproduction
+
+Each folder preserves an independent experiment with its original results. Read its README and run commands from inside that directory. Use a fresh working copy because scripts may overwrite the included outputs. For 2.1, use Linux with g++, Python 3, NumPy, pandas and Matplotlib.
+
+```bash
+cd experiments/HCWM_21
+bash run.sh
+```
+
+## Experiments
+
+- [Early Hebbian simulation](experiments/hebbian_world.py)
+- [Hebbian learning with randomized actions](experiments/HebbianStudy/README.md)
+- [HCWM 0.3 — Learning sensory categories and choosing routes](experiments/HCWM_03/README.md)
+- [HCWM 0.4 | Selection on associative memory](experiments/HCWM_04/README.md)
+- [Evolution of a synaptic update | HCWM 0.5](experiments/HCWM_05/README.md)
+- [Integrated causal model test](experiments/IntegratedTest/README.md)
+- [HCWM 0.7 — sensory discovery by motor exploration](experiments/HCWM_07/README.md)
+- [HCWM 0.8 | External variables](experiments/HCWM_08/README.md)
+- [HCWM 0.9 | Sensory gaps and object persistence](experiments/HCWM_09/README.md)
+- [HCWM 1.0 | Does predictive learning preserve moving identities?](experiments/HCWM_10/README.md)
+- [HCWM 1.1 | Which mechanisms preserve moving appearances?](experiments/HCWM_11/README.md)
+- [HCWM 1.2 | What did experience actually teach?](experiments/HCWM_12/README.md)
+- [HCWM 1.3 | Survival selection and hidden motion](experiments/HCWM_13/README.md)
+- [HCWM 1.4 | When does learning pay?](experiments/HCWM_14/README.md)
+- [HCWM 1.5 | Can one outcome change a choice about another food?](experiments/HCWM_15/README.md)
+- [HCWM 1.6 | Hidden processes and local learning](experiments/HCWM_16/README.md)
+- [HCWM 1.7 | Temporal structure, motor signals and hidden sources](experiments/HCWM_17/README.md)
+- [HCWM 1.8 | When does costly information seeking evolve?](experiments/HCWM_18/README.md)
+- [HCWM 1.9 | Does experience change when to inspect?](experiments/HCWM_19/README.md)
+- [HCWM 2.0 | Monitoring mistakes on an unfamiliar task](experiments/HCWM_20/README.md)
+- [HCWM 2.1 | Can an agent tell a change in itself from a change outside?](experiments/HCWM_21/README.md)
+
+## Research reports
+
+- [Emergence of internal causal world models](research/emergence.pdf)
+- [Systematic review of biological neural networks](research/systematic-review.pdf)
+- [Learning object identity, transformations and dynamics](research/object-learning.md)
+
+The reports provide context for these computational experiments. Simulation results alone cannot establish how living organisms learn.

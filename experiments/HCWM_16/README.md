@@ -1,0 +1,35 @@
+# HCWM 1.6 | Hidden processes and local learning
+
+## What was recovered
+
+A randomly initialized network developed an approximately three-dimensional weight space from 100 noisy sensor readings driven by three unlabelled Gaussian inputs. The network was never given the number three. All 32 primary full-view worlds had three strong singular values. The mean participation ratio was 3.013. Average squared overlap with the true three-dimensional subspace was about 99.8%. These measurements describe the population. There are still 16 units, with no requirement that individual units represent separate variables.
+
+The test supports local learning of shared statistical structure under linear mixing. It cannot identify unique physical causes. In particular, replacing latent row vector z and loading matrix L with zQ and LQ for any orthogonal matrix Q leaves z times L transpose unchanged. Gaussian sources remain independent under such rotations. checks.py explicitly verifies equal observations. A causal interpretation requires other evidence.
+
+## Sensory assay
+
+In each of 32 independently generated worlds per condition, 100 receptors measure random mixtures of K independent standard Gaussian amplitudes, with independently normalized loading rows and noise SD 0.45. Divide by 10 for numerical scale. Each observation is independent in time. K=0 uses independent noise of matched marginal variance. The main study uses 4,096 learning frames, then 1,024 new test frames. All comparisons within each world use matched data and initialization.
+
+For the 100 by 16 matrix W, each hidden activity h is the weighted sum of observed inputs. Feedback through the same weights reconstructs sensory activity. Each observed sensory unit computes a residual e between input and reconstruction. Every batch of 16 examples updates each weight with 0.36 times the mean product of local residual and hidden activity, minus 0.36 times 0.018 times the old weight. Missing inputs are zero, with local residual updates gated off at missing sensors. Weight decay applies everywhere. This is a linear Hebbian and error-correction rule with one feedback pass, tied feedback weights, and competition through the shared residual. It supplies a strong preference for repeated high-variance directions. There is no backpropagation, explicit matrix decomposition during learning, object recognition, autonomous exploration, spiking implementation, or learned recurrent temporal model. Access to reconstruction errors, symmetric pathways and visibility flags are assumptions.
+
+Analysts count singular values over 0.5 after learning and report the participation ratio (sum of squared singular values squared, divided by the sum of fourth powers). The ratio alone is misleading for a tiny noise-only matrix. Alignment measures squared overlap of the top K left singular vectors with the generating span divided by K. Only this diagnostic uses true K to select directions. No thresholded dimensionality enters action or learning.
+
+## Transfer across never co-observed sensors
+
+A is 30 receptors, B is 40, C is 30. Training randomly alternates 2,048 AB and 2,048 BC views. At test the network receives only A and reconstructs C through the learned weights. Scoring uses the sign of each of 30 noisy C readings, with half credit for ties. There are 983,040 scored signs per three-source condition, correlated within frames and worlds. Confidence intervals use 20,000 paired resamples of the 32 worlds. There is no direct observed A-C product. Shuffling the B rows preserves their marginal activity while destroying the bridge. Full training is a reference that permits co-observation. The oracle uses known loadings and noise to compute a conditional mean. The two-hop baseline multiplies the empirical A-B and B-C cross-product matrices.
+
+With three processes, partial training scored 84.67% (95% interval 84.37–84.96), versus 83.84% for two hops, 49.73% for broken B and 85.82% using true loadings. The advantage over two hops was 0.83 percentage points (0.38–1.27). At eight processes two hops did better, 77.62% versus 75.21%. This is simultaneous sensory completion, not forecasting future events.
+
+## Stress tests
+
+Independent seeds in checks.py repeat training at 512, 4,096 and 16,384 observations. At 4,096, four and six sources were also recovered on average. Reducing source three to 10% amplitude left only two strong directions. Adding noise SD 1.5 before the overall division led to 8.22 strong directions on average at 16,384 frames with three true sources. Raising the threshold to 0.75 restored three in that condition. Twelve sources were undercounted in the main experiment but reached 12 at 16,384 frames on average in the follow-up. Effective dimension depends on strength, noise, amount of experience and the analysis threshold.
+
+## Separate evolutionary foraging task
+
+This is a reduced ecological test. C++ uses 24 paired population seeds per K and cost condition, 16 individuals, 24 generations, four fresh worlds per generation, top four selected by lifespan and four mutated offspring per parent. That is 221,184 selection lifetimes. Genomes specify width (1–16), learning rate, decay, outcome modulation, activity trace and feedback gain. Sensory weights are freshly random at birth. Each trial hides one randomly selected receptor. The sign choice is evaluated against the withheld reading, which is then revealed for learning. This ties survival directly to sensory completion. There is no reward for matching latent count. Correct choices yield 0.5 energy and errors consume 1 from an initial 23. In the cost arm the per-step charge is 0.016 times width plus 0.018 times the sum of absolute weight updates before norm clipping. These coefficients are modelling choices. Weight norms are capped for stability.
+
+Final evaluation uses four offspring from distinct parents and 24 fresh worlds per seed. Survival stops at first energy depletion or 192 steps. Accuracy includes the complete diagnostic replay to avoid survivor bias. Frozen blocks all weight updates. With K=3, mean width moved from 9.89 without cost to 5.15 with cost. At K=8 it moved from 12.29 to 3.40 and accuracy dropped from 68.39% to 63.88%. At K=1 there was no clear narrowing. Width and effective dimension are different. Cost did not reliably select the true number of sources.
+
+## Reproduction
+
+Run bash run.sh in the extracted directory on Linux with g++, Python 3, NumPy, pandas and Matplotlib. It recreates the CSVs and chart, with minor platform-dependent variation possible. The initial plan is plan.md. study.py implements the main assay, checks.py the stress tests, evolve.cpp the ecological task and summary.py the analysis. dim.csv contains spectra, transfer.csv gives held-out scores and checks.csv records threshold sensitivity. ecology.csv contains the evolved and control parameters by seed, with test 0 evolved, 1 frozen and 2 founder. cost 1 enables charges. Intervals are descriptive percentile intervals without multiplicity adjustment.
