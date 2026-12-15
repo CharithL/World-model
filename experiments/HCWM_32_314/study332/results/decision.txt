@@ -1,0 +1,3 @@
+stop the selector series
+regret precision target achieved True
+regret 90% CI inside +/-0.015 True
