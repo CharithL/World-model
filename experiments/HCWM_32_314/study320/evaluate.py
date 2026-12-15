@@ -36,7 +36,6 @@ def assess(folder,pair):
         shuffled[:,:,:,2:4]=np.roll(hist[:,:,:,2:4],N//2,axis=0)
         for rep,(policy,direct) in enumerate(policies):
             base=dict(pair=pair+1,rep=rep,noise=noise)
-                return choose(logits,info['tie'])
             def identified(logits):
                 # Conditional assignment for the true channel, independent of routing mistakes.
                 within=logits[idx,correct]-logits[idx,correct^1]
