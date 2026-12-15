@@ -1,10 +1,26 @@
-# HCWM 3.33 in progress
+# Resume after HCWM 3.33
 
-Read the [3.33 restart guide](study333/README.md), [plan](study333/PLAN.md) and [workflow](WORKFLOW.md). Verify the source checkpoint before first execution. If results exist without a completed run record, verify them and replay separately. Independent Level 9 remains unresolved.
+**Completed study** [3.33](study333/README.md) on hcwm-23. **Next unused number** 3.34. Independent Level 9 is unverified. Check the branch head, [workflow](WORKFLOW.md) and [run record](study333/RUN_LOG.md) before resuming.
 
-# Resume after HCWM 3.32
+[Published source](https://github.com/CharithL/World-model/commit/38df75a47af2f7c20837ed1cb336b704013db01f) · [First results](https://github.com/CharithL/World-model/commit/38874ebe76498464fe3800b43690aaad406d8013) · [Criteria](study333/results/criteria.csv) · [Matched faults](study333/results/memory.csv)
 
-**Completed study** [3.32](study332/README.md) on hcwm-23. **Next unused number** 3.33. Independent Level 9 remains unverified. Check the branch head, [workflow](WORKFLOW.md) and [execution record](study332/RUN_LOG.md) on restart.
+## What to carry forward
+
+In a new two-axis environment without controller predictions or identity labels, each of 40 agents earned more from self-chosen checks than from the same checks reassigned within goal and condition. The average advantage was 2.63 points of net reward, below the five-point primary threshold. An equally informed direct payoff policy and an independent passive observer given the actor's exact transcript achieved nearly the same net score as the active learner. All secondary results are descriptive. The finite ideal observer exceeded the active agent by just 0.067 points.
+
+When only one memory copy flipped, estimated error rose by 31.44 percentage points and provisional token errors by 33.44 points. Flipping both copies left them in agreement. Estimated error then rose by only 0.005 points, while actual provisional errors increased by 67.48 points. Before checking, a shared reversal has a symmetric explanation in the physical state. No inference about reflective monitoring follows from agreement checking alone.
+
+## Proposed direction for 3.34, unrun
+
+Test a shared memory error with an independent reliability cue and a costly fresh measurement. Preserve the uninformative control. Match the external evidence and initial decision, compare against direct policies with identical information and verify that a decision benefit is achievable against the intended matched comparator before setting its threshold. If evidence about reliability is available, test its causal use while keeping basic steering intact.
+
+## Restore and replay
+
+All 18 hashed files and the manifest itself matched on a separate replay. Follow [the restart commands and model guide](study333/RUN_LOG.md). No running job or untracked input is needed. Publish and verify new code before execution, then publish and verify every outcome including failures before replay.
+
+# Earlier checkpoint after HCWM 3.32
+
+**Completed study** [3.32](study332/README.md) on hcwm-23. This checkpoint preceded 3.33. Independent Level 9 remains unverified. Check the branch head, [workflow](WORKFLOW.md) and [execution record](study332/RUN_LOG.md) on restart.
 
 [Verified source](https://github.com/CharithL/World-model/commit/c1b87bf7fd6402a8d2d3364d770b7f7ea3da657c) · [First outputs](https://github.com/CharithL/World-model/commit/09d2bdcfc8e8bf28e9cd8e84a085afb40c618e06) · [Prespecified criteria](study332/results/criteria.csv) · [Stopping decision](study332/results/decision.txt)
 
