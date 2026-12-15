@@ -1,3 +1,7 @@
+# Active checkpoint · HCWM 3.27
+
+[3.27](study327/PLAN.md) tests evolutionary survival pressure. If study327/results/outputs.sha256 is absent, run from the published sources in a new directory. Otherwise replay those results before advancing.
+
 # Continue from HCWM 3.26
 
 [3.26](study326/README.md) finished. [Reproduction](study326/RUN_LOG.md) matched every saved output. The memory intervention helped, but the hand-coded counter did better. Next unused number is 3.27. Test evolutionary pressure on the same evidence, with equal mutation budgets and a placebo survival condition. Publish and verify plans and code before running.
