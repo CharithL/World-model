@@ -37,7 +37,7 @@ bash run.sh
 - [HCWM 2.0 | Monitoring mistakes on an unfamiliar task](experiments/HCWM_20/README.md)
 - [HCWM 2.1 | Can an agent tell a change in itself from a change outside?](experiments/HCWM_21/README.md)
 - [HCWM 2.2 | Can an agent locate a fault from how its errors look?](experiments/HCWM_22/README.md)
-- [HCWM 2.6–3.1 archive and 3.2R–3.15 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
+- [HCWM 2.6–3.1 archive and 3.2R–3.16 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
 
 An external review of 0.x to 2.1, which motivated 2.2, is in [REVIEW.md](REVIEW.md).
 

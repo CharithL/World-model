@@ -1,10 +1,12 @@
-# HCWM 3.2R–3.15 | What does the controller know about its own next move?
+# HCWM 3.2R–3.16 | What does the controller know about its own next move?
 
-**Last completed experiment — 3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
+**Last completed experiment — [3.16](study316/README.md).** Accuracy on answer conflicts dropped to 35–39% with an unfamiliar controller. This failed the transfer criteria.
 
-The directory name records the initial import through 3.14. It also contains 3.15. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+**3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
 
-## What changed the conclusion
+The directory name records the initial import through 3.14. It also contains 3.15 and 3.16. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+
+## What changed the conclusion in 3.15
 
 Suppose two internal states give the same answer score and the same two preferences for checking. Now invert the same eight neural units in both. Will the controller respond differently? If so, can the learned monitor anticipate which response will change?
 
@@ -57,7 +59,7 @@ python unpack.py
 python check.py
 ```
 
-This checks the saved files without retraining. For a full repeat run the following in a disposable checkout. Script outputs overwrite local results. Exact last-bit agreement may depend on CPU, compiler and numerical library.
+This checks the saved files without retraining. For a repeat through 3.15 run the following in a disposable checkout. Script outputs overwrite local results. Exact last-bit agreement may depend on CPU, compiler and numerical library.
 
 ```bash
 bash reproduce.sh
@@ -66,3 +68,5 @@ git diff --exit-code -- results
 ```
 
 The clean replay reproduced all 24 baseline evaluations byte for byte, all 3,192 saved arrays across 480 NPZ files, 168 raw JSON results and all 14 results CSVs. This verifies computational reproducibility in the tested environment. It is not an independent scientific replication. The archived baseline source, prior weights and protocols are in [the original archive](archives/HCWM26-31-research.zip). Each additional ZIP contains stage outputs. Check their [SHA-256 digests](archives.sha256) before use. Generated C++ variants are built from [generate.cpp](generate.cpp) by the corresponding shell scripts.
+
+Run 3.16 separately with [its own instructions](study316/README.md#reproduction).
