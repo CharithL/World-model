@@ -1,8 +1,8 @@
-# Continue from HCWM 3.20
+# Continue from HCWM 3.21
 
 ## Starting point
 
-Latest completed study is [3.20](study320/README.md). The next unused label is 3.21. Follow the [publication workflow](WORKFLOW.md). The selector learned to assign two supplied 3.19 maps to two shuffled controller channels. It passed all 20 clean-feedback criteria. The movement noise test exposed a channel-identification weakness. Level 9 remains open.
+Latest completed study is [3.21](study321/README.md). The next unused label is 3.22. Follow the [publication workflow](WORKFLOW.md). All 12 planned criteria passed. Recent outcomes helped the agent identify its controller without movement feedback. A false current signal still overwhelmed that evidence. Independent Level 9 remains open.
 
 From the repository root run these commands to restore and validate the files.
 
@@ -34,7 +34,7 @@ python compare_saved.py
 From this experiment directory use the commands below in a disposable checkout. Each study has a separate plan, code, results and checksums. The 3.19 run needs the saved 3.18 maps. They are already in GitHub.
 
 ```bash
-for study in study317 study318 study319 study320; do
+for study in study317 study318 study319 study320 study321; do
   bash "$study/run.sh" || exit 1
   (cd "$study" && sha256sum -c outputs.sha256) || exit 1
 done
@@ -44,9 +44,13 @@ done
 
 The [checkpoint](study320/checkpoint.zip) contains eight trained networks, loss traces and per-initialization tables. Use the original 3.19 maps and the [3.20 selector](study320/selector.py). For just this study, run `bash study320/run.sh` from the experiment directory, then `(cd study320 && sha256sum -c outputs.sha256)`. This regenerates the fixed data and refits both policies. For evaluation without fitting, extract the checkpoint and use Policy.load as described in the [study report](study320/README.md).
 
-## Suggested 3.21, not run
+## Recover 3.21
 
-Separate persistent control inference from the immediate movement cue. Include trials with missing, conflicting or unreliable movement feedback. Compare a history-sensitive policy with current-cue matching, a direct policy and a known-assignment control. Keep the candidate maps anonymous. Measure recovery following an unannounced switch separately from accuracy while control stays constant. Test on fresh episodes. The 3.20 test pairs have now been examined. Freeze the new criteria and publish code and notes before running.
+Run `bash study321/run.sh` and then `(cd study321 && sha256sum -c outputs.sha256)` from this experiment directory. Keep the 3.19 maps and 3.20 checkpoint in place. The [3.21 checkpoint](study321/checkpoint.zip) contains temporal and direct models numbered 0–3, losses and per-initialization measurements. Extract into a separate directory and pass its path as a pathlib.Path to `study321.evaluate.load` to load these models alongside frozen 3.20 selectors. The [run log](study321/RUN_LOG.md) records the tested environment.
+
+## Suggested 3.22, not run
+
+Can the agent learn when to distrust movement? Compare reliable and persistently inverted sensors that change without warning. Hold the current command and movement fixed across matched histories with different evidence about reliability. Include a recent-outcomes baseline, a movement-only baseline and observationally identical cases. Separate wrong cues from real controller switches. Evaluate on fresh episodes and reserve new controller pairs where feasible. Publish criteria, notes and code before execution.
 
 ## Checkpoint procedure
 

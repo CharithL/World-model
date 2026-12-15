@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.20 | What does the controller know about its own next move?
+# HCWM 3.2R–3.21 | What does the controller know about its own next move?
 
-**Latest result · [3.20](study320/README.md).** A payoff-trained selector identified both the active controller and its matching map in 98.85% of held-out episodes with reliable movement feedback. It learned the association between supplied maps and anonymous controllers. Joint accuracy fell to 78.37% when 20% of movement signals were flipped. All 20 clean-feedback criteria passed. Independent Level 9 remains open.
+**Latest result · [3.21](study321/README.md).** With no movement feedback, the new selector tracked the active channel with 59.01% accuracy. Hiding past answers and checking decisions too reduced this to 50.06%. After a single hidden switch and eight observed outcomes, accuracy reached 84.24%. Reversing just the current movement signal reduced accuracy to 2.58%. All 12 planned criteria passed. Independent Level 9 remains unverified.
+
+**[3.20](study320/README.md).** A payoff-trained selector identified both the active controller and its matching map in 98.85% of held-out episodes with reliable movement feedback. It learned the association between supplied maps and anonymous controllers. Joint accuracy fell to 78.37% when 20% of movement signals were flipped. All 20 clean-feedback criteria passed. Independent Level 9 remains open.
 
 **[3.19](study319/README.md).** A separate response predictor per controller repaired switching on the original cases and fresh trials. It achieved 87.1–95.4% accuracy on fresh conflicts using only the original 8,192 warm-up observations per body. This is calibrated transfer. Independent Level 9 remains unverified.
 
@@ -12,7 +14,7 @@
 
 **3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
 
-The directory name records the initial import through 3.14. It also contains the follow-ups through 3.20. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+The directory name records the initial import through 3.14. It also contains the follow-ups through 3.21. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
 
 ## What changed the conclusion in 3.15
 
@@ -79,4 +81,4 @@ The clean replay reproduced all 24 baseline evaluations byte for byte, all 3,192
 
 Run 3.16 separately with [its own instructions](study316/README.md#reproduction).
 
-For studies 3.17–3.20, use the separate study folders and reproduction commands in [CONTINUE.md](CONTINUE.md).
+For studies 3.17–3.21, use the separate study folders and reproduction commands in [CONTINUE.md](CONTINUE.md).
