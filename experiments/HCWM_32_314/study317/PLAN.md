@@ -1,0 +1,15 @@
+# HCWM 3.17 | Can a change of coordinates alone break transfer?
+
+**Before execution.** Publish this protocol and all code, then verify the GitHub files before running. The input states are drawn afresh. Use the same frozen weights, 12 body pairs, two channel orders, outcome-specific conflicts, task mix and late stakes as [3.16](../study316/PLAN.md). Score both routings on every eligible case. The actual switch subset is omitted because the monitor has no cross-trial state. Hold fixed the partner, input, public scores, intervention, true post-change decisions and payoff when comparing conditions.
+
+## Three tests
+
+1. **Coordinate cause.** Reorder the familiar body's sensory state at the monitor interface. This is a change of representation only. The controller and its choices are untouched. Shuffle within fast/slow and within each of the four inversion blocks, so the intervention mask is identical under reordering. The score-only policy must be bitwise invariant. Undo the change with the known inverse and require identical choices. Estimate the inverse independently by minimum-cost one-to-one assignment of activation traces in 8,192 paired calibration contexts on task 0. Report fraction recovered and loss after correction.
+2. **Real transfer.** On those calibration contexts, use a centered ridge map from the independent partner's state to the familiar controller's state. The ridge penalty is .001 per context. Keep the partner's original pre-change scores. Use no test labels, choice outcomes or downstream weights to fit this map. Report accuracy on the partner and both routes together. This is a simple alignment attempt. A shared stimulus can yield different computations. Matching states can erase genuine differences. A dense map need not commute with the sign operation. The mask stays physically fixed.
+3. **Controls.** Compare the direct and score-only policies on identical trials. As a diagnostic, set only the partner's hidden values to zero at the monitor input. This out-of-distribution ablation is descriptive.
+
+## Decisions
+
+For each event and task average over the two monitors in each pair, then use two-sided nominal 95% Student intervals over 12 pairs. Require at least 30 cases per cell. A lower bound above five percentage points for loss after reordering, together with complete inverse recovery, supports a material coordinate effect. This would establish one sufficient cause of damage, not identify the entire partner gap. For the real correction require an improvement over raw partner accuracy above five points, partner accuracy above 70%, both routes above 60%, and advantages above five points over both controls, all by lower bound in every cell. No post-test tuning. This diagnostic cannot certify Level 9.
+
+Run from the parent directory with `bash study317/run.sh`. Outputs are per-monitor, pair and summary CSV files. Rows with task 1 concern majority, task 2 parity. For each pair count eligible contexts once. The map is deterministic and refit from generated calibration data. No base network is retrained.
