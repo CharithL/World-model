@@ -1,0 +1,21 @@
+# HCWM 3.26 | Can a payoff learner identify its controller from history?
+
+[3.25](../study325/README.md) found useful conditional information when an evaluator chose the stream. Test a payoff-only way to learn this choice. Separate a change to the learner from a change to what it can remember. No active-body or intervention response labels may fit any policy. Publish and verify code before execution. Checkpoint all outputs before moving on.
+
+## Fixed procedure
+
+Keep the 3.25 population, tasks, splits, 16-step histories, 8,192 episodes per pair, hidden .25 controller switch and .04 movement-polarity hazards. Use independent seeds. In four training pairs use a random half of the episodes to fit a common 3.24 payoff regression. Score both channels separately using 3.25's duplication operation for every episode, with no selection by true channel. Use the remaining half to learn a signed mixing weight by ridge regression on the scalar payoff for a single random option and random stakes. Model the payoff as midpoint plus half the difference in channel predictions times a clipped mixing weight. The mixing weight is shared across both alternatives and independent of stakes. Only eight other pairs enter evaluation. The underlying bodies already know the majority and parity tasks.
+
+- **Fixed inputs.** Learn to weight the two predictions by interactions of state similarity to both proposed options, original action strengths, past realized outputs and command and movement history. This uses the 3.25 observations. The design supplies separate slots and a generic comparison between slots. Compare with equal weights and with the original unmodified joint readout.
+- **Extra memory.** Store unmodified strengths of both controllers at each prior step. Add their signed relationships with actual outcomes as features. These records indirectly reveal how each controller would have answered and checked. They are extra evidence. Fit a short control using only the latest record and a longer one using summaries over 1, 4 and 16 steps. Also clear all old records at evaluation, mask just the four most recent, swap record ownership, or shuffle records within episode while leaving current inputs and past realized outcomes unchanged. Zero masks no record. The last-four mask tests evidence surviving a gap. These are externally stored records, not spontaneous neural persistence.
+- **Simple control.** A fixed rule compares eight recent realized responses to the responses implied by the two stored strengths, weighting by whether each movement suggests the current or opposite route. Evaluate it with the same payoff estimates. Known current channel is an evaluation-only reference. The fitted weights and fixed rule never receive actual identity, other-channel responses, policy weights or query outcomes before the decision.
+
+## Judgement
+
+As before, primary cases require the two controllers to rank the options in opposite directions. Report all discordant cases separately. Give equal weight to both incentive directions and each held-out pair. Use nominal 95% paired t intervals over eight pair means, no correction for multiple comparisons. For each of majority answer, parity answer, majority check and parity check, test these lower bounds.
+
+1. For autonomous use of the old information require fixed-input accuracy over .55, and positive gains over equal weighting and the unchanged joint readout.
+2. For use of stored records require longer-memory accuracy over .55 and positive gains over the fixed-input, short, shuffled and cleared conditions. For persistence through a four-step gap require positive gain over cleared records. Also report the gain over the hand-coded rule as a separate, stronger comparison.
+3. Require all four endpoints for any general claim. Report actual controller accuracy separately across all trials with ties worth half. Confirm that swapping both slots leaves the learned payoff unchanged and reverses its mixing sign. No inference of reflective selfhood from selecting a channel.
+
+Run from experiments/HCWM_32_314 with 'JOBS=4 bash study326/run.sh study326/results' into a new directory. Replay in study326/replay with three workers and compare against the first output manifest.

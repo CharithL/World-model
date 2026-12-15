@@ -1,3 +1,7 @@
+# Active checkpoint · HCWM 3.26
+
+The [3.26 plan](study326/PLAN.md) and code are published. If study326/results/outputs.sha256 is absent, use the command in the plan. If present, verify or replay the outputs before extending the study. Keep the fixed-input and extra-memory conditions distinct.
+
 # Continue from HCWM 3.25
 
 [3.25](study325/README.md) is complete and verified. The [replay commands](study325/RUN_LOG.md) regenerate all results. Knowing which body was active helped all four endpoints. Keeping sixteen separate time bins did not resolve autonomous identification. Next unused number is 3.26. Test interactions at fixed observations, then the effect of retaining previous action strengths. Keep privileged identity out of fitting. Follow [WORKFLOW.md](WORKFLOW.md).
