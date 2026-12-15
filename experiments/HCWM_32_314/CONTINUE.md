@@ -1,6 +1,10 @@
+# HCWM 3.31 source checkpoint
+
+[Study 3.31](study331/README.md) tests within-lifetime adaptation to changes in body and sensor dynamics. The [plan](study331/PLAN.md) fixes the comparisons before execution. Verify the GitHub head and files before running any new code. Check for partial outputs and follow the [restart instructions](study331/README.md) first. The last completed study at this checkpoint is 3.30. Independent Level 9 remains unresolved.
+
 # Resume after HCWM 3.30
 
-**Last verified study** [3.30](study330/README.md) on hcwm-23. **Next unused number** 3.31. No running job is required to recover the work. Independent Level 9 remains unresolved. Read the [publication workflow](WORKFLOW.md) before running new code. Publish every code change first, then every result, including failures, to GitHub.
+**Last verified study** [3.30](study330/README.md) on hcwm-23. **Next study** 3.31 (source checkpoint above). No running job is required to recover the work. Independent Level 9 remains unresolved. Read the [publication workflow](WORKFLOW.md) before running new code. Publish every code change first, then every result, including failures, to GitHub.
 
 ## What to carry forward
 
