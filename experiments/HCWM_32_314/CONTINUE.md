@@ -1,3 +1,7 @@
+# Active checkpoint · HCWM 3.29
+
+[3.29](study329/PLAN.md) tests learning from ordinary observations. If study329/results/outputs.sha256 is absent, use the command in the published plan from a clean checkout. Otherwise replay the saved outputs before continuing.
+
 # Continue from HCWM 3.28
 
 [3.28](study328/README.md) and its [replay](study328/RUN_LOG.md) finished. The online selector reached 53.49% with reward and 85.28% with privileged training identities. Test naturally observed responses as a learning signal without hidden identity labels in 3.29.
