@@ -15,6 +15,13 @@ class Temporal(Policy):
         z=self.history.f(history.reshape(-1,6)).reshape(n,c,k,8)
         return np.concatenate([z.mean(2),z[:,:,-4:].mean(2),z[:,:,-1]],2)
 
+    def logits(self,h,move,margins=None):
+        # The frozen 3.20 parent expects 11 features. Three windows need 27.
+        z=margins if self.direct else np.zeros_like(move[:,:,0])
+        x=np.concatenate((h,move,z[:,:,None]),axis=2)
+        assert x.shape[1:]==(4,27)
+        return self.readout.f(x.reshape(-1,27)).reshape(-1,4)
+
     def update(self,hist,move,margins,utility,lr):
         n,c,k,_=hist.shape
         values=self.logits(self.encode(hist),move,margins)
