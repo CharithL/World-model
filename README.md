@@ -4,6 +4,13 @@ How far can local synaptic learning, evolutionary selection and sensory experien
 
 Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world experiment. The evolved agents adapted to recent remedy outcomes. A simple stay/switch policy survived slightly longer, so the experiment leaves open whether the agents represented the source of the fault.
 
+## Latest verified runs on hcwm-23
+
+- [HCWM 3.23](experiments/HCWM_32_314/study323/README.md) reached 90.31% matched controller identification. A simple counter achieved 94.98%. [Restart here](experiments/HCWM_32_314/CONTINUE.md).
+- [HCWM 3.22](experiments/HCWM_32_314/study322/README.md) preserved a failed reliability test.
+- [Parallel counterfactual experiments](experiments/HCWM_counterfactual/README.md) distinguish current preferences from anticipation and compare a passive observer.
+- [HCWM 2.3 follow-up](experiments/HCWM_23/adjusted/README.md) tested 96 refits. A better ranking did not establish longer survival.
+
 ## Reproduction
 
 Each folder preserves an independent experiment with its original results. Read its README and run commands from inside that directory. Use a fresh working copy because scripts may overwrite the included outputs. For 2.1, use Linux with g++, Python 3, NumPy, pandas and Matplotlib.
@@ -39,7 +46,7 @@ bash run.sh
 - [HCWM 2.2 | Can an agent locate a fault from how its errors look?](experiments/HCWM_22/README.md)
 - [HCWM 2.2A | Can a shortcut pass the passive fault test?](experiments/HCWM_22A/README.md)
 - [HCWM 2.3 | When should a recurrent predictor add a signal?](experiments/HCWM_23/README.md)
-- [HCWM 2.6–3.1 archive and 3.2R–3.21 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
+- [HCWM 2.6–3.1 archive and 3.2R–3.23 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
 
 An external review of 0.x to 2.1, which motivated 2.2, is in [REVIEW.md](REVIEW.md).
 

@@ -1,8 +1,24 @@
-# Continue from HCWM 3.21
+# Continue from HCWM 3.23
 
-## Starting point
+The latest completed study is [3.23](study323/README.md). The seven reliability bounds passed with supplied maps. A match counter performed better. Keep [3.22](study322/README.md) as a negative result. Both studies were replayed successfully. Next unused label is 3.24. Follow the [publication workflow](WORKFLOW.md).
 
-Latest completed study is [3.21](study321/README.md). The next unused label is 3.22. Follow the [publication workflow](WORKFLOW.md). All 12 planned criteria passed. Recent outcomes helped the agent identify its controller without movement feedback. A false current signal still overwhelmed that evidence. Independent Level 9 remains open.
+From the repository root, use a clean checkout of hcwm-23.
+
+```bash
+cd experiments/HCWM_32_314
+python -m pip install -r requirements.txt
+python unpack.py
+for v in 322 323; do
+  sha256sum -c study$v/protocol.sha256
+  (cd study$v && sha256sum -c outputs.sha256)
+done
+```
+
+Run 'JOBS=4 bash study323/run.sh' to reproduce 3.23 in a fresh copy. To evaluate without training, extract study323/checkpoint.zip and use Interactions.load from study323/policy.py. The files adapt0 through adapt3, blind0 through blind3 and direct0 through direct3 have NPZ format. Set direct=True for the last group. The prior baseline uses study322/checkpoint.zip and study321/checkpoint.zip.
+
+The [separate counterfactual series](../HCWM_counterfactual/README.md) starts at the 3.1 bodies and uses its own local numbering. The [HCWM 2.3 follow-up](../HCWM_23/adjusted/README.md) tests signal selection under equal validation budgets.
+
+## Earlier recovery notes
 
 From the repository root run these commands to restore and validate the files.
 
@@ -47,10 +63,6 @@ The [checkpoint](study320/checkpoint.zip) contains eight trained networks, loss 
 ## Recover 3.21
 
 Run `bash study321/run.sh` and then `(cd study321 && sha256sum -c outputs.sha256)` from this experiment directory. Keep the 3.19 maps and 3.20 checkpoint in place. The [3.21 checkpoint](study321/checkpoint.zip) contains temporal and direct models numbered 0–3, losses and per-initialization measurements. Extract into a separate directory and pass its path as a pathlib.Path to `study321.evaluate.load` to load these models alongside frozen 3.20 selectors. The [run log](study321/RUN_LOG.md) records the tested environment.
-
-## Suggested 3.22, not run
-
-Can the agent learn when to distrust movement? Compare reliable and persistently inverted sensors that change without warning. Hold the current command and movement fixed across matched histories with different evidence about reliability. Include a recent-outcomes baseline, a movement-only baseline and observationally identical cases. Separate wrong cues from real controller switches. Evaluate on fresh episodes and reserve new controller pairs where feasible. Publish criteria, notes and code before execution.
 
 ## Checkpoint procedure
 
