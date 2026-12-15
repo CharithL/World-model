@@ -1,3 +1,7 @@
+# Active checkpoint · HCWM 3.25
+
+The [3.25 protocol](study325/PLAN.md) and source are published. If no results commit exists yet, use the reproduction command in the plan from a clean checkout. The last completed study is 3.24. Publish every result, including failures, before continuing.
+
 # Continue from HCWM 3.24
 
 **Last completed study is [3.24](study324/README.md). Next unused number is 3.25.** On hcwm-23 the 3.22, 3.23 and 3.24 completed runs were each reproduced in a second directory. All 3.24 files are saved and no training process needs to stay alive. Independent Level 9 remains unresolved.
