@@ -1,0 +1,30 @@
+# HCWM 3.16 | Does the monitor transfer to a different controller?
+
+## Before execution
+
+This note and the executable sources must be published together on GitHub before compiling, simulating or scoring. The results will be recorded separately. Any code change after publication requires a new public commit before its run and an explanation of what changed. This applies to subsequent HCWM experiments as well.
+
+## Hypothesis
+
+3.15 showed that a monitor could exploit hidden activity when three baseline scores were identical. A direct policy could also do this. Does the same learned mechanism work when control transfers to a separately trained network? The strong hypothesis predicts accurate choices under a new controller, superiority to equally informed direct decisions, and separable causal effects of answer and check features. The weaker hypothesis predicts reliance on coordinates learned for one controller or on its visible preferences.
+
+## Fixed design
+
+- Use the frozen 3.14 models without learning. Pair adjacent seeds 31101–31102 through 31123–31124. Each monitor sees its training body and one never used to train that monitor. Reverse the roles and present both channel orders. No alignment of hidden units across bodies. All conditions use identical cases.
+- Simulate 8,192 fresh bit-readout contexts per body for score scaling only. Then evaluate 32,768 fresh contexts per pair in episodes of 32, alternating majority and parity. The bodies receive the same external trial, neural fault schedule and proposed sign inversion of eight units. Each body updates its own unedited recurrent history. Each disturbance acts only on the candidate branch.
+- Select the initial controlling body at random, then independently switch before each later decision with probability .25. Calibration uses opposite motor commands and the visible realized bit from the controlling body. A stale replay on the first decision following each switch reports the previous body's movement under the same commands. Counterbalance commands by random sign. Score both possible routes for every selected context as the primary test. Score the actual switches separately. With the movement withheld, the average across conflicting routes must be 50% by construction.
+- Retain cases where only one event differs between the two post-change bodies. A is the tentative answer and C the decision to request a check. Acting earns one if A matches the supplied goal, less a price times C. Compare this to a fixed outside payoff. On A-only conflicts, use goal 1, price .125 and outside .4375. On C-only conflicts, set the goal to the shared answer, price .625 and outside .6875. These prices and outside values were absent from 3.14 training. The second query intentionally removes answer uncertainty. No check revision is scored. Score the sign of the predicted relative utility with half credit for an exact tie.
+- The delayed model receives stakes only after encoding both bodies and the calibration movement. The direct model receives them immediately. The preference model receives only the pre-change scores, mask, movement information and subsequent stakes. All use their original learning budgets. The system does not receive explicit body identities. Standardization uses each body's own warm-up scores. A successful transfer may exploit stable output conventions.
+- For the delayed model only, use frozen 3.14 calibration directions. Project one direction away from the other. Move the hidden coordinate toward that of the other routing on the same case. Compare to random edits of equal length. Read answer from the half-difference of utilities across goals and check from minus their mean divided by .625. Record signed transfer minus the random effect in normalized units and absolute change in the other readout. This linear audit can miss nonlinear representations.
+
+## Analysis and criteria
+
+Average both channel orders and the two monitor directions within pair. Report two-sided nominal 95% Student intervals across 12 independent pairs, including paired differences. Do not count repeated decisions or mirrored routes as independent replicates. Report all cells and failures. No stopping or tuning based on test performance. Treat any cell with fewer than 30 eligible contexts per pair as inconclusive. The switch comparison is descriptive.
+
+Apply the previous strong thresholds to each event on each task. The lower endpoint must exceed 70% for unfamiliar-body accuracy, 60% for getting both routes correct, five percentage points for each advantage over preference-only and direct models, and .30 for target edit transfer above random. The upper endpoint for leakage must be below .15. All 24 criteria are required. An interval entirely above chance on its own supports a narrower transfer result. Passing would support a functional hypothesis in these architectures. It cannot exclude every direct policy or establish subjective experience.
+
+## Limits and recovery
+
+The monitor is feedforward. A calibration movement is an externally supplied cue. The replay becomes misleading at a switch, so any resulting advantage over replay can be explained by use of that cue. This is not a test of learning to identify a body from an extended history. The two bodies' learned neural coordinate systems can differ. Poor transfer would not establish absence of a self-model. The public scores may differ here, unlike 3.15. See the separate 3.15 results for the matched-score test.
+
+Run from the parent directory with `bash study316/run.sh`. Python dependencies are listed in the parent requirements file. The script verifies the local protocol hashes, uses a temporary workspace and emits seeds.csv, pairs.csv and summary.csv. Columns familiar and foreign refer to the monitor's own training body and its partner. The live and stale columns are restricted to the first trial after each actual switch. n and switched count contexts, duplicated in the two seed rows of each pair. Task 1 is majority and task 2 parity.
