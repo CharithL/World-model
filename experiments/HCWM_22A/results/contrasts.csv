@@ -1,0 +1,59 @@
+panel,contrast,mean,lo,hi,criterion
+first,original short minus ideal,0.27763875,0.27436320,0.28100586,pass
+first,short original minus conditional,0.48976644,0.48518880,0.49466960,pass
+first,short original minus stationary,0.63157145,0.62599691,0.63682048,
+first,matched lr,0.05696615,0.05470785,0.05946859,pass
+first,matched map2,0.05159505,0.04884847,0.05454508,
+first,matched ideal,0.02105713,0.01947021,0.02260335,
+first,matched slope,0.00797526,0.00691732,0.00907389,
+first,stationary lr minus short,0.44673665,0.44108073,0.45247396,
+first,switching map2 minus short,0.29110331,0.28037325,0.30186032,pass
+first,switching ideal minus short,0.22900732,0.21701954,0.24070157,
+first,shuffle zero,0.00264486,-0.00203451,0.00746663,pass
+first,shuffle one,-0.00295003,-0.00697835,0.00115967,pass
+first,shuffle short,0.00006104,-0.00286865,0.00286865,pass
+first,shuffle sorted,0.00079346,-0.00020345,0.00179036,pass
+first,shuffle last,-0.00337728,-0.00596110,-0.00093587,pass
+first,shuffle count,0.00000000,0.00000000,0.00000000,pass
+first,shuffle slope,-0.00012207,-0.00504557,0.00469971,pass
+first,shuffle lr,0.00030518,-0.00388590,0.00429281,pass
+first,shuffle map2,-0.00054932,-0.00516764,0.00374349,pass
+first,shuffle ideal,-0.00295003,-0.00596135,0.00016276,pass
+first,shuffle blind,0.00000000,0.00000000,0.00000000,pass
+first,shuffle cycle,0.00000000,0.00000000,0.00000000,pass
+first,shuffle stay,0.00000000,0.00000000,0.00000000,pass
+first,normal life ideal minus window01,18.74053955,18.51816661,18.94769338,
+first,normal life window01 minus window_all,2.30786133,2.01030223,2.61605174,
+first,normal life window01 minus cycle,-6.08870443,-6.30749766,-5.86555888,
+first,weak life ideal minus window01,18.26155599,18.00524851,18.50685933,
+first,weak life window01 minus window_all,2.50752767,2.17697194,2.83579712,
+first,weak life window01 minus cycle,-3.17799886,-3.38572337,-2.97377523,
+confirm,original short minus ideal,0.27599080,0.27154541,0.28051758,pass
+confirm,short original minus conditional,0.48964437,0.48496501,0.49446615,pass
+confirm,short original minus stationary,0.63576253,0.63069661,0.64101156,
+confirm,matched lr,0.05729167,0.05503337,0.05959066,pass
+confirm,matched map2,0.05025228,0.04754639,0.05287679,
+confirm,matched ideal,0.02081299,0.01965332,0.02196248,
+confirm,matched slope,0.00909424,0.00801544,0.01023356,
+confirm,stationary lr minus short,0.44883219,0.44307454,0.45463053,
+confirm,switching map2 minus short,0.29108654,0.27910495,0.30399477,pass
+confirm,switching ideal minus short,0.22733164,0.21468031,0.23971983,
+confirm,shuffle zero,0.00148519,-0.00400798,0.00693766,pass
+confirm,shuffle one,-0.00435384,-0.01015218,0.00134277,pass
+confirm,shuffle short,-0.00006104,-0.00282796,0.00264537,pass
+confirm,shuffle sorted,0.00052897,-0.00046794,0.00146484,pass
+confirm,shuffle last,0.00213623,-0.00115967,0.00541178,pass
+confirm,shuffle count,0.00000000,0.00000000,0.00000000,pass
+confirm,shuffle slope,0.00547282,-0.00238037,0.01269531,pass
+confirm,shuffle lr,0.00335693,-0.00085449,0.00769043,pass
+confirm,shuffle map2,0.00642904,0.00272624,0.01027425,pass
+confirm,shuffle ideal,0.00751750,0.00203451,0.01295980,pass
+confirm,shuffle blind,0.00000000,0.00000000,0.00000000,pass
+confirm,shuffle cycle,0.00000000,0.00000000,0.00000000,pass
+confirm,shuffle stay,0.00000000,0.00000000,0.00000000,pass
+confirm,normal life ideal minus window01,18.55871582,18.33274231,18.78287811,
+confirm,normal life window01 minus window_all,2.25351969,2.00168406,2.50097707,
+confirm,normal life window01 minus cycle,-5.99631755,-6.17964884,-5.81561228,
+confirm,weak life ideal minus window01,18.03448486,17.80824534,18.25317688,
+confirm,weak life window01 minus window_all,2.60611979,2.36330058,2.84751790,
+confirm,weak life window01 minus cycle,-3.00467936,-3.18833415,-2.82177582,
