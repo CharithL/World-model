@@ -1,10 +1,26 @@
-# HCWM 3.32 in progress
+# Resume after HCWM 3.32
 
-Read [the 3.32 restart guide](study332/README.md), [prospective plan](study332/PLAN.md) and [workflow](WORKFLOW.md). If there are no results, first verify the source checkpoint on hcwm-23. If outputs are present without a run record, verify them and replay separately. Independent Level 9 remains unresolved.
+**Completed study** [3.32](study332/README.md) on hcwm-23. **Next unused number** 3.33. Independent Level 9 remains unverified. Check the branch head, [workflow](WORKFLOW.md) and [execution record](study332/RUN_LOG.md) on restart.
 
-# Resume after HCWM 3.31
+[Verified source](https://github.com/CharithL/World-model/commit/c1b87bf7fd6402a8d2d3364d770b7f7ea3da657c) · [First outputs](https://github.com/CharithL/World-model/commit/09d2bdcfc8e8bf28e9cd8e84a085afb40c618e06) · [Prespecified criteria](study332/results/criteria.csv) · [Stopping decision](study332/results/decision.txt)
 
-**Last verified study** [3.31](study331/README.md) on hcwm-23. **Next unused number** 3.32. All 17 output files matched byte for byte on replay. No running job or temporary file is required. Independent Level 9 remains unresolved.
+## What to carry forward
+
+The frozen learner identified the active controller in 85.76% of cases. The adaptive rule reached 80.67%. Hard selection beat hard adaptive selection by 1.32 points on fresh opposing-preference trials. The primary soft regret improvement was 0.117% of the reward range against a 3% threshold. Two of five criteria failed. In the stricter high-gap subset with opposing rankings there was no clear soft advantage.
+
+Removing both decoded prediction streams reduced identification to 50.01%. Knowing the true route lowered high-gap regret from 12.56% to 12.00% of the range. Giving the evaluator the exact outcomes instead lowered it to 1.18%. Some outcomes could be unpredictable from the available evidence. The substitution does not establish that all of the difference is learnable.
+
+## Proposed direction for 3.33, unrun
+
+Stop tuning this frozen selector series. Design a closed-loop task with informative actions, no inactive-controller predictions and no identity labels. First test whether the agent's observations can distinguish external change from a change in its own processing. Require equally informed context and direct policy controls, matched costs, independent shifts in sensor quality and an evaluation of error forecasts before feedback. A decoder fault changed choices for both algorithms in 3.32, so sensitivity to such a fault alone cannot identify self-monitoring.
+
+## Restore and replay
+
+All 39 files in the output manifest and the manifest itself matched byte for byte on a separate clean replay. Use the [restart commands](study332/RUN_LOG.md) and a fresh output path. No running job is required. Verify the published plan and sources for every new revision before execution. Save and verify all results including failures before replay or further work.
+
+# Earlier checkpoint after HCWM 3.31
+
+**Last verified study** [3.31](study331/README.md) on hcwm-23. This checkpoint preceded 3.32. All 17 output files matched byte for byte on replay. No running job or temporary file is required. Independent Level 9 remains unresolved.
 
 [Published protocol and code](https://github.com/CharithL/World-model/commit/6e311aae8893f471707ec951467c5fa51e895896) · [First outputs](https://github.com/CharithL/World-model/commit/2b70285a72d12240106b57214fa3879b951d650b) · [Verification and replay](study331/RUN_LOG.md) · [Workflow](WORKFLOW.md)
 
