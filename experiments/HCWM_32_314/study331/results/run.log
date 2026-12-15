@@ -1,0 +1,75 @@
+study331/PLAN.md: OK
+study331/episodes.cpp: OK
+study331/episodes.py: OK
+study331/learner.py: OK
+study331/train.py: OK
+study331/controls.py: OK
+study331/evaluate.py: OK
+study331/report.py: OK
+study331/run.sh: OK
+requirements.txt: OK
+unpack.py: OK
+archives.sha256: OK
+archives/HCWM26-31-research.zip: OK
+archives/agency.zip: OK
+archives/audit.zip: OK
+archives/collision.zip: OK
+archives/early.zip: OK
+archives/invert.zip: OK
+archives/matched.zip: OK
+archives/utility.zip: OK
+study330/study.py: OK
+study329/results/models.zip: OK
+study328/policy.py: OK
+study328/study.py: OK
+study326/study.py: OK
+study326/results/models.npz: OK
+study325/data.py: OK
+study325/study.py: OK
+study324/study.py: OK
+base/contrast/net.hpp: OK
+base/contrast/main/31101.bin: OK
+base/contrast/main/31102.bin: OK
+base/contrast/main/31103.bin: OK
+base/contrast/main/31104.bin: OK
+base/contrast/main/31105.bin: OK
+base/contrast/main/31106.bin: OK
+base/contrast/main/31107.bin: OK
+base/contrast/main/31108.bin: OK
+base/contrast/main/31109.bin: OK
+base/contrast/main/31110.bin: OK
+base/contrast/main/31111.bin: OK
+base/contrast/main/31112.bin: OK
+base/contrast/main/31113.bin: OK
+base/contrast/main/31114.bin: OK
+base/contrast/main/31115.bin: OK
+base/contrast/main/31116.bin: OK
+base/contrast/main/31117.bin: OK
+base/contrast/main/31118.bin: OK
+base/contrast/main/31119.bin: OK
+base/contrast/main/31120.bin: OK
+base/contrast/main/31121.bin: OK
+base/contrast/main/31122.bin: OK
+base/contrast/main/31123.bin: OK
+base/contrast/main/31124.bin: OK
+                endpoint                             metric      mean        lo       hi         family  threshold  passed
+                switched                             online  0.853779  0.842279 0.865278       tracking       0.70       1
+                switched                        over_follow  0.140068  0.136853 0.143283       tracking       0.00       1
+                switched                          over_stay  0.138731  0.135455 0.142007       tracking       0.00       1
+                switched                        over_reset4  0.078732  0.076999 0.080464       tracking       0.00       1
+                switched                          over_twin  0.709358  0.686343 0.732374       tracking       0.10       1
+                switched                   random_over_twin  0.356697  0.344479 0.368915       tracking       0.05       1
+         switched_strong                         over_blend  0.049744  0.040577 0.058910 beyond_mixture       0.00       1
+         switched_strong                   macro_over_blend -0.003358 -0.009559 0.002843 beyond_mixture       0.00       0
+      paired_both_online                               gain  0.237551  0.230156 0.244947     adaptation       0.00       1
+      paired_both_online                        initial_gap  0.192762  0.184699 0.200826     adaptation       0.00       1
+      paired_both_online                         gap_closed  0.184122  0.176589 0.191656     adaptation       0.00       1
+      paired_both_online stable_advantage_after_four_common  0.116249  0.112290 0.120209     adaptation       0.00       1
+majority_answer_opposite                             online  0.653484  0.628446 0.678522       transfer       0.55       1
+majority_answer_opposite                        over_reset4  0.017693  0.013551 0.021836       transfer       0.00       1
+ majority_check_opposite                             online  0.549260  0.529465 0.569055       transfer       0.55       0
+ majority_check_opposite                        over_reset4  0.005966  0.000727 0.011205       transfer       0.00       1
+  parity_answer_opposite                             online  0.623082  0.612273 0.633891       transfer       0.55       1
+  parity_answer_opposite                        over_reset4  0.014615  0.007652 0.021577       transfer       0.00       1
+   parity_check_opposite                             online  0.535534  0.515813 0.555256       transfer       0.55       0
+   parity_check_opposite                        over_reset4  0.003848 -0.000659 0.008354       transfer       0.00       0
