@@ -7,3 +7,7 @@ The code and note were verified on main before execution. The generator and trai
 ## Correction before attempt 2
 
 Remove that single line and refresh the hash manifest. Replay the full run with identical seeds, data, model definitions, controls and thresholds. Keep the original PLAN.md unchanged.
+
+## Attempt 2 and replay · bdbc4375df8d97c5a6b65d1f9fae189ddf0d21f9
+
+Verified the corrected files on GitHub, then compiled the Python sources and reran the complete protocol. All twenty clean-feedback criteria passed. Repeated in a separate directory from the committed sources with three workers. All six analysis CSV files and checkpoint.zip matched the recorded SHA-256 hashes. No data, thresholds or modeling choices changed after seeing scores.
