@@ -19,3 +19,9 @@ Published and verified the reader correction before restarting. The five-worker 
 A separate three-worker replay used a second copy of the source fetched from GitHub. Simulation and training started at dc8c045. The only subsequent program change was to report.py, updated to f243cfe before the replay invoked it. All seven CSV files, all 16 checkpoint archives and the checksum manifest were byte-identical across the two completed runs. The three intermediate tables from the second attempt also matched the completed tables after restoring the missing world name. No thresholds or sample sizes changed.
 
 This verifies reproducibility in one environment with different worker counts. The replay uses the same code and seeds and contributes no extra statistical observations.
+
+## Published replay and fresh lives, 15 December 2026
+
+After publication of [the results and checkpoints](https://github.com/CharithL/World-model/commit/b61bd5c7ee027beab1e1bbd9e5076220e29d57c9), verified all 29 files in that commit plus the original source, protocol and simulator inputs against GitHub. Ran `JOBS=7 bash run.sh reproduction` from a separate verified copy. All 352 fits finished and all 52 checks passed. The seven CSVs, 16 archives and checksum manifest matched the published originals byte for byte.
+
+Published and verified the [supplemental simulation](https://github.com/CharithL/World-model/commit/8207da5c7ae54cdc469abb7369ecce4832585867) before execution. Reused the 32 saved network sets on independent scene streams. Five workers produced the [new results](fresh/README.md) and a second run with three workers reproduced all four CSVs and the checksum manifest exactly. These measurements remain separate from the original confirmation panel.

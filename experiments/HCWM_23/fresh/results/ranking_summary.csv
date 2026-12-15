@@ -1,0 +1,13 @@
+setting,method,target_hits,echo_picks
+clean,residual,32,
+clean,counts,32,
+noisy,residual,32,
+noisy,counts,31,
+noisy_echo,residual,32,0
+noisy_echo,counts,0,32
+noisy_shuffled,residual,32,0
+noisy_shuffled,counts,1,31
+noisy_balanced,residual,31,1
+noisy_balanced,counts,0,32
+echo_only,residual,,16
+echo_only,counts,,32

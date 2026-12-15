@@ -1,6 +1,6 @@
 # HCWM 2.3 | When should a recurrent predictor add a signal?
 
-[Two-page report](HCWM_23_report.pdf) · [Protocol](PLAN.md) · [Decision counts](results/routing.csv) · [Paired effects](results/contrasts.csv) · [Checks](results/checks.csv) · [Data guide](DATA.md) · [Run log](RUN_LOG.md)
+[Fresh simulation](fresh/README.md) · [Two-page report](HCWM_23_report.pdf) · [Protocol](PLAN.md) · [Decision counts](results/routing.csv) · [Paired effects](results/contrasts.csv) · [Checks](results/checks.csv) · [Data guide](DATA.md) · [Run log](RUN_LOG.md)
 
 **The learner found a useful observation and relied on its history.** Adding the observation extended survival by about nine steps. Counting mistakes within the same contexts found the right observation just as often. That tie leaves the specific contribution of subtracting predicted risk unresolved.
 
