@@ -1,6 +1,6 @@
 # Continue from HCWM 3.23
 
-The latest completed study is [3.23](study323/README.md). The seven reliability bounds passed with supplied maps. A match counter performed better. Keep [3.22](study322/README.md) as a negative result. Both studies were replayed successfully. Next unused label is 3.24. Follow the [publication workflow](WORKFLOW.md).
+The latest completed study is [3.23](study323/README.md). The seven reliability bounds passed with supplied maps. A match counter performed better. Keep [3.22](study322/README.md) as a negative result. Both studies were replayed successfully. The next experiment is [3.24](study324/PLAN.md). Its source and plan are staged for a fresh run. Run 'JOBS=4 bash study324/run.sh' here and save the outputs separately. Follow the [publication workflow](WORKFLOW.md).
 
 From the repository root, use a clean checkout of hcwm-23.
 
