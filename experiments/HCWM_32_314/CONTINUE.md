@@ -1,3 +1,7 @@
+# HCWM 3.32 in progress
+
+Read [the 3.32 restart guide](study332/README.md), [prospective plan](study332/PLAN.md) and [workflow](WORKFLOW.md). If there are no results, first verify the source checkpoint on hcwm-23. If outputs are present without a run record, verify them and replay separately. Independent Level 9 remains unresolved.
+
 # Resume after HCWM 3.31
 
 **Last verified study** [3.31](study331/README.md) on hcwm-23. **Next unused number** 3.32. All 17 output files matched byte for byte on replay. No running job or temporary file is required. Independent Level 9 remains unresolved.
