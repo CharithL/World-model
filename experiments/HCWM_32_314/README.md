@@ -1,0 +1,68 @@
+# HCWM 3.2R–3.15 | What does the controller know about its own next move?
+
+**Last completed experiment — 3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
+
+The directory name records the initial import through 3.14. It also contains 3.15. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+
+## What changed the conclusion
+
+Suppose two internal states give the same answer score and the same two preferences for checking. Now invert the same eight neural units in both. Will the controller respond differently? If so, can the learned monitor anticipate which response will change?
+
+We held all three visible scores fixed, applied the same change, and tested a monitor that had never trained on these constructed pairs. A previous calibration movement indicated which channel controlled the scored outcome. We reversed both the causal connection and the order of the channels. Each row below conditions on one event changing while the other stayed the same. The percentage is how often the model chose correctly between acting and taking an outside option. Intervals represent variation across 24 base networks.
+
+| Event and task | Eligible pairs | Delayed model, 95% interval | Score-only | Same inputs, direct policy | Delayed minus direct, points |
+|---|---:|---:|---:|---:|---:|
+| Answer · majority | 10,015 | 62.15% [61.01, 63.30] | 50% | 58.81% | 3.34 [1.87, 4.81] |
+| Answer · parity | 12,266 | 61.05% [59.91, 62.19] | 50% | 58.56% | 2.49 [1.19, 3.78] |
+| Check · majority | 22,861 | 61.84% [60.43, 63.25] | 50% | 60.09% | 1.75 [0.40, 3.11] |
+| Check · parity | 20,372 | 61.12% [59.80, 62.44] | 50% | 59.00% | 2.12 [0.94, 3.31] |
+
+**Interpretation.** The score-only control must average 50% because its inputs are identical under the two channel orders while the correct action reverses. The important observation is that the full models use the additional information. Each clears chance on both factors. The delayed model fell short of the 70% criterion in every row. Both routes were correct together on only 31–33% of pairs, below 60%. No paired advantage over the direct policy reached the required five points. The delayed model sees the stakes after encoding the channel states. The direct learner sees them from the start. Either one could learn implicit representations.
+
+The solver retained 182,088 of 393,216 candidate pairs before event filtering. For every retained pair the underlying baseline scores differed by less than 0.00001, and both channels received exactly the first score vector. All original-state answer and check decisions matched the C++ simulator. The second states are constructed and may be uncommon in natural histories. These results are conditional on a change, not deployment accuracy. See [plan](PLAN15.md), [implementation](matched.py), [seed-level results](results/matched_seeds.csv) and [summary](results/matched_summary.csv).
+
+## Reconstruction and failures
+
+The supplied archive ended at HCWM 3.1. The suffix R identifies new experiments inspired by incomplete conversation notes. The original 3.2–3.10 source, checkpoints, hyperparameters and complete criteria were unavailable. The reconstructed stages share datasets and some stages analyze a previous fit. They are not independent replications of the reported numbers. All subsequent experiments use frozen 3.1 base networks with separately trained monitors. This does not demonstrate that a single agent developed from infancy or learned using a local Hebbian rule.
+
+| Study | Majority / parity | What limits the inference |
+|---|---|---|
+| [3.2R](results/early_summary.csv) | Supervised answer ranking 99.9% / 99.8%, checking 95.8% / 94.6% | A score-only learner already reached 95.9% / 91.6% and 91.9% / 88.7%. Ranking uses two alternatives with different outcomes. |
+| 3.3R–3.4R | Correct product after an answer edit 71.2% / 68.7%, after a joint edit 79.0% / 75.5% | A signed payout reveals the selected event. Probe directions use analyst labels. |
+| [3.5R](results/utility_summary.csv) | Savings versus random per 100 decisions 0.56 / 0.60 | The preference control saved 0.84 / 0.84. |
+| 3.6R–3.7R | Nonlinear decoder ranked discarded answers at 80.8% / 78.0%. Single-answer accuracy was 65.8% / 63.7%. | The relative ranking advantage over the score-only model included zero on both tasks. |
+| 3.8R–3.9R | Blocked correction on the original task 55.7% / 53.5%. With a random goal and reversible buttons 97.9% / 97.2%. | The latter objective rewards matching a supplied goal. It changes both goal and motor conditions. |
+| 3.10R | Identical recorded consequences yielded identical payouts. | This is a computational identity, not an independently trained external observer. |
+| [3.11](results/agency_summary.csv) | Conflicting routes 67.6% / 68.2%. Both correct 46.3% / 47.1%. | Swapping the active channel hurt more than swapping the idle one, but the preference control showed a similar pattern. |
+| [3.12](results/collision_summary.csv) | Reversal 85.5% / 80.7%. Score-only 88.9% / 86.9%. | Either event suffices for the selected cases. The physical utility tie did not guarantee equal predicted utility. |
+| [3.13](results/audit_summary.csv) | Answer alone 85.6% / 77.8%, check alone 62.1% / 60.9% | The score-only policy beat the delayed one on both factors. |
+| [3.14](results/invert_summary.csv) | After sign inversions, checking 71.7% / 69.9%, score-only 63.7% / 62.6%, direct 70.4% / 68.7% | Check edits transferred only 0.022 / 0.019 normalized units above random, below 0.30. Answer edits also changed the check readout by 0.383 / 0.337, above 0.15. |
+
+A linear edit may miss a distributed or nonlinear mechanism. Failure to meet these criteria leaves both an implicit self-model and a simpler policy viable. None of these tests identifies subjective experience.
+
+## Design and statistical scope
+
+- The [first plan](PLAN.md) describes the two source splits and the test. Each seed has 32,768 training contexts, 8,192 calibration contexts and 16,384 test contexts per generated stream. Test tasks are majority and parity. Readout bits 0, 1 and 2 form the training tasks. Pairings of eight groups of neural units are held out. The initial archived networks had already learned the target tasks. A frozen controller's internal state evolves under the unperturbed policy. Edited paths are counterfactual branches.
+- [3.12](PLAN12.md) removed revised responses from the payoff. Acting earns a goal match minus the fee for requesting help. In the training data a realized payoff can indirectly identify an event. The monitor never receives a dedicated forecast target in 3.11–3.15. A simulator supplies the perturbation description, the calibration channel, and the goal. The 3.11 channels use independent changes. From 3.12 onward the two channels receive the same proposed change. [3.13](PLAN13.md) separates the two factors. [3.14](PLAN14.md) changes the operation and exposure schedule together. The cross-version gain cannot be assigned to either alone.
+- Every result averages over the same 24 independently trained base seeds. The effective sample size is 24. The 480 NPZ files include probes, encoders and parameter copies. They do not represent 480 independent agents. Intervals are nominal two-sided Student t intervals over seeds, paired for comparisons, without multiplicity correction. Every failed condition is retained. The plans were local commitments before scoring, without external preregistration. The GitHub import for the early experiments happened after the runs.
+- During 3.12 the first 12 calibration fits failed due to a NumPy indexing error. Correcting the row indexing and rerunning those seeds restored the planned paired calibration. No seed was discarded. The entire corrected pipeline was independently rerun from a clean directory on the same host.
+
+## Recovery and reproduction
+
+Use a fresh clone on Linux with g++ and Python 3.12. The recorded build used g++ 14.2 and the versions in [requirements.txt](requirements.txt). The full replay regenerates several GB of temporary data. Allow about 8 GB of disk space. The commands assume the current directory is this experiment folder.
+
+```bash
+python -m pip install -r requirements.txt
+python unpack.py
+python check.py
+```
+
+This checks the saved files without retraining. For a full repeat run the following in a disposable checkout. Script outputs overwrite local results. Exact last-bit agreement may depend on CPU, compiler and numerical library.
+
+```bash
+bash reproduce.sh
+python compare_saved.py
+git diff --exit-code -- results
+```
+
+The clean replay reproduced all 24 baseline evaluations byte for byte, all 3,192 saved arrays across 480 NPZ files, 168 raw JSON results and all 14 results CSVs. This verifies computational reproducibility in the tested environment. It is not an independent scientific replication. The archived baseline source, prior weights and protocols are in [the original archive](archives/HCWM26-31-research.zip). Each additional ZIP contains stage outputs. Check their [SHA-256 digests](archives.sha256) before use. Generated C++ variants are built from [generate.cpp](generate.cpp) by the corresponding shell scripts.
