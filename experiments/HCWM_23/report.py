@@ -10,8 +10,9 @@ from data import WORLDS
 
 work,dest=map(Path,sys.argv[1:])
 def collect(prefix,file):
-    data=pd.concat([pd.read_csv(work/f'{prefix}{i}.csv',float_precision='round_trip')
+    data=pd.concat([pd.read_csv(work/f'{prefix}{i}.csv',keep_default_na=False,na_values=[''],float_precision='round_trip')
                     for i in range(32)],ignore_index=True)
+    assert set(data.world.drop_duplicates()) in (set(WORLDS),set(WORLDS)|{'reference'})
     data.to_csv(dest/file,index=False,float_format='%.10g')
     return data
 
