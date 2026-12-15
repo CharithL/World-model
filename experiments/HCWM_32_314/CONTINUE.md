@@ -1,16 +1,18 @@
-# Active checkpoint · HCWM 3.25
+# Continue from HCWM 3.25
 
-The [3.25 protocol](study325/PLAN.md) and source are published. If no results commit exists yet, use the reproduction command in the plan from a clean checkout. The last completed study is 3.24. Publish every result, including failures, before continuing.
+[3.25](study325/README.md) is complete and verified. The [replay commands](study325/RUN_LOG.md) regenerate all results. Knowing which body was active helped all four endpoints. Keeping sixteen separate time bins did not resolve autonomous identification. Next unused number is 3.26. Test interactions at fixed observations, then the effect of retaining previous action strengths. Keep privileged identity out of fitting. Follow [WORKFLOW.md](WORKFLOW.md).
 
-# Continue from HCWM 3.24
+## Earlier recovery points
 
-**Last completed study is [3.24](study324/README.md). Next unused number is 3.25.** On hcwm-23 the 3.22, 3.23 and 3.24 completed runs were each reproduced in a second directory. All 3.24 files are saved and no training process needs to stay alive. Independent Level 9 remains unresolved.
+### HCWM 3.24
+
+[3.24 report](study324/README.md). On hcwm-23 the 3.22, 3.23 and 3.24 completed runs were each reproduced in a second directory. All 3.24 files are saved and no training process needs to stay alive. Independent Level 9 remains unresolved.
 
 ## Result to carry forward
 
 [3.22](study322/README.md) showed a network could largely ignore unreliable movement. [3.23](study323/README.md) passed all seven reliability bounds with supplied maps. A simpler counter still scored higher. [3.24](study324/README.md) removed those maps. On opposite rankings the model achieved only 50.20–50.46% in the four tests. Ten of twenty bounds passed. These experiments have different outcomes and their headline percentages are not directly comparable.
 
-## Suggested 3.25, not run
+### Original 3.25 proposal, now tested
 
 Separate missing information from a learning failure. On fresh matched episodes, first measure how reliably an evaluation-only diagnostic with known active channel can order the responses when given the same compressed state history. Compare it with an otherwise matched learner using the uncompressed sequence. Include a shuffled-route control and a simple similarity baseline. Hold the marginal outcome rates, input history and interventions fixed. Preserve the active-versus-partner opposite-order subset as a primary endpoint, separately for answers and checking. Keep privileged inputs outside the autonomous learner. Publish the plan, executable code and criteria first, verify that commit, then run and save results in a different commit. See [workflow](WORKFLOW.md).
 
