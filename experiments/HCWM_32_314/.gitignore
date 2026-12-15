@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+cache/
+audit/
+fresh/
+invert/
+generate
+base/
+original/
+weights/
+results/*.json
+*.raw
