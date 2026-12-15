@@ -1,0 +1,22 @@
+../HCWM_22/sim.cpp: OK
+../HCWM_22/passive.csv: OK
+../HCWM_22/passive_600.csv: OK
+../HCWM_22/lifetimes.csv: OK
+../HCWM_22/lifetimes_600.csv: OK
+contrasts.csv: OK
+diagnostic.csv: OK
+exact.csv: OK
+historical.csv: OK
+histories.csv: OK
+history_summary.csv: OK
+play.csv: OK
+play_summary.csv: OK
+scores.csv: OK
+576 fresh aggregate lifespans equal the original life() replay exactly.
+384 archived baseline lifespans agree to published precision in lifetimes.csv
+384 archived baseline lifespans agree to published precision in lifetimes_600.csv
+Matched high_covariance exact net = 0.26619953
+Matched lr exact net = 0.05779685
+Matched optimal exact net = 0.26918134
+Matched sorted exact net = 0.10925623
+Both registered panels agree with the post hoc matched calculation within 1.5 net points.
