@@ -1,6 +1,16 @@
-# Continue from HCWM 3.23
+# Continue from HCWM 3.24
 
-The latest completed study is [3.23](study323/README.md). The seven reliability bounds passed with supplied maps. A match counter performed better. Keep [3.22](study322/README.md) as a negative result. Both studies were replayed successfully. The next experiment is [3.24](study324/PLAN.md). Its source and plan are staged for a fresh run. Run 'JOBS=4 bash study324/run.sh' here and save the outputs separately. Follow the [publication workflow](WORKFLOW.md).
+**Last completed study is [3.24](study324/README.md). Next unused number is 3.25.** On hcwm-23 the 3.22, 3.23 and 3.24 completed runs were each reproduced in a second directory. All 3.24 files are saved and no training process needs to stay alive. Independent Level 9 remains unresolved.
+
+## Result to carry forward
+
+[3.22](study322/README.md) showed a network could largely ignore unreliable movement. [3.23](study323/README.md) passed all seven reliability bounds with supplied maps. A simpler counter still scored higher. [3.24](study324/README.md) removed those maps. On opposite rankings the model achieved only 50.20–50.46% in the four tests. Ten of twenty bounds passed. These experiments have different outcomes and their headline percentages are not directly comparable.
+
+## Suggested 3.25, not run
+
+Separate missing information from a learning failure. On fresh matched episodes, first measure how reliably an evaluation-only diagnostic with known active channel can order the responses when given the same compressed state history. Compare it with an otherwise matched learner using the uncompressed sequence. Include a shuffled-route control and a simple similarity baseline. Hold the marginal outcome rates, input history and interventions fixed. Preserve the active-versus-partner opposite-order subset as a primary endpoint, separately for answers and checking. Keep privileged inputs outside the autonomous learner. Publish the plan, executable code and criteria first, verify that commit, then run and save results in a different commit. See [workflow](WORKFLOW.md).
+
+## Restore and verify
 
 From the repository root, use a clean checkout of hcwm-23.
 
@@ -8,11 +18,13 @@ From the repository root, use a clean checkout of hcwm-23.
 cd experiments/HCWM_32_314
 python -m pip install -r requirements.txt
 python unpack.py
-for v in 322 323; do
+for v in 322 323 324; do
   sha256sum -c study$v/protocol.sha256
   (cd study$v && sha256sum -c outputs.sha256)
 done
 ```
+
+Run 'JOBS=4 bash study324/run.sh' in a fresh copy to regenerate the latest study. Compare the generated files to the saved checksums. The two regression fits are in study324/weights.npz. See [the 3.24 guide](study324/README.md) for the array layout.
 
 Run 'JOBS=4 bash study323/run.sh' to reproduce 3.23 in a fresh copy. To evaluate without training, extract study323/checkpoint.zip and use Interactions.load from study323/policy.py. The files adapt0 through adapt3, blind0 through blind3 and direct0 through direct3 have NPZ format. Set direct=True for the last group. The prior baseline uses study322/checkpoint.zip and study321/checkpoint.zip.
 

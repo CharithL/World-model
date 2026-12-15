@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.23 | What does the controller know about its own next move?
+# HCWM 3.2R–3.24 | What does the controller know about its own next move?
 
-**Latest result · [3.23](study323/README.md).** The selector tracked the active channel in 90.31% of matched episodes with reliable or inverted movement. The simple match counter scored 94.98%. The selector still used supplied body maps. Independent Level 9 remains unresolved. [Restart instructions](CONTINUE.md).
+**Latest result · [3.24](study324/README.md).** Without supplied body maps, answer ordering reached 68.98% on majority and 65.66% on parity. When the two bodies gave opposite rankings, all four scores were near chance. Ten of twenty criteria passed. Independent Level 9 remains unresolved. [Restart here](CONTINUE.md).
+
+**[3.23](study323/README.md).** The selector tracked the active channel in 90.31% of matched episodes with reliable or inverted movement. The simple match counter scored 94.98%. The selector still used supplied body maps. Independent Level 9 remains unresolved. [Restart instructions](CONTINUE.md).
 
 **[3.22](study322/README.md).** With matched normal and inverted movement, channel accuracy was 60.60%. The movement-free model scored 60.54% and a recent-match counter 94.99%. The reliability claim failed.
 
