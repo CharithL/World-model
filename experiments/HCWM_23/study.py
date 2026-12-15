@@ -22,7 +22,7 @@ def run(index,exe,folder):
         subprocess.run([exe,str(seed)],check=True,stdout=out)
     scenes,u,b,cpp=read(f,seed)
     f.unlink()
-    cache,save,metrics,choices,traces={},{},[],[],[]
+    cache,save,metrics,choices,traces={},{},[],[],{}
     trace_rows=[]
     tests=['legacy','switch','matched','shuffled']
     info=dict(panel=panel,seed=index)
