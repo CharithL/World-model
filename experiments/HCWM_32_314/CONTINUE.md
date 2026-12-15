@@ -1,10 +1,10 @@
-# Active checkpoint · HCWM 3.26
+# Continue from HCWM 3.26
 
-The [3.26 plan](study326/PLAN.md) and code are published. If study326/results/outputs.sha256 is absent, use the command in the plan. If present, verify or replay the outputs before extending the study. Keep the fixed-input and extra-memory conditions distinct.
+[3.26](study326/README.md) finished. [Reproduction](study326/RUN_LOG.md) matched every saved output. The memory intervention helped, but the hand-coded counter did better. Next unused number is 3.27. Test evolutionary pressure on the same evidence, with equal mutation budgets and a placebo survival condition. Publish and verify plans and code before running.
 
-# Continue from HCWM 3.25
+## Recovery for HCWM 3.25
 
-[3.25](study325/README.md) is complete and verified. The [replay commands](study325/RUN_LOG.md) regenerate all results. Knowing which body was active helped all four endpoints. Keeping sixteen separate time bins did not resolve autonomous identification. Next unused number is 3.26. Test interactions at fixed observations, then the effect of retaining previous action strengths. Keep privileged identity out of fitting. Follow [WORKFLOW.md](WORKFLOW.md).
+[3.25](study325/README.md) is complete and verified. The [replay commands](study325/RUN_LOG.md) regenerate all results. Knowing which body was active helped all four endpoints. Keeping sixteen separate time bins did not resolve autonomous identification. 3.26 tested interactions and retained action strengths. Keep privileged identity out of fitting. Follow [WORKFLOW.md](WORKFLOW.md).
 
 ## Earlier recovery points
 
