@@ -38,6 +38,7 @@ bash run.sh
 - [HCWM 2.1 | Can an agent tell a change in itself from a change outside?](experiments/HCWM_21/README.md)
 - [HCWM 2.2 | Can an agent locate a fault from how its errors look?](experiments/HCWM_22/README.md)
 - [HCWM 2.2A | Can a shortcut pass the passive fault test?](experiments/HCWM_22A/README.md)
+- [HCWM 2.3 | When should a recurrent predictor add a signal?](experiments/HCWM_23/README.md)
 - [HCWM 2.6–3.1 archive and 3.2R–3.21 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
 
 An external review of 0.x to 2.1, which motivated 2.2, is in [REVIEW.md](REVIEW.md).

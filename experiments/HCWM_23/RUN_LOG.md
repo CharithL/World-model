@@ -11,3 +11,11 @@ Correction before retry: initialize the trace collector as a dictionary. Preserv
 Verified all files before restarting. All 32 replicates finished. Aggregation then stopped at the first checkpoint lookup. The CSV reader interpreted the literal world name "null" as missing. Examination of the output identifiers confirmed one empty world per seed. The intermediate CSVs and empty zip are excluded from publication.
 
 Correction before retry: parse only empty fields as missing and require the complete world set during collection. No change to simulation, learning, routing, evaluation, sample size, or thresholds. Publish and verify first. Start a complete run from scratch. A separate three-worker replay already running the identical simulation and training code can use the verified CSV fix before aggregation.
+
+## Completed run, f243cfe715896c7ad8cba05211281027a7545a43
+
+Published and verified the reader correction before restarting. The five-worker run started from seed 0 and completed all 32 seeds. Each seed required 11 distinct fits, giving 352 fits in the full run. All gradient, simulator comparison and archive integrity checks passed. Both panels passed all 26 criteria each.
+
+A separate three-worker replay used a second copy of the source fetched from GitHub. Simulation and training started at dc8c045. The only subsequent program change was to report.py, updated to f243cfe before the replay invoked it. All seven CSV files, all 16 checkpoint archives and the checksum manifest were byte-identical across the two completed runs. The three intermediate tables from the second attempt also matched the completed tables after restoring the missing world name. No thresholds or sample sizes changed.
+
+This verifies reproducibility in one environment with different worker counts. The replay uses the same code and seeds and contributes no extra statistical observations.

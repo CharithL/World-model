@@ -1,0 +1,9 @@
+panel,world,screened,expanded,correct_deployment,residual_pick,marginal_pick,conditional_count_pick
+first,known,0,0,16,,,
+first,missing,16,16,16,16.00000000,16.00000000,16.00000000
+first,joint,16,16,16,16.00000000,3.00000000,16.00000000
+first,null,0,0,16,,,
+confirm,known,0,0,16,,,
+confirm,missing,16,16,16,16.00000000,16.00000000,16.00000000
+confirm,joint,16,16,16,16.00000000,3.00000000,16.00000000
+confirm,null,0,0,16,,,

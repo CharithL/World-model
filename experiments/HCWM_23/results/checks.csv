@@ -1,0 +1,53 @@
+panel,world,criterion,rule,threshold,observed,passed
+first,reference,supervised vs zero,lower bound >,0.00000000,0.08790427,True
+first,known,correct deployment count,count >=,15.00000000,16.00000000,True
+first,known,base minus core loss,lower bound >,0.00100000,0.03214680,True
+first,known,shuffled null,max abs bound <,0.03000000,0.00662231,True
+first,missing,correct deployment count,count >=,14.00000000,16.00000000,True
+first,missing,core minus deployed loss,lower bound >,0.00100000,0.02992422,True
+first,missing,sham minus deployed loss,lower bound >,0.00100000,0.03530189,True
+first,missing,deployed minus core switch,lower bound >,0.00000000,0.40852273,True
+first,missing,swap_b minus swap_x switch,lower bound >,0.00000000,0.41462676,True
+first,missing,deployed minus core life,lower bound >,0.00000000,8.30444031,True
+first,missing,deployed minus core matched,lower bound >,0.00000000,0.01495361,True
+first,missing,trained minus untrained probe,lower bound >,0.00000000,0.42562534,True
+first,missing,target minus random damage,lower bound >,0.00000000,0.08469429,True
+first,missing,shuffled null,max abs bound <,0.03000000,0.00665283,True
+first,joint,correct deployment count,count >=,14.00000000,16.00000000,True
+first,joint,core minus deployed loss,lower bound >,0.00100000,0.03033046,True
+first,joint,sham minus deployed loss,lower bound >,0.00100000,0.03559685,True
+first,joint,deployed minus core switch,lower bound >,0.00000000,0.41102474,True
+first,joint,swap_b minus swap_x switch,lower bound >,0.00000000,0.41455841,True
+first,joint,deployed minus core life,lower bound >,0.00000000,8.56981812,True
+first,joint,deployed minus core matched,lower bound >,0.00000000,0.01419067,True
+first,joint,trained minus untrained probe,lower bound >,0.00000000,0.42504483,True
+first,joint,target minus random damage,lower bound >,0.00000000,0.07613802,True
+first,joint,shuffled null,max abs bound <,0.03000000,0.00726318,True
+first,null,correct deployment count,count >=,15.00000000,16.00000000,True
+first,null,shuffled null,max abs bound <,0.03000000,0.00000000,True
+confirm,reference,supervised vs zero,lower bound >,0.00000000,0.09151489,True
+confirm,known,correct deployment count,count >=,15.00000000,16.00000000,True
+confirm,known,base minus core loss,lower bound >,0.00100000,0.03213124,True
+confirm,known,shuffled null,max abs bound <,0.03000000,0.00827026,True
+confirm,missing,correct deployment count,count >=,14.00000000,16.00000000,True
+confirm,missing,core minus deployed loss,lower bound >,0.00100000,0.03083934,True
+confirm,missing,sham minus deployed loss,lower bound >,0.00100000,0.03591162,True
+confirm,missing,deployed minus core switch,lower bound >,0.00000000,0.39543198,True
+confirm,missing,swap_b minus swap_x switch,lower bound >,0.00000000,0.40751394,True
+confirm,missing,deployed minus core life,lower bound >,0.00000000,8.74084320,True
+confirm,missing,deployed minus core matched,lower bound >,0.00000000,0.01266479,True
+confirm,missing,trained minus untrained probe,lower bound >,0.00000000,0.42425972,True
+confirm,missing,target minus random damage,lower bound >,0.00000000,0.08347770,True
+confirm,missing,shuffled null,max abs bound <,0.03000000,0.01040649,True
+confirm,joint,correct deployment count,count >=,14.00000000,16.00000000,True
+confirm,joint,core minus deployed loss,lower bound >,0.00100000,0.03082163,True
+confirm,joint,sham minus deployed loss,lower bound >,0.00100000,0.03587008,True
+confirm,joint,deployed minus core switch,lower bound >,0.00000000,0.40334987,True
+confirm,joint,swap_b minus swap_x switch,lower bound >,0.00000000,0.40068580,True
+confirm,joint,deployed minus core life,lower bound >,0.00000000,8.68060150,True
+confirm,joint,deployed minus core matched,lower bound >,0.00000000,0.01281738,True
+confirm,joint,trained minus untrained probe,lower bound >,0.00000000,0.42390902,True
+confirm,joint,target minus random damage,lower bound >,0.00000000,0.09906872,True
+confirm,joint,shuffled null,max abs bound <,0.03000000,0.00921631,True
+confirm,null,correct deployment count,count >=,15.00000000,16.00000000,True
+confirm,null,shuffled null,max abs bound <,0.03000000,0.00000000,True
