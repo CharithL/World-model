@@ -6,7 +6,11 @@ Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world e
 
 ## Latest verified runs on hcwm-23
 
-- [HCWM 3.24](experiments/HCWM_32_314/study324/README.md) removed supplied maps. Performance fell to chance when controllers ranked interventions in opposite directions. [Restart here](experiments/HCWM_32_314/CONTINUE.md).
+- [HCWM 3.30](experiments/HCWM_32_314/study330/README.md) replicated 86.28% identification in the familiar setting and found 62.60% when switch rates were exchanged. [Restart and verify the saved runs](experiments/HCWM_32_314/CONTINUE.md).
+- [HCWM 3.29](experiments/HCWM_32_314/study329/README.md) learned to identify the active controller from ordinary action prediction. Its recurrent state affected behavior. Independent reflective self-modelling remains unresolved.
+- [HCWM 3.25–3.28](experiments/HCWM_32_314/README.md) tested information, historical scores, evolutionary pressure and the effect of supervision.
+
+- [HCWM 3.24](experiments/HCWM_32_314/study324/README.md) removed supplied maps. Performance fell to chance when controllers ranked interventions in opposite directions.
 - [HCWM 3.23](experiments/HCWM_32_314/study323/README.md) reached 90.31% matched controller identification. A simple counter achieved 94.98%.
 - [HCWM 3.22](experiments/HCWM_32_314/study322/README.md) preserved a failed reliability test.
 - [Parallel counterfactual experiments](experiments/HCWM_counterfactual/README.md) distinguish current preferences from anticipation and compare a passive observer.
@@ -47,7 +51,7 @@ bash run.sh
 - [HCWM 2.2 | Can an agent locate a fault from how its errors look?](experiments/HCWM_22/README.md)
 - [HCWM 2.2A | Can a shortcut pass the passive fault test?](experiments/HCWM_22A/README.md)
 - [HCWM 2.3 | When should a recurrent predictor add a signal?](experiments/HCWM_23/README.md)
-- [HCWM 2.6–3.1 archive and 3.2R–3.24 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
+- [HCWM 2.6–3.1 archive and 3.2R–3.30 | Does the agent use hidden information about its own computation?](experiments/HCWM_32_314/README.md)
 
 An external review of 0.x to 2.1, which motivated 2.2, is in [REVIEW.md](REVIEW.md).
 

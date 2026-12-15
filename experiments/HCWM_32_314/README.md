@@ -1,6 +1,18 @@
-# HCWM 3.2R–3.24 | What does the controller know about its own next move?
+# HCWM 3.2R–3.30 | What does the controller know about its own next move?
 
-**Latest result · [3.24](study324/README.md).** Without supplied body maps, answer ordering reached 68.98% on majority and 65.66% on parity. When the two bodies gave opposite rankings, all four scores were near chance. Ten of twenty criteria passed. Independent Level 9 remains unresolved. [Restart here](CONTINUE.md).
+**Latest result · [3.30](study330/README.md).** The frozen recurrent selector identified the active body with 86.28% accuracy in familiar conditions. When the sensor and controller switching rates were exchanged, accuracy fell to 62.60%. Keeping the last matching body then scored 82.91%. [Resume from this checkpoint](CONTINUE.md).
+
+**[3.29](study329/README.md).** Predicting ordinary actions yielded 86.48% controller identification without identity labels. A matched opposite-history state transplant reduced accuracy to 13.53%. Both checking outputs missed the transfer criterion. The agent still received both bodies' action scores. Independent Level 9 remains unresolved.
+
+**[3.28](study328/README.md).** The same recurrent architecture reached 53.49% identification on reward alone and 85.28% with explicit identity supervision.
+
+**[3.27](study327/README.md).** Matched evolutionary selection showed a small benefit of extra survival pressure when action histories were supplied. Neither information condition met the full criterion.
+
+**[3.26](study326/README.md).** Recording historical action strengths improved controller identification from 52.53% to 79.29%. A fixed counter did better.
+
+**[3.25](study325/README.md).** The evidence predicted responses better when the evaluator identified the active stream. Keeping sixteen time positions in a linear regression did not resolve the ambiguity.
+
+**[3.24](study324/README.md).** Without supplied body maps, answer ordering reached 68.98% on majority and 65.66% on parity. When the two bodies gave opposite rankings, all four scores were near chance. Ten of twenty criteria passed. Independent Level 9 remains unresolved. [Restart here](CONTINUE.md).
 
 **[3.23](study323/README.md).** The selector tracked the active channel in 90.31% of matched episodes with reliable or inverted movement. The simple match counter scored 94.98%. The selector still used supplied body maps. Independent Level 9 remains unresolved. [Restart instructions](CONTINUE.md).
 
@@ -20,7 +32,7 @@
 
 **3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
 
-The directory name records the initial import through 3.14. It also contains the follow-ups through 3.21. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+The directory name records the initial import through 3.14. It also contains the follow-ups through 3.30. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
 
 ## What changed the conclusion in 3.15
 

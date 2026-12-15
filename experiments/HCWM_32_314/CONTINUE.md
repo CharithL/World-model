@@ -1,26 +1,41 @@
-# Active checkpoint · HCWM 3.30
+# Resume after HCWM 3.30
 
-[3.30](study330/PLAN.md) tests the frozen networks against a last-match rule on matched sensor changes. If study330/results/outputs.sha256 is absent, run the published plan from a clean checkout. Otherwise check the results and replay before moving on.
+**Last verified study** [3.30](study330/README.md) on hcwm-23. **Next unused number** 3.31. No running job is required to recover the work. Independent Level 9 remains unresolved. Read the [publication workflow](WORKFLOW.md) before running new code. Publish every code change first, then every result, including failures, to GitHub.
 
-# Continue from HCWM 3.29
+## What to carry forward
 
-[3.29](study329/README.md) finished and its [replay](study329/RUN_LOG.md) matched. Controller accuracy reached 86.48% from ordinary action prediction. Test a most-recent-informative-event baseline in 3.30. Two check endpoints still missed their thresholds. Keep the old criteria intact.
+Predicting ordinary behavior taught a recurrent state to identify the active controller without identity labels. It still used two separate streams of action scores. The strongest evidence for memory use is the 3.29 matched-state transplant. The most important weakness is the 3.30 change in how often control and sensor polarity switch. Good identification did not consistently improve choices over a simple last-match strategy.
 
-## Recovery for HCWM 3.28
+| Study | Source checkpoint | First outputs | Findings and replay |
+|---|---|---|---|
+| 3.25 | [8fe3d0e](https://github.com/CharithL/World-model/commit/8fe3d0ea94fb8bc54ac4a8f99116c62db91d9082) | [80e1f4f](https://github.com/CharithL/World-model/commit/80e1f4ff82080212655197abf0972c0c6ccf4090) | [Known controller helped](study325/README.md) · [Replay](study325/RUN_LOG.md) |
+| 3.26 | [4c39f43](https://github.com/CharithL/World-model/commit/4c39f433d49e9f6b6b8e0255a3f0685b68244a0b) | [207ff5b](https://github.com/CharithL/World-model/commit/207ff5bd9af73b35aa5f6ce121e86a4ee2889858) | [Extra action history helped](study326/README.md) · [Replay](study326/RUN_LOG.md) |
+| 3.27 | [8922664](https://github.com/CharithL/World-model/commit/8922664731c307871171cffb7e6a526a2a999bd3) | [7dc2633](https://github.com/CharithL/World-model/commit/7dc263347be66c23e9ec4d2bd83233007c09e0da) | [Limited selection benefit](study327/README.md) · [Replay](study327/RUN_LOG.md) |
+| 3.28 | [baa654e](https://github.com/CharithL/World-model/commit/baa654eb1fc5ffe4db470c266d0c498a73f8ec5c) | [5289756](https://github.com/CharithL/World-model/commit/5289756f2ce5d901829dda1bb667b0536f3ba00a) | [Payoff training fell behind identity supervision](study328/README.md) · [Replay](study328/RUN_LOG.md) |
+| 3.29 | [c6a42a7](https://github.com/CharithL/World-model/commit/c6a42a7b2274c06c28fe389dea30f8faa02529bd) | [79eb181](https://github.com/CharithL/World-model/commit/79eb181856a8182d2d315ceb4b9818d54985f038) | [Recurrent tracking from ordinary actions](study329/README.md) · [Replay](study329/RUN_LOG.md) |
+| 3.30 | [89f424d](https://github.com/CharithL/World-model/commit/89f424d0046d2614adaea649f00459ac3cfc95e2) | [3c3d05a](https://github.com/CharithL/World-model/commit/3c3d05ac1871148d8475dea64823ad5fed809d43) | [Reversal and last-match test](study330/README.md) · [Replay](study330/RUN_LOG.md) |
 
-[3.28](study328/README.md) and its [replay](study328/RUN_LOG.md) finished. The online selector reached 53.49% with reward and 85.28% with privileged training identities. 3.29 used naturally observed responses without hidden identity labels.
+## Verify and replay
 
-## Recovery for HCWM 3.27
+Use a clean checkout of hcwm-23. From the repository root run the following.
 
-[3.27](study327/README.md) and its [replay](study327/RUN_LOG.md) are complete. Stronger survival pressure gave a small gain with supplied scores. The full criterion failed. 3.28 tested a small online learner. Keep auxiliary identity diagnostics separate from payoff learning.
+```bash
+cd experiments/HCWM_32_314
+python -m pip install -r requirements.txt
+python unpack.py
+for v in 325 326 327 328 329 330; do
+  sha256sum -c study$v/protocol.sha256
+  (cd study$v/results && sha256sum -c outputs.sha256)
+done
+JOBS=3 bash study330/run.sh study330/replay
+(cd study330/replay && sha256sum -c ../results/outputs.sha256)
+```
 
-## Recovery for HCWM 3.26
+Use a new output directory for each run. No fitting is necessary to replay 3.30. It reads the 3.26 base values from [models.npz](study326/results/models.npz) and four dense predictors with their decoders from [models.zip](study329/results/models.zip). The 3.30 function load in study.py restores both parts of the recurrent predictors. The other study run scripts accept the same output-directory argument. A replay verifies determinism and contributes no new statistical observations.
 
-[3.26](study326/README.md) finished. [Reproduction](study326/RUN_LOG.md) matched every saved output. The memory intervention helped, but the hand-coded counter did better. 3.27 tested evolutionary pressure. Publish and verify plans and code before running.
+## Proposed 3.31, not run
 
-## Recovery for HCWM 3.25
-
-[3.25](study325/README.md) is complete and verified. The [replay commands](study325/RUN_LOG.md) regenerate all results. Knowing which body was active helped all four endpoints. Keeping sixteen separate time bins did not resolve autonomous identification. 3.26 tested interactions and retained action strengths. Keep privileged identity out of fitting. Follow [WORKFLOW.md](WORKFLOW.md).
+Can a single controller adapt within its lifetime when the source of apparent changes switches? Keep current commands and movements paired. Randomize whether the body or the sensor changes more often. Switch between these regimes without announcing the switch. Score recovery by the number of informative observations since the change. Give the learner only naturally observed responses. Hold out switching rates and new controller pairs where possible. Compare with the two last-match strategies, a history-dependent mixture of those strategies, hard and soft channel choices and an analyst-only filter with known transition laws. Preserve the separate answer and checking tests and the matched-state intervention. Test whether older observations change behavior when recent evidence is held fixed. A learner that changes which simple strategy it uses may demonstrate context tracking without independently representing itself.
 
 ## Earlier recovery points
 
@@ -50,7 +65,7 @@ for v in 322 323 324; do
 done
 ```
 
-Run 'JOBS=4 bash study324/run.sh' in a fresh copy to regenerate the latest study. Compare the generated files to the saved checksums. The two regression fits are in study324/weights.npz. See [the 3.24 guide](study324/README.md) for the array layout.
+Run 'JOBS=4 bash study324/run.sh' in a fresh copy to regenerate 3.24. Compare the generated files to the saved checksums. The two regression fits are in study324/weights.npz. See [the 3.24 guide](study324/README.md) for the array layout.
 
 Run 'JOBS=4 bash study323/run.sh' to reproduce 3.23 in a fresh copy. To evaluate without training, extract study323/checkpoint.zip and use Interactions.load from study323/policy.py. The files adapt0 through adapt3, blind0 through blind3 and direct0 through direct3 have NPZ format. Set direct=True for the last group. The prior baseline uses study322/checkpoint.zip and study321/checkpoint.zip.
 
