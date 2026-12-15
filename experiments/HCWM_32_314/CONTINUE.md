@@ -1,3 +1,7 @@
+# Active checkpoint · HCWM 3.30
+
+[3.30](study330/PLAN.md) tests the frozen networks against a last-match rule on matched sensor changes. If study330/results/outputs.sha256 is absent, run the published plan from a clean checkout. Otherwise check the results and replay before moving on.
+
 # Continue from HCWM 3.29
 
 [3.29](study329/README.md) finished and its [replay](study329/RUN_LOG.md) matched. Controller accuracy reached 86.48% from ordinary action prediction. Test a most-recent-informative-event baseline in 3.30. Two check endpoints still missed their thresholds. Keep the old criteria intact.
