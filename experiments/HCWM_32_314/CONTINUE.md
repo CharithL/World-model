@@ -1,10 +1,10 @@
-# Active checkpoint · HCWM 3.28
+# Continue from HCWM 3.28
 
-The [3.28 plan](study328/PLAN.md) and code are published. If study328/results/outputs.sha256 is absent, use the clean run command in the plan. Otherwise replay the results before extending the study. Keep the identity-trained copy and Bayesian reference separate from the autonomous model.
+[3.28](study328/README.md) and its [replay](study328/RUN_LOG.md) finished. The online selector reached 53.49% with reward and 85.28% with privileged training identities. Test naturally observed responses as a learning signal without hidden identity labels in 3.29.
 
-# Continue from HCWM 3.27
+## Recovery for HCWM 3.27
 
-[3.27](study327/README.md) and its [replay](study327/RUN_LOG.md) are complete. Stronger survival pressure gave a small gain with supplied scores. The full criterion failed. The next unused label is 3.28. Test whether a small online learner can remember evidence without a supplied history buffer. Keep auxiliary identity diagnostics separate from payoff learning.
+[3.27](study327/README.md) and its [replay](study327/RUN_LOG.md) are complete. Stronger survival pressure gave a small gain with supplied scores. The full criterion failed. 3.28 tested a small online learner. Keep auxiliary identity diagnostics separate from payoff learning.
 
 ## Recovery for HCWM 3.26
 
