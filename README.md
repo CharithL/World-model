@@ -6,6 +6,7 @@ Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world e
 
 ## Latest verified runs on hcwm-23
 
+- [HCWM 3.31](experiments/HCWM_32_314/study331/README.md) found within-lifetime adaptation after an unannounced change in feedback. Identification recovered from 66.27% to 90.03% after six informative observations. The primary intervention choices did not outperform a simpler adaptive rule.
 - [HCWM 3.30](experiments/HCWM_32_314/study330/README.md) replicated 86.28% identification in the familiar setting and found 62.60% when switch rates were exchanged. [Restart and verify the saved runs](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.29](experiments/HCWM_32_314/study329/README.md) learned to identify the active controller from ordinary action prediction. Its recurrent state affected behavior. Independent reflective self-modelling remains unresolved.
 - [HCWM 3.25–3.28](experiments/HCWM_32_314/README.md) tested information, historical scores, evolutionary pressure and the effect of supervision.

@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.30 | What does the controller know about its own next move?
+# HCWM 3.2R–3.31 | What does the controller know about its own next move?
 
-**Latest result · [3.30](study330/README.md).** The frozen recurrent selector identified the active body with 86.28% accuracy in familiar conditions. When the sensor and controller switching rates were exchanged, accuracy fell to 62.60%. Keeping the last matching body then scored 82.91%. [Resume from this checkpoint](CONTINUE.md).
+**Latest result · [3.31](study331/README.md).** After an unannounced feedback change, identification rose from 66.27% to 90.03% after six informative observations. At the scheduled query the learner reached 85.38% against 80.40% for an adaptive rule. The learner showed no clear advantage on intervention rankings. [Resume from this checkpoint](CONTINUE.md).
+
+**[3.30](study330/README.md).** The frozen recurrent selector identified the active body with 86.28% accuracy in familiar conditions. When the sensor and controller switching rates were exchanged, accuracy fell to 62.60%. Keeping the last matching body then scored 82.91%.
 
 **[3.29](study329/README.md).** Predicting ordinary actions yielded 86.48% controller identification without identity labels. A matched opposite-history state transplant reduced accuracy to 13.53%. Both checking outputs missed the transfer criterion. The agent still received both bodies' action scores. Independent Level 9 remains unresolved.
 

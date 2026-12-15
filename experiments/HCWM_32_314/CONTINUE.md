@@ -1,10 +1,26 @@
-# HCWM 3.31 source checkpoint
+# Resume after HCWM 3.31
 
-[Study 3.31](study331/README.md) tests within-lifetime adaptation to changes in body and sensor dynamics. The [plan](study331/PLAN.md) fixes the comparisons before execution. Verify the GitHub head and files before running any new code. Check for partial outputs and follow the [restart instructions](study331/README.md) first. The last completed study at this checkpoint is 3.30. Independent Level 9 remains unresolved.
+**Last verified study** [3.31](study331/README.md) on hcwm-23. **Next unused number** 3.32. All 17 output files matched byte for byte on replay. No running job or temporary file is required. Independent Level 9 remains unresolved.
 
-# Resume after HCWM 3.30
+[Published protocol and code](https://github.com/CharithL/World-model/commit/6e311aae8893f471707ec951467c5fa51e895896) · [First outputs](https://github.com/CharithL/World-model/commit/2b70285a72d12240106b57214fa3879b951d650b) · [Verification and replay](study331/RUN_LOG.md) · [Workflow](WORKFLOW.md)
 
-**Last verified study** [3.30](study330/README.md) on hcwm-23. **Next study** 3.31 (source checkpoint above). No running job is required to recover the work. Independent Level 9 remains unresolved. Read the [publication workflow](WORKFLOW.md) before running new code. Publish every code change first, then every result, including failures, to GitHub.
+## What to carry forward
+
+When the more frequent source of apparent movement changes shifted without warning, controller identification recovered from 66.27% at the change to 90.03% immediately after six informative observations on matched histories. The gap to stable controls fell from 19.28 to 0.86 points. At the separate scheduled query, accuracy was 85.38% against 80.40% for a simple adaptive mixture. Replacing the final state with an opposite-history state reduced accuracy to 14.44%. Both controller score streams and a previously learned decoder were supplied.
+
+The primary soft mixture of the learner's value forecasts scored 59.03% on opposing preferences. The simpler adaptive rule scored 59.37%. Hard selection by the same learner scored 61.38% descriptively. Four of twenty bounds failed. Keep the failed comparison and three failed checking bounds with any summary. All four weights, loss traces, per-pair measurements, audit, intervals and criteria are in [results](study331/results).
+
+## Restore and replay
+
+Check the remote head, this file and the latest study folder. Use a clean checkout of hcwm-23. See [run record](study331/RUN_LOG.md) for commands and model loading. A replay contributes no new observations. Publish and verify every new source revision on GitHub before compiling or running it. Save and verify all results, including failures, before replay or further studies.
+
+## Proposed 3.32, not run
+
+Does the choice of a controller translate into better intervention decisions on fresh episodes? Freeze the four 3.31 selectors, their corresponding 3.29 decoders and the 3.26 value model. Prospectively compare hard and soft choices for both the recurrent learner and the adaptive rule on the same observations. Include an analyst-only true-channel control to distinguish a routing error from an inaccurate value forecast. Measure identification on the very trials where the two controllers rank interventions oppositely, separately for answers and checks. Include held-out switch schedules, donor states and a control that removes both score streams. Masking only the inactive stream in a fixed slot could reveal the answer. Treat a score ablation in a frozen network as a dependence test. A positive independence claim would require a separately trained learner that never receives the inactive stream, along with a demonstration that the available information is sufficient. Fix the criteria and seeds before any new execution.
+
+# Earlier checkpoint after HCWM 3.30
+
+**Last verified study** [3.30](study330/README.md) on hcwm-23. This checkpoint preceded 3.31. No running job is required to recover the work. Independent Level 9 remains unresolved. Read the [publication workflow](WORKFLOW.md) before running new code. Publish every code change first, then every result, including failures, to GitHub.
 
 ## What to carry forward
 
