@@ -10,3 +10,4 @@ original/
 weights/
 results/*.json
 *.raw
+matchdata/
