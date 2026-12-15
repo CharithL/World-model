@@ -1,10 +1,16 @@
-# HCWM 3.2R–3.16 | What does the controller know about its own next move?
+# HCWM 3.2R–3.19 | What does the controller know about its own next move?
 
-**Last completed experiment — [3.16](study316/README.md).** Accuracy on answer conflicts dropped to 35–39% with an unfamiliar controller. This failed the transfer criteria.
+**Latest result · [3.19](study319/README.md).** A separate response predictor per controller repaired switching on the original cases and fresh trials. It achieved 87.1–95.4% accuracy on fresh conflicts using only the original 8,192 warm-up observations per body. This is calibrated transfer. Independent Level 9 remains unverified.
+
+**[3.18](study318/README.md).** A larger calibration procedure passed all engineering checks. A simpler variant did slightly better and became the basis of 3.19.
+
+**[3.17](study317/README.md).** Reordering hidden units alone damaged performance. Restoring their order repaired this control. Simple linear alignment failed between independently trained bodies.
+
+**[3.16](study316/README.md).** Accuracy on answer conflicts dropped to 35–39% with an unfamiliar controller. This failed the transfer criteria.
 
 **3.15.** The controller used hidden information beyond its visible response and checking scores. A direct policy with the same information also succeeded. Independent emergence of an integrated reflective self-model remains unverified.
 
-The directory name records the initial import through 3.14. It also contains 3.15 and 3.16. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
+The directory name records the initial import through 3.14. It also contains the follow-ups through 3.19. See the [workflow](WORKFLOW.md) for the required order of publication and execution. [The next experiment and handoff](CONTINUE.md) describe how to continue from the saved networks.
 
 ## What changed the conclusion in 3.15
 
@@ -70,3 +76,5 @@ git diff --exit-code -- results
 The clean replay reproduced all 24 baseline evaluations byte for byte, all 3,192 saved arrays across 480 NPZ files, 168 raw JSON results and all 14 results CSVs. This verifies computational reproducibility in the tested environment. It is not an independent scientific replication. The archived baseline source, prior weights and protocols are in [the original archive](archives/HCWM26-31-research.zip). Each additional ZIP contains stage outputs. Check their [SHA-256 digests](archives.sha256) before use. Generated C++ variants are built from [generate.cpp](generate.cpp) by the corresponding shell scripts.
 
 Run 3.16 separately with [its own instructions](study316/README.md#reproduction).
+
+For studies 3.17–3.19, use the separate study folders and reproduction commands in [CONTINUE.md](CONTINUE.md).

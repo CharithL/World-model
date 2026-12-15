@@ -1,8 +1,8 @@
-# Continue from HCWM 3.16
+# Continue from HCWM 3.19
 
 ## Starting point
 
-Latest completed study is [3.16](study316/README.md). The next unused label is 3.17. Read the [experiment workflow](WORKFLOW.md) before starting. The 3.16 monitor failed to transfer to its unfamiliar partner. Its code and note were published before execution. Level 9 remains open. The narrow finding is that hidden activity beyond the three baseline scores carried useful information about the effects of an intervention. A direct, equally informed policy remained competitive. The earlier response-only and checking-only causal edits failed the joint selectivity requirement.
+Latest completed study is [3.19](study319/README.md). The next unused label is 3.20. Follow the [publication workflow](WORKFLOW.md). The 3.16 transfer failure was repaired using calibrated local maps and an explicit movement-matching rule. The strongest tested plain maps use the 3.18 archive with the 3.19 router. The smaller 3.19 maps use only the 3.16 warm-up data. Level 9 remains open.
 
 From the repository root run these commands to restore and validate the files.
 
@@ -29,9 +29,20 @@ python compare_saved.py
 - `A` denotes tentative answer and `C` denotes requesting a check. Task 1 is majority and task 2 is parity. In the CSV summaries the first header groups the mean, lower and upper bounds. Outcomes are fractions unless marked as counts, distances or changes in utility. The per-seed CSVs preserve the paired data.
 - The full archived source and weights through 3.1 are recovered under `original/`. Reconstructed experiments are separate. The temporary raw caches are reproducible and are excluded from Git. If a replay differs, retain the deviation and inspect compiler, BLAS, seeds and task splits before drawing a new conclusion.
 
-## Suggested 3.17, not run
+## Reproduce the diagnosis and repair
 
-Separate coordinate mismatch from controller specificity. Test an exactly function-preserving permutation of a familiar controller within the fast and slow unit groups. Keep the intervention on the corresponding units. Compare raw permuted inputs with a known inverse permutation and a learned alignment from separate calibration data. Evaluate genuine partner transfers separately. Keep the direct and score-only controls. State the criteria and limitations before execution.
+From this experiment directory use the commands below in a disposable checkout. Each study has a separate plan, code, results and checksums. The 3.19 run needs the saved 3.18 maps. They are already in GitHub.
+
+```bash
+for study in study317 study318 study319; do
+  bash "$study/run.sh" || exit 1
+  (cd "$study" && sha256sum -c outputs.sha256) || exit 1
+done
+```
+
+## Suggested 3.20, not run
+
+Test whether the association between a body and its local map can itself be learned. Hide the identities of the maps, randomize channel order between episodes and give the agent a limited sequence of observable action consequences. Compare with fixed, random and known assignments and a direct policy with the same evidence. Hold out controller pairs and test unreliable movement signals. Specify pass criteria before running. Do not silently supply the correct channel-to-map association.
 
 ## Checkpoint procedure
 
