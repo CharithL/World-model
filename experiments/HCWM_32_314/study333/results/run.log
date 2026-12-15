@@ -1,0 +1,12 @@
+study333/PLAN.md: OK
+study333/experiment.py: OK
+study333/learner.py: OK
+study333/reference.py: OK
+study333/report.py: OK
+study333/world.py: OK
+study333/run.sh: OK
+requirements.txt: OK
+Check sign geometry, distinguishability of disturbances, and expected value of information
+Audit passed. Train and evaluate independent actors and passive observers
+Aggregate paired results
+Complete
