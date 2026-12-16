@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.44 | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45A | What can the agent learn about its own errors?
 
-**Latest result · [3.44](study344/README.md).** Recomputing from a saved input enabled 78.21% localization. An equivalent external service gave identical results. Four states suffice for the late decision. Nine tests passed and 16 files replayed exactly. [Restart](CONTINUE.md).
+**Latest result · [3.45A](study345a/README.md).** Both feasibility checks passed. On the hidden partial change the online Bayesian observer gained 0.14086 net points beyond a regime-informed global reversal with selective abstention. The experiment supplied the possible laws. No learner was trained. [Restart](CONTINUE.md).
+
+**[3.44](study344/README.md).** Recomputing from a saved input enabled 78.21% localization. An equivalent external service gave identical results. Four states suffice for the late decision. Nine tests passed and 16 files replayed exactly. [Restart](CONTINUE.md).
 
 **[3.43](study343/README.md).** The late-offer policy beat the optimal one-bit bound by 0.427 points. Three states suffice, and the external mirror matched. All eight tests passed and all 13 outputs replayed exactly. [Restart](CONTINUE.md).
 

@@ -1,3 +1,13 @@
+# Resume after HCWM 3.45A
+
+[Findings](study345a/README.md) · [V3 design](study345a/PLAN.md) · [Protocol](study345a/PROTOCOL.md) · [Gates](study345a/results/gates.csv) · [Data](study345a/DATA.md) · [Replay and restart](study345a/RUN_LOG.md) · [Workflow](WORKFLOW.md)
+
+Mathematical feasibility complete on hcwm-23. Both comparisons passed on 2,048 paired lifetimes in each of six cells. All 28 manifest entries, the manifest itself and all 32 raw batches matched on a separate replay. No job is running. There has been no training in 3.45.
+
+The C advantage over perfect detection and selective distrust was 0.60920666 net points. The C★ advantage over the regime-informed global sign with selective abstention was 0.14085917 points. Retain half the measured advantages as future improvement targets, respectively 0.30460333 and 0.07042959, with full precision in the gates table. Signed reliability alone can represent C. Only C★ demands a change beyond a single signed factor, and a count-specific table may still suffice.
+
+Stop for review before 3.45B. If requested, present a design before publication. Test whether the learner can discover the changed readings from outcomes without a supplied swap, compare selective retention to a flexible overwrite learner, and distinguish storage from access by intervention. Preserve the detection delays and censored returns as reference data. Independent Level 9 remains unresolved. Keep the publication-before-execution rule for every revision.
+
 # Resume after HCWM 3.44
 
 [Findings](study344/README.md) · [Exact design](study344/PLAN.md) · [Fit tests](study344/FIT.md) · [Replay](study344/RUN_LOG.md) · [Workflow](WORKFLOW.md). The study is complete on hcwm-23. Nine tests passed and 16 files reproduced byte for byte. No jobs are running.

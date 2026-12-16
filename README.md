@@ -6,6 +6,7 @@ Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world e
 
 ## Latest verified runs on hcwm-23
 
+- [HCWM 3.45A](experiments/HCWM_32_314/study345a/README.md) measured the value of adapting to a partial change in what a diagnostic predicts. The online ideal gained 0.14086 points over a global sign rule with known regime and selective abstention. Both feasibility tests passed. [Results and replay](experiments/HCWM_32_314/study345a/RUN_LOG.md).
 - [HCWM 3.44](experiments/HCWM_32_314/study344/README.md) localized a fault relative to a saved input at 78.21%. A matched external service was indistinguishable. The exact three-state comparison, all 40 fits and 16 reproduced outputs are saved. [Resume here](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.43](experiments/HCWM_32_314/study343/README.md) beat the exact one-bit ceiling when the price and available remedy arrived after storage. Three states suffice. All 13 output files reproduced exactly. [Resume here](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.42](experiments/HCWM_32_314/study342/README.md) achieved 93.03% correct targeting on an unseen combination of channels. Substituting the state from the opposite fault reduced this to 6.97%. A one-bit alternative reached 93.00%. Independent Level 9 remains unverified. [Restart and verify](experiments/HCWM_32_314/CONTINUE.md).
