@@ -1,6 +1,6 @@
-# Resume HCWM 3.43 after the exact bound
+# Resume HCWM 3.43 at the conditional learning study
 
-[Plan](study343/PLAN.md) · [Gate](study343/bounds/gate.csv) · [Workflow](WORKFLOW.md). The first exact run passed. Verify all five outputs, replay into a separate directory, compare byte for byte, then publish a detailed fit protocol before any fitting. No fit is running.
+[Fit plan](study343/FIT.md) · [Bound](study343/PLAN.md) · [Workflow](WORKFLOW.md). The exact gate passed. All five outputs reproduced byte for byte from verified source and published tables. The best late bit earns 56.5337 points, three states 56.9953. This is the fit source checkpoint. Check GitHub and run the published fit protocol in a fresh directory. Preserve failures and publish before replay. No fit outputs are included at this checkpoint.
 
 # Resume after HCWM 3.42
 
