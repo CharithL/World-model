@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.37 | What can the agent learn about its own errors?
+# HCWM 3.2R–3.38 | What can the agent learn about its own errors?
 
-**Latest result · [3.37](study337/README.md).** Given a paid way to bypass its sensor, the agent targeted the less reliable stage in 90.57% of paired cases, versus 48.73% with ordinary probes alone. The gain of 4.49 net reward points shrank to 0.55 after changes in error rates and became a 1.87-point loss when the route lost its independence. Independent Level 9 remains unverified. [Resume here](CONTINUE.md).
+**Latest result · [3.38](study338/README.md).** The agent reduced spending on ineffective tests and switched to another route using outcome feedback. The gain of 0.80 net points missed the 1.03 threshold. With the original sensor rerouting problem it lost 0.39 points against frozen trust. Independent Level 9 remains unverified. [Response curves](study338/results/choices.svg) · [Resume here](CONTINUE.md).
+
+**[3.37](study337/README.md).** Given a paid way to bypass its sensor, the agent targeted the less reliable stage in 90.57% of paired cases, versus 48.73% with ordinary probes alone. The gain of 4.49 net reward points shrank to 0.55 after changes in error rates and became a 1.87-point loss when the route lost its independence. Independent Level 9 remains unverified.
 
 **[3.36](study336/README.md).** With fair signs and no reliability warning or context label, past experience helped agents allocate checks, gaining 9.08 net points. A two-mismatch rule can reach the ideal expected base score. With ordinary observations alone a sensor flip just before writing looks identical to a memory flip.
 

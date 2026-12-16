@@ -1,6 +1,14 @@
-# Current work | HCWM 3.38
+# Resume after HCWM 3.38
 
-Check the latest remote branch, [workflow](WORKFLOW.md), [prospective plan](study338/PLAN.md) and [restart guide](study338/README.md). Verify the complete source revision before execution. If results exist, verify the remote files before replay. Preserve any failures.
+**Completed study** [3.38](study338/README.md) on hcwm-23. **Next unused number** 3.39. The primary criterion failed. Independent Level 9 remains unverified. Check the remote head and [workflow](WORKFLOW.md) first.
+
+[Plan](https://github.com/CharithL/World-model/commit/1c7c24fa6487cde06e42ac403552bd1d5e03352d) · [Failed aggregation](https://github.com/CharithL/World-model/commit/8ff749f7460139fb6732f1481d18a06ab6ebd3ae) · [Parser fix](https://github.com/CharithL/World-model/commit/6c33f237c74512e24247be2b009b95c310653e7c) · [Results](https://github.com/CharithL/World-model/commit/0d4aa057aac19d176058e576e15582f40f7505b1) · [All criteria](study338/results/criteria.csv) · [Run log and restart](study338/RUN_LOG.md)
+
+The sequential agent cut outage purchases from 67.01% to 16.94% on matched sham trials. Late use of B reached 63.49% when B worked, and late use of A reached 62.59% after restoration. Median sustained response to restoration took 352 decisions. The agent gained 0.80 points over the optimal fixed policy, below the 1.03 minimum. In the original sensor rerouting condition it lost 0.39 points to frozen trust in A. No secondary claim passed the primary gate. The 200 seed files survived the parser fix unchanged and all 22 completed output files reproduced exactly. Nothing is queued.
+
+## Proposed 3.39
+
+Separate two factors that changed together. Cross inactive packet type (matched sham or ordinary repeat) with alternative route B available or absent during A's failure. Match timing, trial draws and costs. Test a third forecast using 3.37's ordinary observation model against the locked two-forecast updater and direct controls. Measure savings during failure separately from the cost of learning and restoration. Precommit the opportunity, primary effect and stopping rule in a new study. Do not retune 3.38.
 
 # Earlier checkpoint after HCWM 3.37
 
