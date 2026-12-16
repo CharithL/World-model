@@ -1,3 +1,7 @@
+# HCWM 3.45B v2 | Source checkpoint
+
+The researcher approved publication and simulation. [Design](study345b/PLAN.md) · [Restart](study345b/RESTART.md) · [Hashes](study345b/sources.sha256). Run only verified, published sources. Advance pilot → development lock → confirmation → separate replay, publishing and verifying every stage. See the latest available stage manifest before resuming.
+
 # Resume after HCWM 3.45A
 
 [Findings](study345a/README.md) · [V3 design](study345a/PLAN.md) · [Protocol](study345a/PROTOCOL.md) · [Gates](study345a/results/gates.csv) · [Data](study345a/DATA.md) · [Replay and restart](study345a/RUN_LOG.md) · [Workflow](WORKFLOW.md)
