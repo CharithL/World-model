@@ -1,0 +1,67 @@
+study338/PLAN.md: OK
+study338/chart.py: OK
+study338/design.py: OK
+study338/evaluate.py: OK
+study338/policy.py: OK
+study338/report.py: OK
+study338/run.sh: OK
+study337/world.py: OK
+study337/learn.py: OK
+study337/PLAN.md: OK
+study337/results/outputs.sha256: OK
+study337/results/seeds00-04.zip: OK
+study337/results/seeds05-09.zip: OK
+study337/results/seeds10-14.zip: OK
+study337/results/seeds15-19.zip: OK
+study337/results/seeds20-24.zip: OK
+study337/results/seeds25-29.zip: OK
+study337/results/seeds30-34.zip: OK
+study337/results/seeds35-39.zip: OK
+study333/world.py: OK
+study333/report.py: OK
+requirements.txt: OK
+Exact opportunity before evaluation
+Ideal timing opportunity 2.063233 points. Half-gap 1.031617.
+Audit passed. Restore models and run fresh sequential decisions
+Aggregate seed contrasts
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3805, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'null'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/baf2b78d8cd9/World-model-hcwm-23/experiments/HCWM_32_314/study338/report.py", line 107, in <module>
+    report(Path(sys.argv[1]))
+  File "/workspace/scratch/baf2b78d8cd9/World-model-hcwm-23/experiments/HCWM_32_314/study338/report.py", line 87, in report
+    c = contrasts(arms,stages)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/baf2b78d8cd9/World-model-hcwm-23/experiments/HCWM_32_314/study338/report.py", line 52, in contrasts
+    b = wide.xs(name,level='panel')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/generic.py", line 4274, in xs
+    loc, new_ax = labels.get_loc_level(key, level=level, drop_level=drop_level)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/multi.py", line 3150, in get_loc_level
+    loc, mi = self._get_loc_level(key, level=level)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/multi.py", line 3290, in _get_loc_level
+    indexer = self._get_level_indexer(key, level=level)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/multi.py", line 3391, in _get_level_indexer
+    idx = self._get_loc_single_level_index(level_index, key)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/multi.py", line 2980, in _get_loc_single_level_index
+    return level_index.get_loc(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    raise KeyError(key) from err
+KeyError: 'null'
