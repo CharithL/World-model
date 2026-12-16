@@ -1,4 +1,6 @@
-# HCWM 3.2R–3.45B | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45C | What can the agent learn about its own errors?
+
+**Pending independent execution · [3.45C](study345c/README.md).** Can the agent correct its earlier choice of which readings to revise? [Design and 35 tests](study345c/PLAN.md) · [Resume](CONTINUE.md).
 
 **Latest result · [3.45B v2](study345b/README.md).** The learner exceeded both reward thresholds, all six equal-information utility targets and all ten early memory tests. It missed all four early-discovery targets, correct durable creation and T2 reward. 26 of 32 passed. [All tests](study345b/confirm/tests.csv) · [Resume](CONTINUE.md).
 

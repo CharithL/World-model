@@ -1,3 +1,9 @@
+# Resume at HCWM 3.45C | Design and code for independent execution
+
+[Runner handoff](study345c/README.md) · [Frozen design](study345c/PLAN.md) · [Output guide](study345c/DATA.md) · [Input hashes](study345c/sources.sha256) · [Workflow](WORKFLOW.md)
+
+The researcher requested publication for another agent to run. This is a source checkpoint. No 3.45C natural or controlled outcomes are included. Verify the supplied commit and all manifest entries before running. Use the unchanged 3.45B v2 lock. Do not tune on the new streams. Preserve all 35 decisions including failures and inadequate sample sizes. After the first outputs are saved to GitHub and verified, reproduce in a fresh directory with a different worker count.
+
 # Resume after HCWM 3.45B v2
 
 [Findings](study345b/README.md) · [Design](study345b/PLAN.md) · [32 decisions](study345b/confirm/tests.csv) · [Development lock](study345b/dev/lock.txt) · [Run and replay](study345b/RUN_LOG.md) · [Data guide](study345b/DATA.md) · [Workflow](WORKFLOW.md)
