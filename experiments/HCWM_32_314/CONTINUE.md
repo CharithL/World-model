@@ -1,6 +1,6 @@
-# Resume HCWM 3.43 at the exact bound
+# Resume HCWM 3.43 after the exact bound
 
-[Study plan and restart](study343/PLAN.md) · [Workflow](WORKFLOW.md). This is a source checkpoint. Run the exact bound only after checking GitHub. Keep all outputs, publish and verify, then replay before considering any fits. If the gate fails, stop.
+[Plan](study343/PLAN.md) · [Gate](study343/bounds/gate.csv) · [Workflow](WORKFLOW.md). The first exact run passed. Verify all five outputs, replay into a separate directory, compare byte for byte, then publish a detailed fit protocol before any fitting. No fit is running.
 
 # Resume after HCWM 3.42
 
