@@ -1,6 +1,14 @@
-# Current work | HCWM 3.36
+# Resume after HCWM 3.36
 
-Check the remote branch, [workflow](WORKFLOW.md), [prospective plan](study336/PLAN.md) and [restart guide](study336/README.md). The sources must be verified on GitHub before execution. If results exist, verify them before a clean replay. Preserve failures and update the record before continuing.
+**Completed study** [3.36](study336/README.md) on hcwm-23. **Next unused number** 3.37. Independent Level 9 remains unverified. Check the branch head and [workflow](WORKFLOW.md) first.
+
+[Published source](https://github.com/CharithL/World-model/commit/3dc66e2374fb795483408176d80f23bb0002a030) · [First outputs](https://github.com/CharithL/World-model/commit/41072577fd617b1bbdd4112060637cba87d7fdfe) · [All tests](study336/results/criteria.csv) · [Replay and restart](study336/RUN_LOG.md)
+
+All nine criteria passed. Across 40 seeds, allocating checks from experience gained 9.08 reward points over the identical budget reassigned. The gain over the direct predictor was 1.08 points and over the prespecified tally 0.28. All 18 files reproduced exactly. A post hoc deduction shows that a two-mismatch threshold attains the ideal expected base score. A flip in the reference sensor before storage is observationally identical to a memory flip under every available action.
+
+## Proposed 3.37
+
+Test a costly probe that routes an internally generated bit through the same memory path without the external sensor. Match ordinary evidence and the cost of probes. Include a condition where both causes remain indistinguishable, a direct learner, a calibrated tally and matched state exchanges. Test generalization to changes in the fault rates. Precommit the estimands and decision criteria.
 
 # Earlier checkpoint after HCWM 3.35
 
