@@ -1,6 +1,6 @@
-# Resume HCWM 3.44 at the learning stage
+# Resume HCWM 3.44 after the first learning run
 
-[Mathematical stage](study344/PLAN.md) · [Fit protocol](study344/FIT.md) · [Workflow](WORKFLOW.md). All seven mathematical files replayed exactly. The exact three-state ceiling is 84.03987 versus 84.08329 for four states. Verify all published files and execute the learning protocol only once at a new destination. Publish and verify before any replay. Do not discard partial runs. No learning output is included in this checkpoint.
+[Fit protocol](study344/FIT.md) · [Criteria](study344/results/criteria.csv) · [Workflow](WORKFLOW.md). Forty fits completed. All nine numerical criteria passed on the first run. Check the remote files and both output manifests, then run an independent clean replay with three workers. Preserve the matched service limitation. Do not start another study from this checkpoint.
 
 # Resume after HCWM 3.43
 
