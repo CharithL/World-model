@@ -1,3 +1,11 @@
+# Resume after HCWM 3.40A
+
+[Completed study](study340a/README.md) · [Plan](study340a/PLAN.md) · [Verification and replay](study340a/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
+
+With recurrent outages averaging 256 decisions, keeping failure identity gained 0.083 points in the finer controllers. The numerical ceiling of 0.162 fell below the 0.50 threshold. All six files replayed exactly.
+
+Skip 3.40B under the published rule. Next is 3.41, crossing fault location with component reuse across tasks. Match passive histories, allow information through chosen tests and include a simple nonreflective control. Independent Level 9 remains unverified.
+
 # Resume after HCWM 3.39
 
 **Completed study** [3.39](study339/README.md) on hcwm-23. **Next unused number** 3.40. The reward test passed but the full functional criterion failed. Independent Level 9 remains unverified. Check the branch head and [workflow](WORKFLOW.md) first.
