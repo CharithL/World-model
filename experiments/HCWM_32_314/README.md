@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.43 | What can the agent learn about its own errors?
+# HCWM 3.2R–3.44 | What can the agent learn about its own errors?
 
-**Latest result · [3.43](study343/README.md).** The late-offer policy beat the optimal one-bit bound by 0.427 points. Three states suffice, and the external mirror matched. All eight tests passed and all 13 outputs replayed exactly. [Restart](CONTINUE.md).
+**Latest result · [3.44](study344/README.md).** Recomputing from a saved input enabled 78.21% localization. An equivalent external service gave identical results. Four states suffice for the late decision. Nine tests passed and 16 files replayed exactly. [Restart](CONTINUE.md).
+
+**[3.43](study343/README.md).** The late-offer policy beat the optimal one-bit bound by 0.427 points. Three states suffice, and the external mirror matched. All eight tests passed and all 13 outputs replayed exactly. [Restart](CONTINUE.md).
 
 **[3.42](study342/README.md).** Correct targeting on an unseen route fell from 93.03% to 6.97% under the opposite-fault state intervention. The one-bit rule reached 93.00%. The corresponding superiority test failed. Seven of eight tests passed. All 12 files replayed exactly. [Restart](CONTINUE.md).
 

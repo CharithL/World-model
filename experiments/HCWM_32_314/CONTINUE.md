@@ -1,6 +1,10 @@
-# Resume HCWM 3.44 after the first learning run
+# Resume after HCWM 3.44
 
-[Fit protocol](study344/FIT.md) · [Criteria](study344/results/criteria.csv) · [Workflow](WORKFLOW.md). Forty fits completed. All nine numerical criteria passed on the first run. Check the remote files and both output manifests, then run an independent clean replay with three workers. Preserve the matched service limitation. Do not start another study from this checkpoint.
+[Findings](study344/README.md) · [Exact design](study344/PLAN.md) · [Fit tests](study344/FIT.md) · [Replay](study344/RUN_LOG.md) · [Workflow](WORKFLOW.md). The study is complete on hcwm-23. Nine tests passed and 16 files reproduced byte for byte. No jobs are running.
+
+The monitor localized the unreliable stage at 78.21% using cached inputs. Accuracy fell to 50% with fresh draws at both stages and 21.79% when the wrong stage was fixed. An external service downstream of the cache was indistinguishable from internal arithmetic. The learned scalar beat the exact three-message reward ceiling by 0.04300 points with identical evidence. A fixed four-state grouping was sufficient. Independent Level 9 remains unresolved.
+
+Next unused number is 3.45. A proposed test changes which stage is cached without warning. Determine which choices and outcomes can identify that change before fitting. Match test budgets and include an adaptive count policy and a condition where all available interventions stay uninformative. Publish a new protocol and stopping rules before running. Preserve the prior studies.
 
 # Resume after HCWM 3.43
 

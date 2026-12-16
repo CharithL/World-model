@@ -6,6 +6,7 @@ Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world e
 
 ## Latest verified runs on hcwm-23
 
+- [HCWM 3.44](experiments/HCWM_32_314/study344/README.md) localized a fault relative to a saved input at 78.21%. A matched external service was indistinguishable. The exact three-state comparison, all 40 fits and 16 reproduced outputs are saved. [Resume here](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.43](experiments/HCWM_32_314/study343/README.md) beat the exact one-bit ceiling when the price and available remedy arrived after storage. Three states suffice. All 13 output files reproduced exactly. [Resume here](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.42](experiments/HCWM_32_314/study342/README.md) achieved 93.03% correct targeting on an unseen combination of channels. Substituting the state from the opposite fault reduced this to 6.97%. A one-bit alternative reached 93.00%. Independent Level 9 remains unverified. [Restart and verify](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.41](experiments/HCWM_32_314/study341/README.md) missed both private-channel criteria. [3.41B](experiments/HCWM_32_314/study341b/README.md) showed that delaying information about the next route improved targeting at a cost of 0.918 points.
