@@ -1,0 +1,33 @@
+# HCWM 3.40A | Would remembering a failure type pay?
+
+Prospective feasibility calculation after [3.39](https://github.com/CharithL/World-model/commit/d3676b79b8a89d1addb24b4c269ecb43d5c14378). The old exchange held the probability of a working test fixed. Its zero margin was separate from the 0.469-point primary reward margin. Here the counterfactual retains or drops failure identity **throughout learning**. No model fitting, Monte Carlo samples or seeds. Integrate all observations and every lifetime, including skips.
+
+## World and costs
+
+Use the unchanged physical laws in study337 and the exact three likelihoods in study339. One port removes the second port's correlated information. The route starts live. Before the next decision a live route fails with probability 1/d and becomes an equiprobable sham or ordinary repeat. That subtype persists until restoration with probability 1/d per step. New failures draw independently. Use 3,072 steps and d = 256 as primary, d = 64 and 768 as sensitivity settings. Also score each resulting policy under unexpected permanent failure, keeping its assumed transition law unchanged. Agents know the baseline hazard, initial state, candidate laws and payoffs. They receive no warnings, current labels or counterfactuals.
+
+Each step the two stage rates are independently redrawn at .02 or .38 with equal probability. The agent sees 12 ordinary bits summarized as mismatches. It can skip or buy eight test bits for .025 token. It chooses no protection, protects storage or protects the sensor for .05 per protection, then observes its own binary payoff. The backup and feedback error probabilities are .04. One point is .01 token per decision. All costs count.
+
+## Three checks
+
+1. Enumerate both directions of the expected log likelihood ratio between each pair of laws for packet alone and for packet plus chosen payoff. Fix the action to always protect the sensor, always leave unprotected or respond as if live. The log(20) equivalents are information scales, with no claim about stopping times.
+2. Compare the ideal optional value for 101 live probabilities and five splits of inactive mass at every ordinary count. Check the two-ordinary-error, zero-test-error compulsory-purchase counterexample. Validate the reduced laws against the original raw pairs. These grid checks complement the symmetry argument.
+3. Calculate a numerical upper bound on any full-history policy and achievable values of finite controllers. Compare against a policy that only retains live probability. Test free spending and a matched expected count of 1,152 purchases per lifetime (37.5%). This is an expectation over all lifetimes, not a pathwise limit.
+
+## Why the bound works
+
+Compute the value above the best no-purchase action conditional on each ordinary count. Skipping conveys no information about route state. For each possible purchase, sum over packets after maximizing the immediate net reward plus expected continuation value over the three actions. Update only on the observed packet and the outcome of the chosen action, then apply the route transition. At each belief and ordinary count choose the better of buying and skipping. Integrate over ordinary counts. The controller has no access to the true hidden state.
+
+For full memory, use triangular belief grids with 24 and 48 subdivisions. The finite-horizon optimal value is convex in the initial belief because each fixed contingent strategy has affine expected value. Linear interpolation at the corners of the triangle containing the next belief therefore overestimates the exact continuation value when the vertex estimates are upper bounds. Monotonicity propagates this property from zero. The finite-grid Bellman map also commutes with adding a constant. After 512 iterations, adding (3072 − 512) times the largest final increment bounds the remaining iterations from above. Evaluate at the live vertex. Take the smaller of this and the known-status oracle. Floating point computations, with 1e−7 point slack on the stopping bound, are numerical estimates rather than interval arithmetic.
+
+For the matched arm also solve with a .025 extra purchase price and add back that penalty times the allowed fraction. The smaller valid upper bound applies to all policies satisfying the budget. Use the best mixture of unpenalized, penalized, never-buy and always-buy-as-live policies at exactly the fixed expected count. Random assignment happens once per lifetime.
+
+For feasible policies freeze the final decision rule and **randomly round** each updated belief to its adjacent vertices with the interpolation probabilities. Propagate the joint distribution of true route and controller state with a sparse transition matrix for 3,072 steps. This gives expected earnings without observing hidden state or granting the controller interpolation information. The merged policy has the same number of memory states (325 or 1,225), allocated entirely to live probability. It resets the inactive split to half and half after every update. Evaluate both in the true persistent world. The pooled policy is feasible even when its likelihood is misspecified. Neither controller is assumed optimal. The best achievable full advantage over the best merged policy cannot exceed the upper bound for full minus the return of any feasible merged policy. Controller values and upper bounds in the permanent stress must be distinguished. Only feasible policies are scored there.
+
+## Decision fixed before execution
+
+Use the free-spending d = 256 setting. If the smallest full upper bound minus the best achieved merged return is below **0.50 point** (one fifth the price of one purchase per decision), skip 3.40B. Otherwise, proceed to 3.40B if the finer full controller demonstrates at least **0.25 point** advantage, half that practical threshold. If it falls short, defer training as unpromising and explicitly call the upper bound inconclusive. These are resource allocation criteria, not significance tests. Secondary conditions cannot rescue a failed gate. Successful assertions and exact replay are required before advancing. No tuning on these results. A skip moves to the matched transfer question in 3.41. No outcome by itself establishes reflective self-modelling.
+
+## Restart
+
+From experiments/HCWM_32_314 on hcwm-23 check [WORKFLOW.md](../WORKFLOW.md), remote tree and [hashes](protocol.sha256). Install ../HCWM_32_314/requirements.txt in the project environment. Run `bash study340a/run.sh study340a/results` into a fresh directory after GitHub verification. Retain all results and failures. Publish and verify the output revision before a separate clean replay, compare the original manifest and record the outcome.
