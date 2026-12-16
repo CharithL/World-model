@@ -1,6 +1,6 @@
-# Resume HCWM 3.44 at the exact calculation
+# Resume HCWM 3.44 after the mathematical stage
 
-[Plan](study344/PLAN.md) · [Workflow](WORKFLOW.md). This source checkpoint defines the matched worlds, memory ceiling and stopping rule. Verify the remote files before executing the exact stage. Publish all outputs and verify them before clean replay. Do not fit if the exact gate fails.
+[Plan](study344/PLAN.md) · [Exact gate](study344/bounds/gate.csv) · [Workflow](WORKFLOW.md). The exact gate passed. The best three messages fall 0.04342 points short of the unrestricted policy. Verify and replay all seven outputs before publishing the fit protocol. No fitted results exist in this checkpoint.
 
 # Resume after HCWM 3.43
 

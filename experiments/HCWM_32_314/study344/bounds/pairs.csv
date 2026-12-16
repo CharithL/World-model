@@ -1,0 +1,9 @@
+mode,fault,00,01,10,11
+cached,internal,29/100,21/100,21/100,29/100
+cached,external,41/100,9/100,9/100,41/100
+fresh,internal,689/2500,561/2500,561/2500,689/2500
+fresh,external,689/2500,561/2500,561/2500,689/2500
+reversed,internal,41/100,9/100,9/100,41/100
+reversed,external,29/100,21/100,21/100,29/100
+outsourced,internal,29/100,21/100,21/100,29/100
+outsourced,external,41/100,9/100,9/100,41/100
