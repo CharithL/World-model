@@ -1,6 +1,18 @@
-# HCWM 3.2R–3.31 | What does the controller know about its own next move?
+# HCWM 3.2R–3.37 | What can the agent learn about its own errors?
 
-**Latest result · [3.31](study331/README.md).** After an unannounced feedback change, identification rose from 66.27% to 90.03% after six informative observations. At the scheduled query the learner reached 85.38% against 80.40% for an adaptive rule. The learner showed no clear advantage on intervention rankings. [Resume from this checkpoint](CONTINUE.md).
+**Latest result · [3.37](study337/README.md).** Given a paid way to bypass its sensor, the agent targeted the less reliable stage in 90.57% of paired cases, versus 48.73% with ordinary probes alone. The gain of 4.49 net reward points shrank to 0.55 after changes in error rates and became a 1.87-point loss when the route lost its independence. Independent Level 9 remains unverified. [Resume here](CONTINUE.md).
+
+**[3.36](study336/README.md).** With fair signs and no reliability warning or context label, past experience helped agents allocate checks, gaining 9.08 net points. A two-mismatch rule can reach the ideal expected base score. With ordinary observations alone a sensor flip just before writing looks identical to a memory flip.
+
+**[3.35](study335/README.md).** A contextual regularity gained 3.60 points and recent history alone gained 0.98. Expectation helped agents catch surprising errors and made familiar errors harder to correct. Both comparisons with direct payoff learning missed superiority.
+
+**[3.34](study334/README.md).** A supplied warning of correlated memory errors gained 2.58 points. The gain did not extend to every kind of memory failure.
+
+**[3.33](study333/README.md).** Choosing checks gained 2.63 points against the same checks reassigned, below a five-point threshold. A matched passive observer could exploit the same evidence.
+
+**[3.32](study332/README.md).** Improved controller identification produced a 0.117% reduction in soft decision regret against a 3% threshold. The series moved to agents choosing their own observations.
+
+**[3.31](study331/README.md).** After an unannounced feedback change, identification rose from 66.27% to 90.03% after six informative observations. At the scheduled query the learner reached 85.38% against 80.40% for an adaptive rule. The learner showed no clear advantage on intervention rankings. [Resume from this checkpoint](CONTINUE.md).
 
 **[3.30](study330/README.md).** The frozen recurrent selector identified the active body with 86.28% accuracy in familiar conditions. When the sensor and controller switching rates were exchanged, accuracy fell to 62.60%. Keeping the last matching body then scored 82.91%.
 

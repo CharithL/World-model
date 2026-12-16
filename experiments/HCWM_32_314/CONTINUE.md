@@ -1,6 +1,16 @@
-# Current work | HCWM 3.37
+# Resume after HCWM 3.37
 
-Check the current remote head, [workflow](WORKFLOW.md), [plan](study337/PLAN.md) and [restart guide](study337/README.md). Verify the remote source commit before any execution. If outputs exist verify them before replaying. Retain all results, including failures.
+**Completed study** [3.37](study337/README.md) on hcwm-23. **Next unused number** 3.38. Independent Level 9 remains unverified. This batch is complete. Check the branch head and [workflow](WORKFLOW.md) before any further experiment.
+
+[Verified source](https://github.com/CharithL/World-model/commit/7197d79a664e6432c4901c70b3279c3dafbcaf95) · [First results](https://github.com/CharithL/World-model/commit/6e82f567575f95f789c3199f3a47eed5f87d55b7) · [All criteria](study337/results/criteria.csv) · [Replay and restart](study337/RUN_LOG.md)
+
+3.37 met all nine criteria. On matched cases with only one high error rate, the agent protected that stage in 90.57% of cases with an independent memory test versus 48.73% with ordinary tests alone. Swapping inferred state reduced targeting to 6.91%. Access to the memory test gained 4.49 net points. The gain over a learned mismatch table was 0.35. With changed rates the route gained 0.55. With both paths passing through the sensor it lost 1.87 points. The learner used a provided route and a supplied planner. Simpler context inference remains plausible.
+
+Across [3.35](study335/RUN_LOG.md), [3.36](study336/RUN_LOG.md) and [3.37](study337/RUN_LOG.md) all 58 output files including the three manifests matched in clean replays. No new runs are queued.
+
+## Proposed 3.38
+
+Test whether the learner notices an unannounced change in what its test measures. Allow repeated actions and outcomes within a lifetime. Switch, remove and restore the diagnostic route at hidden times. Measure reward, time to stop wasting tests, recovery after restoration and transfer to a new task. Match a direct adaptive controller, a calibrated count rule and a passive observer. Preserve a condition where every action is uninformative. Precommit the design, opportunity calculation and stopping rule before execution.
 
 # Earlier checkpoint after HCWM 3.36
 
