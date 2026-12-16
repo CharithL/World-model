@@ -1,0 +1,18 @@
+study337/PLAN.md: OK
+study337/audit.py: OK
+study337/evaluate.py: OK
+study337/learn.py: OK
+study337/report.py: OK
+study337/world.py: OK
+study337/run.sh: OK
+study333/report.py: OK
+study333/world.py: OK
+study336/world.py: OK
+study336/PLAN.md: OK
+study336/results/outputs.sha256: OK
+requirements.txt: OK
+Exact value of an isolated memory route, before learning
+Ideal route gain 4.504022 points. Half-gain threshold 2.252011.
+Audit passed. Fit and test independent seeds, including transfer and coupled route controls
+Aggregate seed contrasts
+Complete

@@ -1,0 +1,6 @@
+primary passed True
+confirmed secondary tests 8 of 8
+functional criteria True
+both comparative criteria True
+alias matched selectivity zero by construction
+independent Level 9 unverified
