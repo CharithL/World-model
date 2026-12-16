@@ -1,8 +1,16 @@
-# HCWM 3.35 in progress
+# Resume after HCWM 3.35
 
-Read the [restart guide](study335/README.md), [plan](study335/PLAN.md) and [workflow](WORKFLOW.md). Verify source before any execution. At a results checkpoint without a completed run record, verify all first outputs and replay separately. Independent Level 9 remains unresolved.
+**Completed study** [3.35](study335/README.md) on hcwm-23. **Next unused number** 3.36. Independent Level 9 remains unverified. Check the branch head and the [workflow](WORKFLOW.md) first.
 
-# Resume after HCWM 3.34
+[Published source](https://github.com/CharithL/World-model/commit/94de5337024020fa23fa4a1002bfc29603ec1f21) · [First results](https://github.com/CharithL/World-model/commit/ea865c9cea5579d78656c5e33540230e92a50c8f) · [All tests](study335/results/criteria.csv) · [Restart and replay](study335/RUN_LOG.md)
+
+The context label added 3.60 points of reward over shuffled labels. Without that label, the supplied count over the previous seven readings added 0.98 points over shuffled history. The study met the prespecified criteria for experience-based checking. Both direct-policy comparisons failed. Wrong memories aligned with the expected direction led to 11.49 percentage points more missed tokens than under the blind policy, while unexpected errors were less costly. The replay matched all 22 files including the manifest.
+
+## Proposed 3.36
+
+Hold external sign frequencies symmetric and vary reliability of the agent's own memory independently. Remove the trial warning, context label and supplied seven-trial count. Test whether the agent can learn from ordinary past consequences to anticipate current failure and use a corrective action. Keep a matched direct rule, a symmetric control, independent environmental disturbances and a same-evidence test. Precommit the exact settings and criteria. Preserve every outcome.
+
+# Earlier checkpoint after HCWM 3.34
 
 **Completed study** [3.34](study334/README.md) on hcwm-23. **Next unused number** 3.35. Independent Level 9 remains unverified. Check the remote branch head, [workflow](WORKFLOW.md) and [run record](study334/RUN_LOG.md) before resuming.
 
