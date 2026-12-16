@@ -1,0 +1,7 @@
+primary False
+secondary 0 of 10
+functional statistics False
+new task transfer False
+both comparative tests False
+null equivalence False
+independent Level 9 unverified

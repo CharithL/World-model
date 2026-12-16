@@ -1,0 +1,27 @@
+study338/PLAN.md: OK
+study338/chart.py: OK
+study338/design.py: OK
+study338/evaluate.py: OK
+study338/policy.py: OK
+study338/report.py: OK
+study338/run.sh: OK
+study337/world.py: OK
+study337/learn.py: OK
+study337/PLAN.md: OK
+study337/results/outputs.sha256: OK
+study337/results/seeds00-04.zip: OK
+study337/results/seeds05-09.zip: OK
+study337/results/seeds10-14.zip: OK
+study337/results/seeds15-19.zip: OK
+study337/results/seeds20-24.zip: OK
+study337/results/seeds25-29.zip: OK
+study337/results/seeds30-34.zip: OK
+study337/results/seeds35-39.zip: OK
+study333/world.py: OK
+study333/report.py: OK
+requirements.txt: OK
+Exact opportunity before evaluation
+Ideal timing opportunity 2.063233 points. Half-gap 1.031617.
+Audit passed. Restore models and run fresh sequential decisions
+Aggregate seed contrasts
+Complete

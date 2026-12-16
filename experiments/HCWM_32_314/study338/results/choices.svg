@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 397" role="img">
+<title>Choices during the first 512 decisions of each hidden condition</title>
+<rect width="1130" height="397" rx="12" fill="#fcfbf7"/>
+<g font-family="Arial, sans-serif" fill="#152b41">
+<text x="32" y="39" font-size="24" font-weight="700" text-anchor="start">Which test did the agent buy?</text>
+<path d="M762 32 h24" fill="none" stroke="#0067ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="796" y="38" font-size="16" font-weight="700" text-anchor="start">Test A</text>
+<path d="M876 32 h24" fill="none" stroke="#c74613" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="910" y="38" font-size="16" font-weight="700" text-anchor="start">Test B</text>
+<path d="M990 32 h24" fill="none" stroke="#087954" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1024" y="38" font-size="16" font-weight="700" text-anchor="start">Skip</text>
+<text x="32" y="68" font-size="15" font-weight="400" text-anchor="start">Each point averages 32 decisions across 40 models and 64 lifetimes per model.</text>
+<text x="183" y="109" font-size="17" font-weight="700" text-anchor="middle">A at start</text>
+<path d="M73 314 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="319" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<path d="M73 268 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="273" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<path d="M73 222 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="227" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<path d="M73 176 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="181" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<path d="M73 130 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="135" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<path d="M86.75,231.38 L100.50,219.89 L114.25,215.53 L128.00,211.73 L141.75,209.42 L155.50,206.01 L169.25,204.90 L183.00,202.96 L196.75,200.67 L210.50,200.30 L224.25,198.67 L238.00,197.65 L251.75,196.95 L265.50,196.68 L279.25,195.57 L293.00,194.47" fill="none" stroke="#0067ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86.75,269.25 L100.50,287.39 L114.25,295.16 L128.00,299.41 L141.75,302.02 L155.50,303.93 L169.25,304.58 L183.00,305.15 L196.75,305.99 L210.50,306.01 L224.25,306.74 L238.00,306.97 L251.75,307.08 L265.50,306.64 L279.25,306.79 L293.00,307.12" fill="none" stroke="#c74613" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86.75,257.37 L100.50,250.72 L114.25,247.31 L128.00,246.85 L141.75,246.56 L155.50,248.06 L169.25,248.52 L183.00,249.89 L196.75,251.34 L210.50,251.69 L224.25,252.59 L238.00,253.37 L251.75,253.97 L265.50,254.68 L279.25,255.65 L293.00,256.42" fill="none" stroke="#087954" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73.0" y="338" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="183.0" y="338" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="293.0" y="338" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="447" y="109" font-size="17" font-weight="700" text-anchor="middle">B available</text>
+<path d="M337 314 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M337 268 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M337 222 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M337 176 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M337 130 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.75,249.37 L364.50,261.49 L378.25,275.82 L392.00,286.13 L405.75,292.75 L419.50,297.20 L433.25,300.26 L447.00,302.25 L460.75,303.51 L474.50,304.26 L488.25,304.57 L502.00,305.68 L515.75,306.13 L529.50,306.18 L543.25,306.73 L557.00,306.62" fill="none" stroke="#0067ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.75,297.39 L364.50,283.77 L378.25,268.86 L392.00,257.21 L405.75,247.30 L419.50,238.83 L433.25,232.04 L447.00,225.95 L460.75,221.80 L474.50,218.25 L488.25,214.46 L502.00,210.67 L515.75,208.74 L529.50,206.46 L543.25,204.60 L557.00,202.36" fill="none" stroke="#c74613" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.75,211.24 L364.50,212.74 L378.25,213.32 L392.00,214.66 L405.75,217.95 L419.50,221.97 L433.25,225.70 L447.00,229.80 L460.75,232.69 L474.50,235.49 L488.25,238.96 L502.00,241.66 L515.75,243.12 L529.50,245.35 L543.25,246.68 L557.00,249.02" fill="none" stroke="#087954" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337.0" y="338" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="447.0" y="338" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="557.0" y="338" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="711" y="109" font-size="17" font-weight="700" text-anchor="middle">Neither useful</text>
+<path d="M601 314 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 268 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 222 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 176 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 130 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614.75,252.17 L628.50,259.82 L642.25,268.55 L656.00,276.75 L669.75,283.53 L683.50,288.19 L697.25,291.23 L711.00,294.28 L724.75,295.54 L738.50,297.29 L752.25,297.37 L766.00,297.67 L779.75,298.14 L793.50,297.80 L807.25,298.39 L821.00,298.27" fill="none" stroke="#0067ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614.75,252.53 L628.50,258.90 L642.25,267.72 L656.00,275.73 L669.75,282.44 L683.50,287.22 L697.25,291.47 L711.00,293.01 L724.75,295.66 L738.50,295.98 L752.25,296.33 L766.00,296.08 L779.75,297.52 L793.50,297.99 L807.25,298.43 L821.00,297.92" fill="none" stroke="#c74613" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614.75,253.30 L628.50,239.28 L642.25,221.73 L656.00,205.53 L669.75,192.03 L683.50,182.59 L697.25,175.30 L711.00,170.70 L724.75,166.79 L738.50,164.74 L752.25,164.30 L766.00,164.26 L779.75,162.35 L793.50,162.21 L807.25,161.18 L821.00,161.81" fill="none" stroke="#087954" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="601.0" y="338" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="711.0" y="338" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="821.0" y="338" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="975" y="109" font-size="17" font-weight="700" text-anchor="middle">A restored</text>
+<path d="M865 314 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M865 268 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M865 222 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M865 176 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M865 130 h220" fill="none" stroke="#d4dce0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878.75,298.72 L892.50,286.80 L906.25,273.09 L920.00,261.47 L933.75,251.31 L947.50,243.55 L961.25,236.49 L975.00,229.98 L988.75,225.86 L1002.50,221.28 L1016.25,216.98 L1030.00,214.07 L1043.75,212.34 L1057.50,209.71 L1071.25,207.72 L1085.00,205.91" fill="none" stroke="#0067ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878.75,250.44 L892.50,263.28 L906.25,277.02 L920.00,286.64 L933.75,293.45 L947.50,297.41 L961.25,299.82 L975.00,302.35 L988.75,303.80 L1002.50,304.91 L1016.25,305.52 L1030.00,305.97 L1043.75,305.99 L1057.50,305.98 L1071.25,306.26 L1085.00,306.27" fill="none" stroke="#c74613" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878.75,208.84 L892.50,207.92 L906.25,207.89 L920.00,209.89 L933.75,213.24 L947.50,217.04 L961.25,221.68 L975.00,225.67 L988.75,228.33 L1002.50,231.81 L1016.25,235.49 L1030.00,237.96 L1043.75,239.67 L1057.50,242.31 L1071.25,244.02 L1085.00,245.82" fill="none" stroke="#087954" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="865.0" y="338" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="975.0" y="338" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="1085.0" y="338" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="565" y="376" font-size="16" font-weight="400" text-anchor="middle">Decisions since the condition began. The two middle conditions occurred in either order.</text>
+</g></svg>
