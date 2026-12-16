@@ -1,6 +1,14 @@
-# Current study | HCWM 3.39
+# Resume after HCWM 3.39
 
-Check hcwm-23, [workflow](WORKFLOW.md), [plan](study339/PLAN.md) and [restart guide](study339/README.md). Verify the remote branch and input files before execution. If outputs exist, verify them before replaying in a clean worktree. Preserve any failed attempts and original criteria.
+**Completed study** [3.39](study339/README.md) on hcwm-23. **Next unused number** 3.40. The reward test passed but the full functional criterion failed. Independent Level 9 remains unverified. Check the branch head and [workflow](WORKFLOW.md) first.
+
+[Published plan and code](https://github.com/CharithL/World-model/commit/e28be333dcc77df76a6ddfecbf7c43e5620f2bec) · [First results](https://github.com/CharithL/World-model/commit/b83161d0b0d82d2ebf3416877ec286cdab7cabce) · [Decision table](study339/results/criteria.csv) · [Response curves](study339/results/choices.svg) · [Reproduction](study339/RUN_LOG.md)
+
+With ordinary rerouting and no useful alternative, 3.39 earned 0.745 points more than 3.38 against a 0.469 threshold. During failure it bought tests on 6.64% of decisions versus 46.42%. Over the first 192 restored decisions it used A on 29.39% versus 34.51%. The late failure classification score averaged 91.02% across all four cells. Swapping the weights on the two inactive explanations at decision time did not hurt performance. Both failed tests are preserved. All 26 files reproduced exactly. No work is queued.
+
+## Proposed 3.40
+
+Test whether the agent can improve early restoration by learning when to retest, with the total test budget matched. Vary the duration of failure without warning, include permanent failures and measure the first 192 decisions after restoration separately from lifetime reward. Compare a variant that collapses inactive explanations throughout learning with the one-step intervention in 3.39. Retain the existing agents unchanged. Precommit the design, exact opportunity and decision criteria.
 
 # Earlier checkpoint after HCWM 3.38
 
