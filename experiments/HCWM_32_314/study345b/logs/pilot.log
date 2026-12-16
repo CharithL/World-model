@@ -1,0 +1,81 @@
+PLAN.md: OK
+RESTART.md: OK
+check.py: OK
+analyze.py: OK
+world.hpp: OK
+learner.hpp: OK
+study.cpp: OK
+run.sh: OK
+../requirements.txt: OK
+../study345a/results/gates.csv: OK
+../study345a/results/pairs.csv: OK
+../study345a/results/distributions.csv: OK
+All four pair laws, direct versus routed success masses, mismatch, preserved marginals, B/E and frozen targets verified.
+online_agent_bytes 21968
+matched_0 PASS
+causal_0 PASS
+permutation_0 PASS
+flat_1 PASS
+matched_1 PASS
+causal_1 PASS
+permutation_1 PASS
+matched_2 PASS
+causal_2 PASS
+permutation_2 PASS
+matched_3 PASS
+causal_3 PASS
+permutation_3 PASS
+flat_4 PASS
+matched_4 PASS
+causal_4 PASS
+permutation_4 PASS
+reversals_5 PASS
+matched_5 PASS
+causal_5 PASS
+permutation_5 PASS
+retrieval_and_block PASS
+positive_creation PASS
+reversals_6 PASS
+matched_6 PASS
+causal_6 PASS
+permutation_6 PASS
+reversals_7 PASS
+matched_7 PASS
+causal_7 PASS
+permutation_7 PASS
+reversals_8 PASS
+matched_8 PASS
+causal_8 PASS
+permutation_8 PASS
+slope_checks 9648 max_gap 0
+global_grid PASS
+phase 1 cell 0 start 0 n 128 seconds 0.393332
+phase 1 cell 0 start 128 n 128 seconds 0.347802
+phase 1 cell 1 start 0 n 128 seconds 0.360191
+phase 1 cell 1 start 128 n 128 seconds 0.380888
+phase 1 cell 2 start 0 n 128 seconds 0.349439
+phase 1 cell 2 start 128 n 128 seconds 0.36109
+phase 1 cell 3 start 0 n 128 seconds 0.5433
+phase 1 cell 3 start 128 n 128 seconds 0.353449
+phase 1 cell 4 start 0 n 128 seconds 0.490568
+phase 1 cell 4 start 128 n 128 seconds 0.491163
+phase 1 cell 5 start 0 n 128 seconds 0.425321
+phase 1 cell 5 start 128 n 128 seconds 0.386038
+phase 1 cell 6 start 0 n 128 seconds 0.358482
+phase 1 cell 6 start 128 n 128 seconds 0.352938
+phase 1 cell 7 start 0 n 128 seconds 0.366611
+phase 1 cell 7 start 128 n 128 seconds 0.391702
+phase 1 cell 8 start 0 n 128 seconds 0.367079
+phase 1 cell 8 start 128 n 128 seconds 0.410547
+cell,n,cut,order250,any_cross,exact_by31,local_by31
+A,256,6.143772827,6.143772827,0.0234375,,
+B,256,6.143772827,5.321419937992,0.00390625,,
+C,256,6.143772827,5.255405677344,0.01171875,,
+D,256,6.143772827,6.003179443687,0.0234375,,
+E,256,6.143772827,4.879835577279,0.0078125,,
+Cstar,256,6.143772827,58.67575613053,1,0.875,0.5625
+T1,256,6.143772827,56.46195564359,0.99609375,0.88671875,0.49609375
+T2,256,6.143772827,25.87870043425,0.984375,0.33203125,0.0703125
+T3,256,6.143772827,49.52550353312,1,0.84375,0.46875
+
+pilot complete
