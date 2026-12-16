@@ -1,6 +1,6 @@
-# Resume HCWM 3.44 after the mathematical stage
+# Resume HCWM 3.44 at the learning stage
 
-[Plan](study344/PLAN.md) · [Exact gate](study344/bounds/gate.csv) · [Workflow](WORKFLOW.md). The exact gate passed. The best three messages fall 0.04342 points short of the unrestricted policy. Verify and replay all seven outputs before publishing the fit protocol. No fitted results exist in this checkpoint.
+[Mathematical stage](study344/PLAN.md) · [Fit protocol](study344/FIT.md) · [Workflow](WORKFLOW.md). All seven mathematical files replayed exactly. The exact three-state ceiling is 84.03987 versus 84.08329 for four states. Verify all published files and execute the learning protocol only once at a new destination. Publish and verify before any replay. Do not discard partial runs. No learning output is included in this checkpoint.
 
 # Resume after HCWM 3.43
 
