@@ -1,0 +1,22 @@
+study335/PLAN.md: OK
+study335/audit.py: OK
+study335/evaluate.py: OK
+study335/learn.py: OK
+study335/report.py: OK
+study335/world.py: OK
+study335/run.sh: OK
+study334/model.py: OK
+study334/audit.py: OK
+study334/test.py: OK
+study333/world.py: OK
+study333/learner.py: OK
+study333/experiment.py: OK
+study333/report.py: OK
+study333/reference.py: OK
+requirements.txt: OK
+Exact two-axis value of context and history, before learning
+Ideal label gain 3.644978 points. Primary threshold 1.822489.
+Ideal history gain 0.947535 points.
+Audit passed. Fit and test independent seeds, including history alone
+Aggregate seed contrasts
+Complete
