@@ -1,0 +1,30 @@
+study339/PLAN.md: OK
+study339/agents.py: OK
+study339/chart.py: OK
+study339/design.py: OK
+study339/evaluate.py: OK
+study339/report.py: OK
+study339/run.sh: OK
+study338/design.py: OK
+study338/policy.py: OK
+study338/evaluate.py: OK
+study338/PLAN.md: OK
+study338/results/outputs.sha256: OK
+study337/world.py: OK
+study337/learn.py: OK
+study337/results/seeds00-04.zip: OK
+study337/results/seeds05-09.zip: OK
+study337/results/seeds10-14.zip: OK
+study337/results/seeds15-19.zip: OK
+study337/results/seeds20-24.zip: OK
+study337/results/seeds25-29.zip: OK
+study337/results/seeds30-34.zip: OK
+study337/results/seeds35-39.zip: OK
+study333/report.py: OK
+study333/world.py: OK
+requirements.txt: OK
+Exact information value of route identity before evaluation
+Original rerouting opportunity 0.937228 points. Margin 0.468614.
+Audit passed. Compare three explanations with locked agents on fresh matched trials
+Aggregate seed contrasts
+Complete

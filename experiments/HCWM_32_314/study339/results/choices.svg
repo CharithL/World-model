@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 690" role="img">
+<title>Purchases of test A before and after recovery, with no alternate test</title>
+<rect width="1040" height="690" rx="10" fill="#fcfbf8"/>
+<g font-family="Arial,sans-serif" fill="#183340">
+<text x="32" y="43" font-size="26" font-weight="700" text-anchor="start">How often did the agent pay for test A?</text>
+<text x="32" y="74" font-size="15" font-weight="400" text-anchor="start">B never bypassed the sensor in these trials. Each point averages a block of 32 decisions.</text>
+<path d="M767 36 h35" stroke="#006c68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="812" y="42" font-size="17" font-weight="700" text-anchor="start">3.39</text>
+<path d="M887 36 h35" stroke="#b44b15" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="932" y="42" font-size="17" font-weight="700" text-anchor="start">3.38</text>
+<text x="80" y="124" font-size="18" font-weight="700" text-anchor="start">Ordinary repeat  /  A fails</text>
+<path d="M80 323 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="328" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<path d="M80 278 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="283" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<path d="M80 233 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="238" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<path d="M80 188 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="193" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<path d="M80 143 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="148" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<path d="M105.6,230.7 L131.2,309.6 L156.9,317.0 L182.5,317.4 L208.1,317.8 L233.8,317.8 L259.4,318.0 L285.0,318.0 L310.6,317.8 L336.2,317.9 L361.9,318.1 L387.5,318.1 L413.1,318.0 L438.8,318.2 L464.4,318.0 L490.0,318.0" stroke="#006c68" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M105.6,208.0 L131.2,209.0 L156.9,212.8 L182.5,219.1 L208.1,226.7 L233.8,234.0 L259.4,240.5 L285.0,248.0 L310.6,253.8 L336.2,259.3 L361.9,263.6 L387.5,267.0 L413.1,269.8 L438.8,272.3 L464.4,274.3 L490.0,276.5" stroke="#b44b15" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="80.0" y="345" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="182.5" y="345" font-size="14" font-weight="400" text-anchor="middle">128</text>
+<text x="285.0" y="345" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="387.5" y="345" font-size="14" font-weight="400" text-anchor="middle">384</text>
+<text x="490.0" y="345" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="569" y="124" font-size="18" font-weight="700" text-anchor="start">Ordinary repeat  /  A returns</text>
+<path d="M569 323 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="328" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<path d="M569 278 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="283" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<path d="M569 233 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="238" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<path d="M569 188 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="193" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<path d="M569 143 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="148" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<path d="M594.6,307.7 L620.2,288.9 L645.9,273.2 L671.5,259.8 L697.1,249.8 L722.8,241.1 L748.4,234.4 L774.0,229.5 L799.6,224.2 L825.2,220.1 L850.9,216.3 L876.5,213.4 L902.1,210.6 L927.8,208.6 L953.4,206.6 L979.0,205.2" stroke="#006c68" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M594.6,282.6 L620.2,272.2 L645.9,262.6 L671.5,255.1 L697.1,249.1 L722.8,243.7 L748.4,238.6 L774.0,234.7 L799.6,230.3 L825.2,228.2 L850.9,225.8 L876.5,223.4 L902.1,220.4 L927.8,218.9 L953.4,217.0 L979.0,215.6" stroke="#b44b15" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="569.0" y="345" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="671.5" y="345" font-size="14" font-weight="400" text-anchor="middle">128</text>
+<text x="774.0" y="345" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="876.5" y="345" font-size="14" font-weight="400" text-anchor="middle">384</text>
+<text x="979.0" y="345" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="80" y="373" font-size="18" font-weight="700" text-anchor="start">Matched sham  /  A fails</text>
+<path d="M80 572 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="577" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<path d="M80 527 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="532" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<path d="M80 482 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="487" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<path d="M80 437 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="442" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<path d="M80 392 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="68" y="397" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<path d="M105.6,455.7 L131.2,472.5 L156.9,494.6 L182.5,510.7 L208.1,524.3 L233.8,533.3 L259.4,539.4 L285.0,544.7 L310.6,548.4 L336.2,551.1 L361.9,553.0 L387.5,553.7 L413.1,554.0 L438.8,554.9 L464.4,554.6 L490.0,555.7" stroke="#006c68" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M105.6,458.6 L131.2,480.0 L156.9,503.3 L182.5,521.3 L208.1,533.6 L233.8,540.7 L259.4,545.6 L285.0,550.0 L310.6,551.9 L336.2,554.2 L361.9,555.5 L387.5,556.5 L413.1,556.4 L438.8,557.4 L464.4,557.6 L490.0,557.2" stroke="#b44b15" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="80.0" y="594" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="182.5" y="594" font-size="14" font-weight="400" text-anchor="middle">128</text>
+<text x="285.0" y="594" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="387.5" y="594" font-size="14" font-weight="400" text-anchor="middle">384</text>
+<text x="490.0" y="594" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="569" y="373" font-size="18" font-weight="700" text-anchor="start">Matched sham  /  A returns</text>
+<path d="M569 572 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="577" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<path d="M569 527 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="532" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<path d="M569 482 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="487" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<path d="M569 437 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="442" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<path d="M569 392 h410" stroke="#d6dddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="557" y="397" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<path d="M594.6,550.5 L620.2,540.5 L645.9,530.1 L671.5,520.4 L697.1,512.5 L722.8,505.5 L748.4,499.2 L774.0,493.8 L799.6,487.6 L825.2,483.9 L850.9,479.7 L876.5,476.1 L902.1,471.1 L927.8,468.2 L953.4,465.7 L979.0,464.1" stroke="#006c68" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M594.6,551.7 L620.2,541.2 L645.9,532.3 L671.5,522.6 L697.1,514.9 L722.8,506.4 L748.4,500.6 L774.0,495.1 L799.6,490.1 L825.2,486.2 L850.9,481.5 L876.5,478.0 L902.1,474.0 L927.8,471.5 L953.4,468.3 L979.0,465.6" stroke="#b44b15" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="569.0" y="594" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="671.5" y="594" font-size="14" font-weight="400" text-anchor="middle">128</text>
+<text x="774.0" y="594" font-size="14" font-weight="400" text-anchor="middle">256</text>
+<text x="876.5" y="594" font-size="14" font-weight="400" text-anchor="middle">384</text>
+<text x="979.0" y="594" font-size="14" font-weight="400" text-anchor="middle">512</text>
+<text x="520" y="632" font-size="17" font-weight="700" text-anchor="middle">Decisions since the hidden change</text>
+<text x="520" y="662" font-size="14" font-weight="400" text-anchor="middle">Forty saved models, each evaluated over 64 matched lifetimes. The two panels in each row use different time origins.</text>
+</g></svg>

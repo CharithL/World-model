@@ -1,0 +1,8 @@
+primary True
+secondary 8 of 10
+functional criteria False
+both evidence ablations True
+both simpler comparators True
+exchange False
+sham noninferiority True
+independent Level 9 unverified

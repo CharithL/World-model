@@ -1,0 +1,5 @@
+event,method,median,q1,q3,censored
+failure,three,96.0,96.0,96.0,0
+failure,two,432.0,384.0,520.0,10
+restoration,three,288.0,256.0,320.0,0
+restoration,two,320.0,288.0,352.0,1
