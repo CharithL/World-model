@@ -1,4 +1,8 @@
-# Resume after HCWM 3.37
+# Current work | HCWM 3.38
+
+Check the latest remote branch, [workflow](WORKFLOW.md), [prospective plan](study338/PLAN.md) and [restart guide](study338/README.md). Verify the complete source revision before execution. If results exist, verify the remote files before replay. Preserve any failures.
+
+# Earlier checkpoint after HCWM 3.37
 
 **Completed study** [3.37](study337/README.md) on hcwm-23. **Next unused number** 3.38. Independent Level 9 remains unverified. This batch is complete. Check the branch head and [workflow](WORKFLOW.md) before any further experiment.
 
