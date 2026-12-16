@@ -1,3 +1,11 @@
+# Resume after HCWM 3.41
+
+[Completed study](study341/README.md) · [Plan](study341/PLAN.md) · [Verification and replay](study341/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
+
+The learner gained 3.649 points over ideal skip. Both private-component criteria failed. The reward-optimal policy scored 50% on each of them. All 13 files replayed exactly.
+
+Stop the original progression to 3.42. Diagnose why reward conflicts with targeting before any new transfer study. A separate 3.41B could reveal the routing mask after the purchase decision. Keep all costs fixed and use independent fits. Level 9 remains unverified.
+
 # Resume after HCWM 3.40A
 
 [Completed study](study340a/README.md) · [Plan](study340a/PLAN.md) · [Verification and replay](study340a/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
