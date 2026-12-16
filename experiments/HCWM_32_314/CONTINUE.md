@@ -1,3 +1,11 @@
+# Resume after HCWM 3.42
+
+[Completed study](study342/README.md) · [Plan](study342/PLAN.md) · [Verification and replay](study342/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
+
+Correct targeting on an unseen route fell from 93.03% to 6.97% under the opposite-fault state intervention. The one-bit rule reached 93.00%. The corresponding superiority test failed. Seven of eight tests passed. All 12 files replayed exactly.
+
+This sequence is complete. No run is queued. 3.40B was skipped under the 3.40A bound. Preserve both 3.41 misses and the separate 3.41B timing result. The next unused number is 3.43. Before fitting, compute the best one-bit policy and how much more reward retaining graded evidence can earn when costs or goals are revealed later. Keep the matched external control. Independent Level 9 remains unverified.
+
 # Resume after HCWM 3.41B
 
 [Completed study](study341b/README.md) · [Plan](study341b/PLAN.md) · [Verification and replay](study341b/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.

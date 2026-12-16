@@ -6,6 +6,9 @@ Start with [HCWM 2.1](experiments/HCWM_21/README.md) for the self versus world e
 
 ## Latest verified runs on hcwm-23
 
+- [HCWM 3.42](experiments/HCWM_32_314/study342/README.md) achieved 93.03% correct targeting on an unseen combination of channels. Substituting the state from the opposite fault reduced this to 6.97%. A one-bit alternative reached 93.00%. Independent Level 9 remains unverified. [Restart and verify](experiments/HCWM_32_314/CONTINUE.md).
+- [HCWM 3.41](experiments/HCWM_32_314/study341/README.md) missed both private-channel criteria. [3.41B](experiments/HCWM_32_314/study341b/README.md) showed that delaying information about the next route improved targeting at a cost of 0.918 points.
+- [HCWM 3.40A](experiments/HCWM_32_314/study340a/README.md) bounded the achievable gain from tracking failure type at 0.162 points in the primary setting. The planned gate skipped 3.40B. [Earlier studies through 3.39](experiments/HCWM_32_314/README.md).
 - [HCWM 3.31](experiments/HCWM_32_314/study331/README.md) found within-lifetime adaptation after an unannounced change in feedback. Identification recovered from 66.27% to 90.03% after six informative observations. The primary intervention choices did not outperform a simpler adaptive rule.
 - [HCWM 3.30](experiments/HCWM_32_314/study330/README.md) replicated 86.28% identification in the familiar setting and found 62.60% when switch rates were exchanged. [Restart and verify the saved runs](experiments/HCWM_32_314/CONTINUE.md).
 - [HCWM 3.29](experiments/HCWM_32_314/study329/README.md) learned to identify the active controller from ordinary action prediction. Its recurrent state affected behavior. Independent reflective self-modelling remains unresolved.
