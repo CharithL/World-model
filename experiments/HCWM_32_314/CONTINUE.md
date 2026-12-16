@@ -1,4 +1,8 @@
-# Resume after HCWM 3.38
+# Current study | HCWM 3.39
+
+Check hcwm-23, [workflow](WORKFLOW.md), [plan](study339/PLAN.md) and [restart guide](study339/README.md). Verify the remote branch and input files before execution. If outputs exist, verify them before replaying in a clean worktree. Preserve any failed attempts and original criteria.
+
+# Earlier checkpoint after HCWM 3.38
 
 **Completed study** [3.38](study338/README.md) on hcwm-23. **Next unused number** 3.39. The primary criterion failed. Independent Level 9 remains unverified. Check the remote head and [workflow](WORKFLOW.md) first.
 
