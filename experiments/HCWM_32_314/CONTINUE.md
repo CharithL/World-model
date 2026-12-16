@@ -1,4 +1,8 @@
-# Resume after HCWM 3.35
+# Current work | HCWM 3.36
+
+Check the remote branch, [workflow](WORKFLOW.md), [prospective plan](study336/PLAN.md) and [restart guide](study336/README.md). The sources must be verified on GitHub before execution. If results exist, verify them before a clean replay. Preserve failures and update the record before continuing.
+
+# Earlier checkpoint after HCWM 3.35
 
 **Completed study** [3.35](study335/README.md) on hcwm-23. **Next unused number** 3.36. Independent Level 9 remains unverified. Check the branch head and the [workflow](WORKFLOW.md) first.
 
