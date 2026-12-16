@@ -1,0 +1,17 @@
+study334/PLAN.md: OK
+study334/audit.py: OK
+study334/model.py: OK
+study334/report.py: OK
+study334/test.py: OK
+study334/run.sh: OK
+study333/world.py: OK
+study333/learner.py: OK
+study333/experiment.py: OK
+study333/report.py: OK
+study333/reference.py: OK
+requirements.txt: OK
+Exact two-axis value of information, before learning
+Ideal gain 2.519872 points. Primary margin 1.259936 points.
+Audit passed. Fit and test independent seeds, including reversal
+Aggregate seed contrasts
+Complete
