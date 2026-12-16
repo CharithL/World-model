@@ -1,0 +1,3 @@
+SKIP_340B_BOUND
+primary upper 0.161673236 points
+fine implemented difference 0.082738167 points
