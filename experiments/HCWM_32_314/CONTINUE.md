@@ -1,3 +1,7 @@
+# HCWM 3.34 in progress
+
+See the [restart guide](study334/README.md), [prospective plan](study334/PLAN.md) and [workflow](WORKFLOW.md). Verify the source revision before execution. At an outputs checkpoint without a completed run record, verify those files before a clean replay. Independent Level 9 remains unverified.
+
 # Resume after HCWM 3.33
 
 **Completed study** [3.33](study333/README.md) on hcwm-23. **Next unused number** 3.34. Independent Level 9 is unverified. Check the branch head, [workflow](WORKFLOW.md) and [run record](study333/RUN_LOG.md) before resuming.
