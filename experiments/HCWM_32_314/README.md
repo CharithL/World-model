@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.41 | What can the agent learn about its own errors?
+# HCWM 3.2R–3.41B | What can the agent learn about its own errors?
 
-**Latest result · [3.41](study341/README.md).** The learner gained 3.649 points over ideal skip. Both private-component criteria failed. The reward-optimal policy scored 50% on each of them. All 13 files replayed exactly. [Restart](CONTINUE.md).
+**Latest result · [3.41B](study341b/README.md).** Revealing reuse after the purchase decision raised correct targeting to 94.35% at a cost of 0.918 net points against the early order. All ten tests passed and 11 files reproduced exactly. [Restart](CONTINUE.md).
+
+**[3.41](study341/README.md).** The learner gained 3.649 points over ideal skip. Both private-component criteria failed. The reward-optimal policy scored 50% on each of them. All 13 files replayed exactly. [Restart](CONTINUE.md).
 
 **[3.40A](study340a/README.md).** With recurrent outages averaging 256 decisions, keeping failure identity gained 0.083 points in the finer controllers. The numerical ceiling of 0.162 fell below the 0.50 threshold. All six files replayed exactly. [Restart](CONTINUE.md).
 

@@ -1,3 +1,11 @@
+# Resume after HCWM 3.41B
+
+[Completed study](study341b/README.md) · [Plan](study341b/PLAN.md) · [Verification and replay](study341b/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
+
+Revealing reuse after the purchase decision raised correct targeting to 94.35% at a cost of 0.918 net points against the early order. All ten tests passed and 11 files reproduced exactly.
+
+The 3.41 failures stand. Next is 3.42, a preregistered state intervention and held-out component combination under the late order. Check direct and compressed alternatives. Independent Level 9 is unverified.
+
 # Resume after HCWM 3.41
 
 [Completed study](study341/README.md) · [Plan](study341/PLAN.md) · [Verification and replay](study341/RUN_LOG.md). Check the branch hcwm-23 and [workflow](WORKFLOW.md) before continuing.
