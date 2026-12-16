@@ -55,7 +55,7 @@ elif stage=='dev':
             loss=-data[0][prefix+'gain'].mean()
             ok=tag!='F' or (alarm<=.08 and loss<.02)
             grid.append((ok,objective,-k))
-            rows.append(dict(tag=tag,index=k,objective=objective,worst_durable=alarm,A_loss=loss,Cstar=data[5][prefix+'gain'].mean(),
+            rows.append(dict(tag=tag,index=k,objective=objective,worst_durable=alarm,A_loss=loss,Cstar_gain=data[5][prefix+'gain'].mean(),
                       Cstar_disc=data[5][prefix+'disc'].mean(),eligible=ok,**dict(zip(cells[:6],scores))))
         passed,obj,neg=max(grid)
         eligible&=passed

@@ -1,0 +1,23 @@
+PLAN.md: OK
+RESTART.md: OK
+check.py: OK
+analyze.py: OK
+world.hpp: OK
+learner.hpp: OK
+study.cpp: OK
+run.sh: OK
+../requirements.txt: OK
+../study345a/results/gates.csv: OK
+../study345a/results/pairs.csv: OK
+../study345a/results/distributions.csv: OK
+phase 2 cell 0 start 0 n 128 seconds 0.403927
+phase 2 cell 1 start 0 n 128 seconds 0.402038
+phase 2 cell 2 start 0 n 128 seconds 0.416471
+phase 2 cell 3 start 0 n 128 seconds 0.400867
+phase 2 cell 4 start 0 n 128 seconds 0.459092
+phase 2 cell 5 start 0 n 128 seconds 1.36908
+Traceback (most recent call last):
+  File "/workspace/scratch/1b5f8448c34c/b345v2/experiments/HCWM_32_314/study345b/analyze.py", line 58, in <module>
+    rows.append(dict(tag=tag,index=k,objective=objective,worst_durable=alarm,A_loss=loss,Cstar=data[5][prefix+'gain'].mean(),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'Cstar'

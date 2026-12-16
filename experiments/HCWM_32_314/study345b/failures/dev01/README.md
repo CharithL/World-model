@@ -1,0 +1,3 @@
+# Development attempt 1
+
+Pilot commit a182b58522d72d9e7ddf3c79f03db85ba2a77bc9. The six batches and lossless per-life files completed, then building the summary raised a TypeError before any setting was selected. A named Cstar gain collided with the Cstar net score from the six-cell dictionary. Preserve the raw batches here. Rename the gain to Cstar_gain and update the source manifest. No simulation, threshold, sample, selection formula or seed changed. Retry development in a fresh directory only after remote verification. Pilot replay uses 3d37d22fbbdc62a4436b9eb8570c997477d71517. Later replay uses the corrected source.
