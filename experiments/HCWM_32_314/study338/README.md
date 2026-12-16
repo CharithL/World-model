@@ -24,3 +24,7 @@ diff -r study338/results study338/replay
 ```
 
 Preserve discrepancies and document the replay, evidence and limitations before advancing.
+
+## Recovery from the failed aggregation
+
+All 40 seed outputs of the [first attempt](https://github.com/CharithL/World-model/commit/8ff749f7460139fb6732f1481d18a06ab6ebd3ae) are archived in [failed01](failed01/README.md). The correction sets `keep_default_na=False` for CSV reads so the literal panel name `null` survives grouping. The matching hash of report.py was updated. The precommitted plan and every simulation parameter and seed are unchanged. After remote verification, run the full corrected procedure into a fresh results directory as above. Compare the five raw files per seed extracted from the corrected ZIPs with the [first raw manifest](failed01/raw.sha256). Use the corrected aggregate tables only.

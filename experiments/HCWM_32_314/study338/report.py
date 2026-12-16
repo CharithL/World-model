@@ -69,7 +69,7 @@ def contrasts(arms,stages):
 def report(out):
     keys = ['arms','stages','curve','delay']
     def read(key):
-        return pd.concat([pd.read_csv(out/f'{key}{i:02}.csv') for i in range(SEEDS)],ignore_index=True)
+        return pd.concat([pd.read_csv(out/f'{key}{i:02}.csv',keep_default_na=False) for i in range(SEEDS)],ignore_index=True)
     arms,stages,curve,delay = [read(k) for k in keys]
     assert [len(z) for z in (arms,stages,curve,delay)]==[SEEDS*n for n in (45,480,64,4)]
     for df,cols,name in [(arms,['panel','method'],'panels'),
