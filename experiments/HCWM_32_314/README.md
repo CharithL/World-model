@@ -1,6 +1,8 @@
-# HCWM 3.2R–3.45A | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45B | What can the agent learn about its own errors?
 
-**Latest result · [3.45A](study345a/README.md).** Both feasibility checks passed. On the hidden partial change the online Bayesian observer gained 0.14086 net points beyond a regime-informed global reversal with selective abstention. The experiment supplied the possible laws. No learner was trained. [Restart](CONTINUE.md).
+**Latest result · [3.45B v2](study345b/README.md).** The learner exceeded both reward thresholds, all six equal-information utility targets and all ten early memory tests. It missed all four early-discovery targets, correct durable creation and T2 reward. 26 of 32 passed. [All tests](study345b/confirm/tests.csv) · [Resume](CONTINUE.md).
+
+**[3.45A](study345a/README.md).** Both feasibility checks passed. On the hidden partial change the online Bayesian observer gained 0.14086 net points beyond a regime-informed global reversal with selective abstention. The experiment supplied the possible laws. No learner was trained. [Restart](CONTINUE.md).
 
 **[3.44](study344/README.md).** Recomputing from a saved input enabled 78.21% localization. An equivalent external service gave identical results. Four states suffice for the late decision. Nine tests passed and 16 files replayed exactly. [Restart](CONTINUE.md).
 

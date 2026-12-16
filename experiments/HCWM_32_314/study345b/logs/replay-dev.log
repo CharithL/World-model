@@ -1,0 +1,28 @@
+PLAN.md: OK
+RESTART.md: OK
+check.py: OK
+analyze.py: OK
+world.hpp: OK
+learner.hpp: OK
+study.cpp: OK
+run.sh: OK
+../requirements.txt: OK
+../study345a/results/gates.csv: OK
+../study345a/results/pairs.csv: OK
+../study345a/results/distributions.csv: OK
+phase 2 cell 0 start 0 n 128 seconds 0.438191
+phase 2 cell 1 start 0 n 128 seconds 0.499231
+phase 2 cell 2 start 0 n 128 seconds 0.449532
+phase 2 cell 3 start 0 n 128 seconds 0.515266
+phase 2 cell 4 start 0 n 128 seconds 0.474313
+phase 2 cell 5 start 0 n 128 seconds 1.43819
+Indices L1 L2 L3 L4 L5 L6 [2, 4, 2, 5, 0, 4] CONTROL SCREEN PASSED
+
+tag  index  objective  worst_durable   A_loss  Cstar_gain  Cstar_disc  eligible         A         B         C         D         E     Cstar
+  F      0  88.054643       0.023438 0.001650    0.069565    0.421875      True 88.490733 87.022085 88.334488 88.053242 87.027459 88.323685
+  F      1  88.064559       0.023438 0.001653    0.089408    0.421875      True 88.490729 87.022073 88.334488 88.053206 87.027459 88.343528
+  F      2  88.063189       0.023438 0.001663    0.086673    0.421875      True 88.490720 87.022057 88.334488 88.053203 87.027459 88.340793
+  F      3  88.056582       0.000000 0.001643    0.071182    0.289062      True 88.490739 87.024679 88.343230 88.053198 87.027459 88.325302
+  F      4  88.066126       0.000000 0.001643    0.090271    0.289062      True 88.490739 87.024679 88.343230 88.053198 87.027459 88.344391
+  F      5  88.064828       0.000000 0.001643    0.087676    0.289062      True 88.490739 87.024679 88.343230 88.053198 87.027459 88.341796
+dev complete

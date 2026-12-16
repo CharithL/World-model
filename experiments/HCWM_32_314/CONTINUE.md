@@ -1,6 +1,10 @@
-# HCWM 3.45B v2 | Source checkpoint
+# Resume after HCWM 3.45B v2
 
-The researcher approved publication and simulation. [Design](study345b/PLAN.md) · [Restart](study345b/RESTART.md) · [Hashes](study345b/sources.sha256). Run only verified, published sources. Advance pilot → development lock → confirmation → separate replay, publishing and verifying every stage. See the latest available stage manifest before resuming.
+[Findings](study345b/README.md) · [Design](study345b/PLAN.md) · [32 decisions](study345b/confirm/tests.csv) · [Development lock](study345b/dev/lock.txt) · [Run and replay](study345b/RUN_LOG.md) · [Data guide](study345b/DATA.md) · [Workflow](WORKFLOW.md)
+
+Confirmation outputs are at a5511ae93a3ebcc9b4df4fd48379773e250d301b on hcwm-23. L6 passed 26/32 tests across 13,824 lifetimes. Gains were +0.51681 on C and +0.10003 on C★. The four timely discovery gates, T2 gain and correct durable creation failed. All ten early recovery tests and all six utility comparisons passed. Interpret access as helpful without claiming that the learner reliably discovered the correct structure. Independent Level 9 remains unresolved.
+
+A possible next study would permit evidence-driven revision of the chosen entries after initial commitment. Keep T2, retain current thresholds as references and distinguish transient forecasts from sustained success across several actual updates. This direction is a proposal. Stop for researcher review. Publish and verify any new executable revision before running it.
 
 # Resume after HCWM 3.45A
 
