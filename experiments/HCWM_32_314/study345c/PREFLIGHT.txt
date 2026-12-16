@@ -1,0 +1,39 @@
+HCWM 3.45C | Synthetic preflight only | 16 December 2026
+Verified published source d211938cb617d9912a06a2cc31a25060f0235895 on hcwm-23
+Commands: bash -n run.sh && bash run.sh check
+No production streams, policy evaluation, natural lives or intervention panels executed.
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+c215e9b17fc2d72398ecc9abee2e963f94115b360a4524e22088d0ffc0e11eb7  sources.sha256
+
+PLAN.md: OK
+README.md: OK
+DATA.md: OK
+revision.hpp: OK
+study.cpp: OK
+score.py: OK
+run.sh: OK
+../study345b/learner.hpp: OK
+../study345b/world.hpp: OK
+../study345b/dev/lock.txt: OK
+../requirements.txt: OK
+online_bound 40632
+hidden_pair_5 PASS
+hidden_pair_6 PASS
+hidden_pair_7 PASS
+hidden_pair_8 PASS
+probe_means PASS
+no_evidence PASS
+sliding_window PASS
+clear_history PASS
+fresh_validation_0 PASS
+direction_0 PASS
+protected_0 PASS
+fresh_validation_1 PASS
+direction_1 PASS
+protected_1 PASS
+proposal_started PASS
+contradiction_veto PASS
+future_invariance PASS
+All synthetic checks passed. No confirmation streams used.
+Scoring boundaries PASS
