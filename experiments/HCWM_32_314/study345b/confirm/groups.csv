@@ -1,0 +1,6 @@
+group,passed,total,group_pass
+Performance,2,2,True
+Discovery and transfer,2,7,False
+Selective retention,6,7,False
+Utility,6,6,True
+Causal recovery,10,10,True

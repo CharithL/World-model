@@ -1,0 +1,161 @@
+PLAN.md: OK
+RESTART.md: OK
+check.py: OK
+analyze.py: OK
+world.hpp: OK
+learner.hpp: OK
+study.cpp: OK
+run.sh: OK
+../requirements.txt: OK
+../study345a/results/gates.csv: OK
+../study345a/results/pairs.csv: OK
+../study345a/results/distributions.csv: OK
+phase 3 cell 0 start 0 n 128 seconds 0.394138
+phase 3 cell 0 start 128 n 128 seconds 0.417992
+phase 3 cell 0 start 256 n 128 seconds 0.392451
+phase 3 cell 0 start 384 n 128 seconds 0.379279
+phase 3 cell 0 start 512 n 128 seconds 0.398873
+phase 3 cell 0 start 640 n 128 seconds 0.403167
+phase 3 cell 0 start 768 n 128 seconds 0.37794
+phase 3 cell 0 start 896 n 128 seconds 0.436868
+phase 3 cell 0 start 1024 n 128 seconds 0.508678
+phase 3 cell 0 start 1152 n 128 seconds 0.420435
+phase 3 cell 0 start 1280 n 128 seconds 0.389999
+phase 3 cell 0 start 1408 n 128 seconds 0.390757
+phase 3 cell 0 start 1536 n 128 seconds 0.391928
+phase 3 cell 0 start 1664 n 128 seconds 0.418245
+phase 3 cell 0 start 1792 n 128 seconds 0.420291
+phase 3 cell 0 start 1920 n 128 seconds 0.390309
+phase 3 cell 1 start 0 n 128 seconds 0.384572
+phase 3 cell 1 start 128 n 128 seconds 0.379782
+phase 3 cell 1 start 256 n 128 seconds 0.371662
+phase 3 cell 1 start 384 n 128 seconds 0.517725
+phase 3 cell 1 start 512 n 128 seconds 0.372431
+phase 3 cell 1 start 640 n 128 seconds 0.380493
+phase 3 cell 1 start 768 n 128 seconds 0.383804
+phase 3 cell 1 start 896 n 128 seconds 0.404985
+phase 3 cell 1 start 1024 n 128 seconds 0.36283
+phase 3 cell 1 start 1152 n 128 seconds 0.539407
+phase 3 cell 1 start 1280 n 128 seconds 0.404025
+phase 3 cell 1 start 1408 n 128 seconds 0.484317
+phase 3 cell 1 start 1536 n 128 seconds 0.428469
+phase 3 cell 1 start 1664 n 128 seconds 0.380767
+phase 3 cell 1 start 1792 n 128 seconds 0.390948
+phase 3 cell 1 start 1920 n 128 seconds 0.43431
+phase 3 cell 2 start 0 n 128 seconds 0.373527
+phase 3 cell 2 start 128 n 128 seconds 0.398185
+phase 3 cell 2 start 256 n 128 seconds 0.370866
+phase 3 cell 2 start 384 n 128 seconds 0.36856
+phase 3 cell 2 start 512 n 128 seconds 0.476316
+phase 3 cell 2 start 640 n 128 seconds 0.386016
+phase 3 cell 2 start 768 n 128 seconds 0.392752
+phase 3 cell 2 start 896 n 128 seconds 0.45889
+phase 3 cell 2 start 1024 n 128 seconds 0.373702
+phase 3 cell 2 start 1152 n 128 seconds 0.380408
+phase 3 cell 2 start 1280 n 128 seconds 0.367445
+phase 3 cell 2 start 1408 n 128 seconds 0.423921
+phase 3 cell 2 start 1536 n 128 seconds 0.377295
+phase 3 cell 2 start 1664 n 128 seconds 0.421671
+phase 3 cell 2 start 1792 n 128 seconds 0.37537
+phase 3 cell 2 start 1920 n 128 seconds 0.371042
+phase 3 cell 3 start 0 n 128 seconds 0.397116
+phase 3 cell 3 start 128 n 128 seconds 0.395396
+phase 3 cell 3 start 256 n 128 seconds 0.375251
+phase 3 cell 3 start 384 n 128 seconds 0.384509
+phase 3 cell 3 start 512 n 128 seconds 0.431824
+phase 3 cell 3 start 640 n 128 seconds 0.381419
+phase 3 cell 3 start 768 n 128 seconds 0.388738
+phase 3 cell 3 start 896 n 128 seconds 0.406046
+phase 3 cell 3 start 1024 n 128 seconds 0.395049
+phase 3 cell 3 start 1152 n 128 seconds 0.499203
+phase 3 cell 3 start 1280 n 128 seconds 0.463531
+phase 3 cell 3 start 1408 n 128 seconds 0.563404
+phase 3 cell 3 start 1536 n 128 seconds 0.442257
+phase 3 cell 3 start 1664 n 128 seconds 0.448444
+phase 3 cell 3 start 1792 n 128 seconds 0.439156
+phase 3 cell 3 start 1920 n 128 seconds 0.456418
+phase 3 cell 4 start 0 n 128 seconds 0.440607
+phase 3 cell 4 start 128 n 128 seconds 0.393377
+phase 3 cell 4 start 256 n 128 seconds 0.413177
+phase 3 cell 4 start 384 n 128 seconds 0.400386
+phase 3 cell 4 start 512 n 128 seconds 0.360703
+phase 3 cell 4 start 640 n 128 seconds 0.37372
+phase 3 cell 4 start 768 n 128 seconds 0.395694
+phase 3 cell 4 start 896 n 128 seconds 0.407269
+phase 3 cell 4 start 1024 n 128 seconds 0.417995
+phase 3 cell 4 start 1152 n 128 seconds 0.3717
+phase 3 cell 4 start 1280 n 128 seconds 0.429795
+phase 3 cell 4 start 1408 n 128 seconds 0.382503
+phase 3 cell 4 start 1536 n 128 seconds 0.384964
+phase 3 cell 4 start 1664 n 128 seconds 0.412938
+phase 3 cell 4 start 1792 n 128 seconds 0.38115
+phase 3 cell 4 start 1920 n 128 seconds 0.380438
+phase 3 cell 5 start 0 n 128 seconds 1.0138
+phase 3 cell 5 start 128 n 128 seconds 0.967152
+phase 3 cell 5 start 256 n 128 seconds 0.985888
+phase 3 cell 5 start 384 n 128 seconds 1.01681
+phase 3 cell 5 start 512 n 128 seconds 0.9995
+phase 3 cell 5 start 640 n 128 seconds 1.03044
+phase 3 cell 5 start 768 n 128 seconds 1.00306
+phase 3 cell 5 start 896 n 128 seconds 1.13745
+phase 3 cell 5 start 1024 n 128 seconds 1.00657
+phase 3 cell 5 start 1152 n 128 seconds 1.01187
+phase 3 cell 5 start 1280 n 128 seconds 1.03426
+phase 3 cell 5 start 1408 n 128 seconds 1.02816
+phase 3 cell 5 start 1536 n 128 seconds 0.994835
+phase 3 cell 5 start 1664 n 128 seconds 1.01933
+phase 3 cell 5 start 1792 n 128 seconds 0.963273
+phase 3 cell 5 start 1920 n 128 seconds 0.997529
+phase 3 cell 6 start 0 n 128 seconds 0.959982
+phase 3 cell 6 start 128 n 128 seconds 0.928022
+phase 3 cell 6 start 256 n 128 seconds 0.964817
+phase 3 cell 6 start 384 n 128 seconds 0.991678
+phase 3 cell 7 start 0 n 128 seconds 0.840523
+phase 3 cell 7 start 128 n 128 seconds 0.895761
+phase 3 cell 7 start 256 n 128 seconds 0.872863
+phase 3 cell 7 start 384 n 128 seconds 0.889498
+phase 3 cell 8 start 0 n 128 seconds 1.00354
+phase 3 cell 8 start 128 n 128 seconds 0.949652
+phase 3 cell 8 start 256 n 128 seconds 0.944492
+phase 3 cell 8 start 384 n 128 seconds 1.06767
+ test                     claim  estimate     bound  threshold  passes
+    1 C over selective distrust  0.516813  0.501866   0.304603    True
+    2         Cstar over global  0.100028  0.095328   0.070430    True
+    3     Cstar exact discovery  0.396484  0.364649   0.500000   False
+    4        T1 exact discovery  0.281250  0.224486   0.500000   False
+    5        T2 exact discovery  0.015625  0.004155   0.500000   False
+    6        T3 exact discovery  0.234375  0.181550   0.500000   False
+    7            T1 over global  0.079243  0.067593   0.000000    True
+    8            T2 over global -0.105231 -0.113963   0.000000   False
+    9            T3 over global  0.045555  0.038726   0.000000    True
+   10  Correct durable creation  0.386719  0.355054   0.500000   False
+   11          A false creation  0.002930  0.008478   0.100000    True
+   12          B false creation  0.003418  0.009227   0.100000    True
+   13          C false creation  0.000488  0.004258   0.100000    True
+   14          D false creation  0.004883  0.011386   0.100000    True
+   15          E false creation  0.000000  0.003150   0.100000    True
+   16                    A loss  0.002791  0.003337   0.020000    True
+   17             Cstar over L1  0.478717  0.466539   0.005000    True
+   18             Cstar over L2  0.098755  0.095133   0.005000    True
+   19             Cstar over L4  0.070153  0.066206   0.005000    True
+   20             Cstar over L5  0.084613  0.080228   0.005000    True
+   21            Cstar over L5M  0.124570  0.119509   0.005000    True
+   22            Cstar over L5R  0.077199  0.073672   0.005000    True
+   23               base target  0.745889  0.732457   0.000000    True
+   24               base random  0.745748  0.732316   0.000000    True
+   25                base block  0.749579  0.736214   0.000000    True
+   26                 base over  0.622730  0.606638   0.000000    True
+   27                 base loss  0.003065  0.002989   0.000000    True
+   28                alt target  0.507582  0.496387   0.000000    True
+   29                alt random  0.507688  0.496497   0.000000    True
+   30                 alt block  0.507581  0.496386   0.000000    True
+   31                  alt over  0.391985  0.376836   0.000000    True
+   32                  alt loss  0.002017  0.001952   0.000000    True
+group,passed,total,group_pass
+Performance,2,2,True
+Discovery and transfer,2,7,False
+Selective retention,6,7,False
+Utility,6,6,True
+Causal recovery,10,10,True
+
+confirm complete
