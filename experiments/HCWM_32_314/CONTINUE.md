@@ -1,10 +1,26 @@
-# HCWM 3.34 in progress
+# Resume after HCWM 3.34
 
-See the [restart guide](study334/README.md), [prospective plan](study334/PLAN.md) and [workflow](WORKFLOW.md). Verify the source revision before execution. At an outputs checkpoint without a completed run record, verify those files before a clean replay. Independent Level 9 remains unverified.
+**Completed study** [3.34](study334/README.md) on hcwm-23. **Next unused number** 3.35. Independent Level 9 remains unverified. Check the remote branch head, [workflow](WORKFLOW.md) and [run record](study334/RUN_LOG.md) before resuming.
 
-# Resume after HCWM 3.33
+[Verified source](https://github.com/CharithL/World-model/commit/ca1956735897be8fb0125fd574e9d19f7117854e) · [First outputs](https://github.com/CharithL/World-model/commit/e74ec8e66a4e83efa6572242788840fb98eaa581) · [All criteria](study334/results/criteria.csv) · [Matched fault cases](study334/results/faults.csv)
 
-**Completed study** [3.33](study333/README.md) on hcwm-23. **Next unused number** 3.34. Independent Level 9 is unverified. Check the branch head, [workflow](WORKFLOW.md) and [run record](study333/RUN_LOG.md) before resuming.
+## What to carry forward
+
+All 40 seed sets earned more with a useful storage warning than with matched shuffled warnings. The gain of 2.58 reward points exceeded the 1.26-point threshold from the two-axis audit. With a common storage fault alone, final error was 25.19% with the warning versus 47.18% without access to it. The gain came from choosing a check. Cue access without any check made practically no difference.
+
+Four of six secondary tests passed. The study did not establish equivalence for useless warnings or superiority over a direct payoff learner. Two separate flips outside the warning's scope still fooled the agent. Reversing the association under matched warning frequencies reversed the learned checking response after four replacement batches. The signal, memory structure and learning window were supplied.
+
+## Proposed direction for 3.35, unrun
+
+Test whether the organism learns context-specific priors without the trial-level warning. Reverse which signs are likely across contexts. Match immediate readings and goals. Measure errors toward and against the prevailing prior separately, with a symmetric reference and a context-shuffled comparator. Include the direct policy, a blind model and a no-check control. Set the decision margin prospectively from the exact two-axis value of context against the chosen comparator. A successful result would still leave independent discovery of internal reliability unresolved.
+
+## Restore and replay
+
+The 23 manifested files and the manifest itself matched byte for byte in a separate clean replay. See the [restart and model guide](study334/RUN_LOG.md). No running job or private source material is required. Verify each GitHub source revision before execution and all results before replay or further work.
+
+# Earlier checkpoint after HCWM 3.33
+
+**Completed study** [3.33](study333/README.md) on hcwm-23. This checkpoint preceded 3.34. Independent Level 9 is unverified. Check the branch head, [workflow](WORKFLOW.md) and [run record](study333/RUN_LOG.md) before resuming.
 
 [Published source](https://github.com/CharithL/World-model/commit/38df75a47af2f7c20837ed1cb336b704013db01f) · [First results](https://github.com/CharithL/World-model/commit/38874ebe76498464fe3800b43690aaad406d8013) · [Criteria](study333/results/criteria.csv) · [Matched faults](study333/results/memory.csv)
 
