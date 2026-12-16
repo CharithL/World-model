@@ -1,0 +1,17 @@
+study336/PLAN.md: OK
+study336/audit.py: OK
+study336/evaluate.py: OK
+study336/learn.py: OK
+study336/report.py: OK
+study336/world.py: OK
+study336/run.sh: OK
+study333/report.py: OK
+study333/world.py: OK
+study335/PLAN.md: OK
+study335/results/outputs.sha256: OK
+requirements.txt: OK
+Exact value of selecting checks by reliability, before learning
+Ideal gain 9.111103 points. Half-gain margin 4.555552.
+Audit passed. Fit and test independent seeds, including transfer and symmetric controls
+Aggregate seed contrasts
+Complete

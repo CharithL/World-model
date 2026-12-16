@@ -1,0 +1,6 @@
+primary passed True
+confirmed secondary tests 8 of 8
+functional criteria True
+both comparative criteria True
+internal vs input fault remains unidentifiable
+independent Level 9 unverified
