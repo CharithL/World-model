@@ -1,6 +1,10 @@
-# Resume HCWM 3.43 after the first fits
+# Resume after HCWM 3.43
 
-[Fit protocol](study343/FIT.md) · [First criteria](study343/results/criteria.csv) · [Workflow](WORKFLOW.md). The 40 fits finished. All eight numerical criteria passed on the first run. Verify both manifests and all GitHub outputs before clean replay. Record the comparison and limitations before drawing conclusions. No subsequent experiment is queued.
+[Results](study343/README.md) · [Exact bound](study343/PLAN.md) · [Learning protocol](study343/FIT.md) · [Replay and restart](study343/RUN_LOG.md) · [Workflow](WORKFLOW.md). The study is complete on hcwm-23. All 13 output files reproduced byte for byte. No process is running.
+
+The late-offer learner scored 56.9609 net points. The exact one-bit ceiling is 56.5337. Replacing the scalar for one mismatch by the scalar for zero cost 0.4500 points. All eight tests passed. Three messages suffice to attain 56.9953, and the fitted three-message policy reached that optimum every time it bought the test. The matched external mirror is identical by construction. Independent Level 9 remains unverified.
+
+Next unused number is 3.44. First determine an exact three-message ceiling and match acquisition across alternatives. For the separate self-specific question, identify a test that can discriminate failure of internal inference from a matched external transformation. Precommit the opportunity and stopping rule before running. Preserve 3.43 and all earlier results.
 
 # Resume after HCWM 3.42
 
