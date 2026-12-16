@@ -1,0 +1,13 @@
+test,passed
+all_36_swaps_preserve_G,True
+unique_04,True
+two_preferences,True
+price_margins,True
+global_sign_C,True
+stronger_direction_Cstar,True
+B_and_E_independent,True
+matched_D_E,True
+joint_service_equivalence,True
+regime_blind_counts,True
+positive_ceiling,True
+timing_and_budget,True
