@@ -1,3 +1,11 @@
+# HCWM 3.45E-E | Source checkpoint
+
+[Protocol](study345ee/PLAN.md) · [Reproduction](study345ee/README.md) · [Workflow](WORKFLOW.md)
+
+The researcher authorized continued overnight work. E-D is complete. E-E removes the supplied counterfactual planner and learns repair from selected-action reward on fresh seeds 200–231. No E-E code has been executed at this checkpoint. Verify the branch head and all source bytes, run once into a fresh directory, publish and verify every result and parameter, then replay separately. Preserve all failures. No threshold or seed may change after execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-D | Completed and reproduced
 
 [Findings](study345ed/RESULTS.md) · [Checks](study345ed/results/checks.csv) · [Run log](study345ed/RUN_LOG.md) · [Protocol](study345ed/PLAN.md) · [Workflow](WORKFLOW.md)
