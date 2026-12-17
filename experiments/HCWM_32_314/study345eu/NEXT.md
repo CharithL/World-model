@@ -1,0 +1,5 @@
+# Proposed E-V | Audit of E-U before changing the learner
+
+Use all frozen E-U payoff fits. Would changing utilities after observations actually distinguish this strategy? Evaluate every ranking of four payoffs at multiple prices on held-out contexts, using the same reward coefficients for each goal without feedback. Test the strongest exact linear extension and a weaker favorite-goal shortcut. Assess all keep and write scores, not only the chosen action. This tests a control, not a new candidate or confirmation.
+
+Separately enumerate all maps and addresses to quantify the preservation ceiling of a perfect lookup with fixed centroid-tie fallback versus a content-blind map-aware oracle on the same +1 contrast. Verify against the sixteen recorded failures. Preserve original scores, do not replace the gate. If reward transfer survives, future evidence must involve learned internal mediation under private perturbations and competing implementations, not just a new reward schedule. Follow WORKFLOW.md and check for overlap before starting.

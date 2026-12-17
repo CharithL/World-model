@@ -1,0 +1,3 @@
+# 17 December 2026 | E-U
+
+[Source](https://github.com/CharithL/World-model/commit/b018d51d0aa814a474cd905463b6623e80d10e4b) verified on hcwm-23 with all five study files and CONTINUE before first execution. [First archive](https://github.com/CharithL/World-model/commit/976636f19a4f913467703626aacea64ea965ba4e) verified with all 36 changed paths and all five study inputs before replay. Python 3.12.16 and NumPy 2.3.5. Used [restart commands](README.md) with four then two workers, separate empty ../replay destination. Both runs completed. All 33 listed files, manifest and logs byte-identical. See [comparison and SHA-256 digests](comparison.txt), [original](results.log) and [replay](replay.log). Identical outputs archived once. This is reproducibility only.

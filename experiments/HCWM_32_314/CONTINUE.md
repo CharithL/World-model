@@ -1,3 +1,9 @@
+# HCWM 3.45E-U | Reproduced, E-V proposed
+
+[Findings](study345eu/RESULTS.md) · [Replay](study345eu/RUN_LOG.md) · [Next](study345eu/NEXT.md). Joint 0/16, direct reward and recurrent controls sufficient in 16/16. Level 8 unresolved. Check live head, concurrent work and workflow before E-V. No E-U retraining or claim of confirmation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-U | First archive, replay pending
 
 [Source](https://github.com/CharithL/World-model/commit/b018d51d0aa814a474cd905463b6623e80d10e4b) · [Manifest](study345eu/results/manifest.sha256) · [Summary](study345eu/results/summary.json) · [Restart](study345eu/README.md). Zero joint, check 12 failed all seeds. Both controls passed their respective criteria in all 16. This continuation owns the replay while active. Check for overlap and verify source and first archive before separate replay only. Level 8 unresolved.
