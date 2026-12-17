@@ -1,3 +1,11 @@
+# HCWM 3.45E-M | Source checkpoint
+
+E-L used supplied addresses. Test query-dependent discovery in eight shuffled channels using chosen-action reward and independent held splits. Compare random, correct, incorrect, shuffled-feedback and neural alternatives.
+
+[Plan](study345em/PLAN.md) · [Run](study345em/README.md) · [Hashes](study345em/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-L | Completed and reproduced
 
 [Findings](study345el/RESULTS.md) · [Reproduction](study345el/RUN_LOG.md) · [Protocol](study345el/PLAN.md)

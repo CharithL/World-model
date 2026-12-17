@@ -1,0 +1,3 @@
+# Reproduce E-M
+
+Use Python 3.12 and NumPy. Keep the E-L source and results report at their original paths. From this directory, enable pipefail and run `JOBS=4 bash run.sh "$PWD/results" 2>&1 | tee results.log`. Verify the archive on GitHub before a separate replay with JOBS=2 and a new output path. Compare both logs and all files. Each parameter row stores a base64-encoded zlib stream of C-order NumPy array bytes, with explicit dtype and shape. Pair indices refer to the lexicographic list of 28 unordered pairs of positions 0 through 7. The selection-validation scores for all pairs and the reward tables are in these records. Regenerate trials from the recorded seed rules. See [plan](PLAN.md), [workflow](../WORKFLOW.md) and [status](../CONTINUE.md).
