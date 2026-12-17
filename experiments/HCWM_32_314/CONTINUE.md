@@ -1,3 +1,11 @@
+# HCWM 3.45E-L | Source checkpoint
+
+E-K was solved by elimination. Use four compound queries and potentially colliding outputs per assignment. Test transfer, state interventions, and fitted first-order alternatives.
+
+[Plan](study345el/PLAN.md) · [Run](study345el/README.md) · [Hashes](study345el/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-K | Completed and reproduced
 
 [Findings](study345ek/RESULTS.md) · [Reproduction](study345ek/RUN_LOG.md) · [Protocol](study345ek/PLAN.md)
