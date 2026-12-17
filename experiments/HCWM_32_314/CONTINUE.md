@@ -1,3 +1,9 @@
+# HCWM 3.45E-Y | First attempt stopped during analyst calibration
+
+[Original source](https://github.com/CharithL/World-model/commit/1d9574f6d3b41980af4305e1f001b5072ac0b71a) · [Traceback](study345ey/failure01/results.log) · [All partials](study345ey/failure01/manifest.sha256). The proposal indices and reader panel arguments were reversed at line 253. No complete seed, fitted tensors in worker memory were lost. All eleven written bounds preserved. This continuation owns recovery while active. Verify correction and sources before retrying all original seeds. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Y | Source checkpoint, execution pending
 
 [Plan](study345ey/PLAN.md) · [Restart](study345ey/README.md) · [Hashes](study345ey/sources.sha256). This continuation owns E-Y while active. Check for overlap, current head and WORKFLOW.md before resuming. Verify all source bytes before execution, preserve failures, publish and verify all outputs before separate replay. Level 8 unresolved.
