@@ -1,3 +1,13 @@
+# HCWM 3.45E-N | Completed and reproduced
+
+[Findings](study345en/RESULTS.md) · [Reproduction](study345en/RUN_LOG.md) · [Protocol](study345en/PLAN.md)
+
+Source f7f897c14419eea1ad76898a651cce3b41096819. First archive e29c079886ebebf1c13cfdd94f379c6c6a83d46d. All 12 checks passed. Public prediction reached at most 79.17% on the 110,592 interference configurations. Full margins permit 100% and improve repair by 0.05729 tokens. A generic forward calculation exactly matches the update. Level 8 is unresolved.
+
+Next is E-O. Train a neural predictor on local score signals and test novel reader assignments and margin combinations. Include a small fitted relational rule, the generic forward rule and paired margin interventions. Report changed and unchanged cases separately. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-N | First results
 
 Source f7f897c14419eea1ad76898a651cce3b41096819. All 12 checks passed. In 110,592 interference cases, public prediction ceiling 79.17%, private-profile ceiling 100%, optimal repair gain 0.05729. A generic linear forward rule matched every score. Level 8 unresolved.

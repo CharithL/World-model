@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-M | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-N | What can the agent learn about its own errors?
+
+**3.45E-N complete** · [Findings](study345en/RESULTS.md) · [Reproduction](study345en/RUN_LOG.md) · [Protocol](study345en/PLAN.md)
+
+All 12 checks passed. Public prediction reached at most 79.17% on the 110,592 interference configurations. Full margins permit 100% and improve repair by 0.05729 tokens. A generic forward calculation exactly matches the update. Level 8 is unresolved.
+
 
 **3.45E-M complete** · [Findings](study345em/RESULTS.md) · [Reproduction](study345em/RUN_LOG.md) · [Protocol](study345em/PLAN.md)
 

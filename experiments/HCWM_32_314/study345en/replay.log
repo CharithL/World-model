@@ -1,0 +1,24 @@
+PLAN.md: OK
+README.md: OK
+run.sh: OK
+audit.py: OK
+../study345em/RESULTS.md: OK
+1 Pre-update choices PASS
+2 Full counts PASS
+3 Public gain PASS
+4 Local training margin gain PASS
+5 External gain PASS
+6 Repair value PASS
+7 Private margin changes response PASS
+8 No off-target changes PASS
+9 Forward score identity PASS
+10 Conditioning bound PASS
+11 External value bound PASS
+12 No ties PASS
+primary {'rate': 'pooled', 'panel': 'interference', 'n': 110592, 'public': 0.7916666666666666, 'trained_margin': 0.7916666666666666, 'external': 0.7708333333333334, 'unchanged': 0.7916666666666666, 'target_copy': 0.4583333333333333, 'full': 1.0, 'repair_public': 0.75, 'repair_trained': 0.75, 'repair_full': 0.8072916666666666, 'repair_external': 0.6744791666666666, 'repair_old': 0.75, 'flip_reader': 0.4166666666666667, 'flip_world': 0.0}
+manifest c8ae80adab9d71f9a1e6fa28d979dd82a64cc248e3f9f445be0fdcc873cb6e68
+checks.csv: OK
+maps15.csv: OK
+maps30.csv: OK
+maps45.csv: OK
+panels.csv: OK
