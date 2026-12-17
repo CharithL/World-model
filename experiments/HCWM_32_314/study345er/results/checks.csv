@@ -1,0 +1,15 @@
+id,criterion,decision
+1,Full response has 384 classes,PASS
+2,Short response has fewer classes,PASS
+3,Hidden W ceiling is .25,PASS
+4,Hidden M current ceiling is .25,PASS
+5,False bit alone current ceiling is .25,PASS
+6,Hidden reader panel ceiling is .25,PASS
+7,Held flat reader accuracy is at most .25,PASS
+8,Factorized rule is exact,PASS
+9,Memory intervention is selective,PASS
+10,World intervention is selective,PASS
+11,Reader intervention is selective,PASS
+12,External intervention has no effect,PASS
+13,Never-true fraction is three quarters,PASS
+14,Held flat current and repair are at most .25,PASS

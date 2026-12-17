@@ -1,3 +1,13 @@
+# HCWM 3.45E-R | First exhaustive audit complete
+
+[Protocol](study345er/PLAN.md) · [Checks](study345er/results/checks.csv) · [States](study345er/results/states.csv) · [Summary](study345er/results/summary.csv) · [Manifest](study345er/results/manifest.sha256) · [Log](study345er/results.log)
+
+Source 32ef28edb0c83a1c228b7cb36f46e871bc3def11. All fourteen checks passed across 9,216 states. The complete world, memory and reader response has 384 equivalence classes; dropping counterfactual reader outputs leaves 32. World, memory and operative-reader interventions are selective, while the external reader has no effect. A factorized rule remains exact. Level 8 is unresolved pending learned acquisition and fresh confirmation.
+
+Verify all outputs on GitHub, then replay in a separate directory.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-R | Source checkpoint
 
 E-Q is complete and stopped before neural training. E-R exhaustively audits the minimal state required for simultaneous world action, current and counterfactual reader prediction, falsity and repair under never-true memories. No E-R code has run.

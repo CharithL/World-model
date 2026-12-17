@@ -1,0 +1,26 @@
+PLAN.md: OK
+README.md: OK
+audit.py: OK
+run.sh: OK
+../study345eq/RESULTS.md: OK
+1 PASS Full response has 384 classes
+2 PASS Short response has fewer classes
+3 PASS Hidden W ceiling is .25
+4 PASS Hidden M current ceiling is .25
+5 PASS False bit alone current ceiling is .25
+6 PASS Hidden reader panel ceiling is .25
+7 PASS Held flat reader accuracy is at most .25
+8 PASS Factorized rule is exact
+9 PASS Memory intervention is selective
+10 PASS World intervention is selective
+11 PASS Reader intervention is selective
+12 PASS External intervention has no effect
+13 PASS Never-true fraction is three quarters
+14 PASS Held flat current and repair are at most .25
+classes 384 32 states 9216
+held 0.25 0.25 0.25
+manifest a4fb8234cbc091ed7ff137a5db63b8dd9f11e5f3f6bc8674e7ee1faec034eb2e
+checks.csv: OK
+interventions.csv: OK
+states.csv: OK
+summary.csv: OK
