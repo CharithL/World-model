@@ -1,3 +1,9 @@
+# HCWM 3.45E-J | Corrected source checkpoint
+
+The first attempt at e3a4747ca1c1ea2bdb1de33cb7774666b070b4fa passed gradient and E-I value checks, then failed before any seed was returned. [Trace](study345ej/failed-attempt.log). The fitted table indexed every policy history in place of its own. The correction selects row 2 of age and last signal only. The results directory was empty. No thresholds, seeds, training, controls or hypotheses changed. Verify the corrected [sources](study345ej/sources.sha256) and use a new output directory before replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-J | Source checkpoint
 
 [Plan](study345ej/PLAN.md) · [Run](study345ej/README.md) · [Hashes](study345ej/sources.sha256). E-I qualified the selected cell. E-J has not yet run. Verify this head, every source and the E-I selection before execution. Publish all first outputs, verify, then replay separately. The matched service and Bayesian comparator constrain interpretation.

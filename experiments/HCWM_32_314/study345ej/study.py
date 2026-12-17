@@ -169,7 +169,7 @@ def rollout(seed,p,pr,table,h,price,swap,role,n=2048):
     ti=np.argmin(abs(TRAIN_H-h))
     for t in range(TIME):
         qs=.5+.5*last*(1-2*h)**age
-        qs[2]=table[ti,4+np.where(age<=4,age*last,0).astype(int)]
+        qs[2]=table[ti,4+np.where(age[2]<=4,age[2]*last[2],0).astype(int)]
         qs[5]=.5
         for k,(i,params) in enumerate([(0,p),(3,pr),(6,p)]):
             state[k],qs[i]=step(params,state[k],h,prev[i])

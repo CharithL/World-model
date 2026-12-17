@@ -1,0 +1,53 @@
+PLAN.md: OK
+README.md: OK
+run.sh: OK
+run.py: OK
+network.py: OK
+score.py: OK
+study.py: OK
+../study345ei/results/selection.csv: OK
+python 3.12.16 numpy 2.3.5
+gradient check passed
+E-I value matches 0.4730865281194452
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ej/study.py", line 215, in run_seed
+    active=[rollout(seed,p,pr,table,h,c,swap,role) for h,c,swap,role in
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ej/study.py", line 172, in rollout
+    qs[2]=table[ti,4+np.where(age<=4,age*last,0).astype(int)]
+    ~~^^^
+ValueError: could not broadcast input array from shape (7,2048) into shape (2048,)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ej/run.py", line 40, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ej/run.py", line 24, in main
+    for seed,result in zip(SEEDS,pool.map(run_seed,SEEDS)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: could not broadcast input array from shape (7,2048) into shape (2048,)
