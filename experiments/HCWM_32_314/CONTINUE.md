@@ -1,3 +1,9 @@
+# HCWM 3.45E-X | Frozen audit ready
+
+[Protocol](study345ex/PLAN.md) · [Inputs](study345ex/sources.sha256) · [Restart](study345ex/README.md). This continuation owns E-X while active. Check overlap and verify source, head and all E-W inputs before execution. No new fits or confirmation. Preserve and verify results before replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-W | Reproduced, E-X proposed
 
 [Results](study345ew/RESULTS.md) · [Replay](study345ew/RUN_LOG.md) · [Next](study345ew/NEXT.md). All 16 failed checks 14 and 16 despite exact new forecasts and choices. Level 8 unresolved. Verify workflow, head and concurrency before E-X. Do not refit or count replay as evidence.
