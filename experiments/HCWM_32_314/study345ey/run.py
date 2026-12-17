@@ -247,10 +247,12 @@ def run(seed):
         joint=label=='joint'
         P,loss,err=train(seed,ft,xt,ht,yt,hide[tr[0]],joint)
         for name,par in zip('RCABDV',P):params[label+name]=par
+        partial=out/f"{seed}.partial.b85"
+        partial.write_bytes(base64.b85encode(zlib.compress(json.dumps({k:np.asarray(v).tolist() for k,v in params.items()}).encode(),9))+b"\n")
         z=trace(h,P)
         zt=trace(ht,P)
         # Contrast derived from fit reader actions, restricted to discriminable proposals.
-        alt=panel(panel(at,pt),mt)
+        alt=panel(mt,panel(at,pt))
         g0=(alt[:,0]==yt[:,1])&(alt[:,1]!=yt[:,1])
         g1=(alt[:,1]==yt[:,1])&(alt[:,0]!=yt[:,1])
         diff=zt[g1].mean(0)-zt[g0].mean(0)
@@ -335,6 +337,7 @@ def run(seed):
     raw=json.dumps({k:np.asarray(v).tolist() for k,v in params.items()},allow_nan=False,separators=(',',':')).encode()
     (out/f'{seed}.b85').write_bytes(base64.b85encode(zlib.compress(raw,9))+b'\n')
     dump(out/f'{seed}.json',result)
+    partial.unlink()
     return result
 
 if __name__=='__main__':

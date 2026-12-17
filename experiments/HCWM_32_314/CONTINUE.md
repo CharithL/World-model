@@ -1,3 +1,9 @@
+# HCWM 3.45E-Y | Lookup fix ready, no completed seeds
+
+[First failure](https://github.com/CharithL/World-model/commit/283990b19d125abcfa90fb8f2fb74bd393da31ac) · [Recovery](study345ey/README.md). This continuation owns recovery while active. Verify all sources, then run all 16 unchanged seeds. Preserve and verify outcomes before replay. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Y | First attempt stopped during analyst calibration
 
 [Original source](https://github.com/CharithL/World-model/commit/1d9574f6d3b41980af4305e1f001b5072ac0b71a) · [Traceback](study345ey/failure01/results.log) · [All partials](study345ey/failure01/manifest.sha256). The proposal indices and reader panel arguments were reversed at line 253. No complete seed, fitted tensors in worker memory were lost. All eleven written bounds preserved. This continuation owns recovery while active. Verify correction and sources before retrying all original seeds. Level 8 unresolved.
