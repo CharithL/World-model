@@ -1,3 +1,13 @@
+# HCWM 3.45E-K | Completed and reproduced
+
+[Findings](study345ek/RESULTS.md) · [Reproduction](study345ek/RUN_LOG.md) · [Protocol](study345ek/PLAN.md)
+
+Source 540ea7a325165c7ed9f59103e32e7851361f7f30. First archive 4dddccac4b814bd3cd73bf991d4a33ece8ff3dd7. All 12 checks passed on 147,456 configurations. A first-order table with elimination achieved 100% on novel never-true contents after three calibration examples and passed the selective interventions. This is a counterexample, so Level 8 remains unresolved.
+
+Next is E-L. Train on new reader assignments with multiple unobserved queries sharing the same calibration and allow different stored contents to produce identical reader actions. Include a generic factorized predictor, a query-hidden control and both selective interventions. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-K | First results
 
 Source 540ea7a325165c7ed9f59103e32e7851361f7f30. All 12 audit checks passed across 147,456 configurations. Three examples let an ordinary table use elimination to solve the whole panel, including 6,912 novel never-true cases, and reproduce the selective interventions. This is evidence against sufficiency of the screen. Level 8 remains unresolved.

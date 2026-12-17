@@ -1,0 +1,9 @@
+by_reader.csv: OK
+checks.csv: OK
+panels.csv: OK
+weights.csv: OK
+be4126d1274d3bcbe5e02e207913109dddc85b26fccafe489c361cb28cb1b4f2  results/manifest.sha256
+be4126d1274d3bcbe5e02e207913109dddc85b26fccafe489c361cb28cb1b4f2  replay/manifest.sha256
+e8d35ede2f9c01086fa3d2138f1bf68531beeb8dd236f2af47a7fa36519b1823  results.log
+e8d35ede2f9c01086fa3d2138f1bf68531beeb8dd236f2af47a7fa36519b1823  replay.log
+Directories and logs identical

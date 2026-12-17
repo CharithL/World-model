@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-J | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-K | What can the agent learn about its own errors?
+
+**3.45E-K complete** · [Findings](study345ek/RESULTS.md) · [Reproduction](study345ek/RUN_LOG.md) · [Protocol](study345ek/PLAN.md)
+
+All 12 checks passed on 147,456 configurations. A first-order table with elimination achieved 100% on novel never-true contents after three calibration examples and passed the selective interventions. This is a counterexample, so Level 8 remains unresolved.
+
 
 **3.45E-J complete** · [Findings](study345ej/RESULTS.md) · [Reproduction](study345ej/RUN_LOG.md) · [Protocol](study345ej/PLAN.md)
 
