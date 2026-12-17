@@ -1,0 +1,99 @@
+discovery.py: OK
+network.py: OK
+run.py: OK
+score.py: OK
+task.py: OK
+train.py: OK
+verify.py: OK
+run.sh: OK
+PLAN.md: OK
+README.md: OK
+python 3.12.16 numpy 2.3.5 scipy 1.17.0
+gradient check passed
+completed 0
+completed 1
+completed 2
+completed 3
+completed 4
+completed 5
+completed 6
+completed 7
+completed 8
+completed 9
+completed 10
+completed 11
+completed 12
+completed 13
+completed 14
+completed 15
+completed 16
+completed 17
+completed 18
+completed 19
+completed 20
+completed 21
+completed 22
+completed 23
+completed 24
+completed 25
+completed 26
+completed 27
+completed 28
+completed 29
+completed 30
+completed 31
+1 PASS 32 / 32 Actor reproduction >= .99
+2 PASS 32 / 32 Exact two channels
+3 PASS 32 / 32 No admission after conditional shuffle
+4 PASS 32 / 32 No admission on aligned only
+5 PASS 32 / 32 No singleton crosses screen
+6 FAIL 0 / 32 Reader accuracy >= .90
+7 FAIL 0 / 32 Unseen triples >= .80
+8 PASS 30 / 32 World accuracy >= .95
+9 PASS 32 / 32 Reader advantage vs locked >= .25
+10 PASS 31 / 32 Reader advantage vs random >= .25
+11 FAIL 0 / 32 Memory tracking >= .85 and world leakage <= .05
+12 FAIL 0 / 32 World tracking >= .95 and reader leakage <= .05
+13 FAIL 11 / 32 Rekey and nuisance changes each <= .05
+14 FAIL 8 / 32 Unseen advantage vs full RNN >= .05
+15 FAIL 0 / 32 Unseen advantage vs fitted table >= .05
+16 FAIL 0 / 32 Raw and residual score arrays differ
+files 38 manifest 3e96e51a3df374dec43bb328da178dda8ae3895308f1d32dbbd9e2497263d7fc
+candidates.csv: OK
+gates.csv: OK
+scores.csv: OK
+seeds.csv: OK
+selection.csv: OK
+summary.csv: OK
+weights/seed00.csv: OK
+weights/seed01.csv: OK
+weights/seed02.csv: OK
+weights/seed03.csv: OK
+weights/seed04.csv: OK
+weights/seed05.csv: OK
+weights/seed06.csv: OK
+weights/seed07.csv: OK
+weights/seed08.csv: OK
+weights/seed09.csv: OK
+weights/seed10.csv: OK
+weights/seed11.csv: OK
+weights/seed12.csv: OK
+weights/seed13.csv: OK
+weights/seed14.csv: OK
+weights/seed15.csv: OK
+weights/seed16.csv: OK
+weights/seed17.csv: OK
+weights/seed18.csv: OK
+weights/seed19.csv: OK
+weights/seed20.csv: OK
+weights/seed21.csv: OK
+weights/seed22.csv: OK
+weights/seed23.csv: OK
+weights/seed24.csv: OK
+weights/seed25.csv: OK
+weights/seed26.csv: OK
+weights/seed27.csv: OK
+weights/seed28.csv: OK
+weights/seed29.csv: OK
+weights/seed30.csv: OK
+weights/seed31.csv: OK

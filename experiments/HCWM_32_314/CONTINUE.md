@@ -1,8 +1,10 @@
-# HCWM 3.45E-B | First batch completed
+# HCWM 3.45E-B | Completed and reproduced
 
-[Design](study345eb/PLAN.md) · [Tests](study345eb/results/gates.csv) · [First log](study345eb/first.log) · [Manifest](study345eb/results/manifest.sha256) · [Reproduction](study345eb/README.md)
+[Findings](study345eb/RESULTS.md) · [Tests](study345eb/results/gates.csv) · [Run log](study345eb/RUN_LOG.md) · [Plan](study345eb/PLAN.md) · [Workflow](WORKFLOW.md)
 
-Source b723eeaf64de40d390d17becfead699157619bd4 preceded execution. All 32 seeds completed. Eight criteria passed, eight failed. Exact pair discovery occurred in 32 seeds. Generalization failed on the held-out combinations. Verify this output checkpoint before separate replay, reload the saved models, then commit the comparison and interpretation before a new stage. The subsequent request for overnight continuation supersedes the original pause between studies. All original study gates stand.
+Source b723eeaf64de40d390d17becfead699157619bd4. Outputs 972c6ffe75d76a21d5dd1880a4eb2b95883be825. All 38 output files matched on replay. Eight checks passed and eight failed. Selection found the pair in all 32 seeds. Reader prediction averaged 99.97% on familiar combinations and 5.96% on new ones. A fitted reward table achieved 100% on both. Level 8 remains unresolved.
+
+The researcher subsequently authorized continued stages overnight. Next unused stage is 3.45E-C. Test question-dependent source selection and leakage with new seeds. Publish and verify the full design and executable code before running. Preserve results and verify the branch before each replay and next stage.
 
 ## Earlier checkpoints
 
