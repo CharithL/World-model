@@ -1,5 +1,10 @@
 # HCWM 3.2R–3.45E-P | What can the agent learn about its own errors?
 
+**3.45E-R complete** · [Findings](study345er/RESULTS.md) · [Reproduction](study345er/RUN_LOG.md) · [Protocol](study345er/PLAN.md)
+
+All fourteen exact checks passed. The counterfactual task requires all 384 world, memory and reader states and exhibits the registered causal dissociations. No learner was trained. Level 8 remains unresolved.
+
+
 **3.45E-Q complete** · [Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
 
 Six of twelve checks passed. Active rule identification had value, but no price qualified and ordinary interval search matched exact control. Level 8 remains unresolved.

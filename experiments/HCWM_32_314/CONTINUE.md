@@ -1,3 +1,13 @@
+# HCWM 3.45E-R | Completed and reproduced
+
+[Findings](study345er/RESULTS.md) · [Reproduction](study345er/RUN_LOG.md) · [Protocol](study345er/PLAN.md)
+
+Source 32ef28edb0c83a1c228b7cb36f46e871bc3def11. First archive e535ba23b1f68b5f5a4604a9915e3cf4a33b5ff1. All fourteen checks passed across 9,216 states. The full response requires 384 equivalence classes; without counterfactual reader outputs it collapses to 32. The exact causal dissociations reproduced, and a factorized rule remains sufficient. Level 8 remains unresolved because no learner was trained.
+
+Next unused stage is E-S. Train fresh bottlenecked networks on partial reader panels and held world-memory-reader combinations. Test full-panel transfer, never-true contents, decoder independence, state transplantation, selective ablation and repair against factorized, lookup, one-content, false-flag, reward-only and matched external controls. Freeze the thresholds before training. A successful study still requires an independent fresh confirmation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-R | First exhaustive audit complete
 
 [Protocol](study345er/PLAN.md) · [Checks](study345er/results/checks.csv) · [States](study345er/results/states.csv) · [Summary](study345er/results/summary.csv) · [Manifest](study345er/results/manifest.sha256) · [Log](study345er/results.log)
