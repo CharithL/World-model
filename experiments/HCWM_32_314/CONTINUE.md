@@ -1,3 +1,11 @@
+# HCWM 3.45E-C | Source checkpoint
+
+[Design](study345ec/PLAN.md) · [Reproduction](study345ec/README.md) · [Workflow](WORKFLOW.md)
+
+E-B replay is complete. This new stage tests learned source selection with seeds 100–131 and 14 locked criteria. No E-C simulation at this checkpoint. Verify the remote head and files, run once, preserve all results on the branch, verify, then separately replay and report. Keep all earlier outcomes.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-B | Completed and reproduced
 
 [Findings](study345eb/RESULTS.md) · [Tests](study345eb/results/gates.csv) · [Run log](study345eb/RUN_LOG.md) · [Plan](study345eb/PLAN.md) · [Workflow](WORKFLOW.md)
