@@ -14,7 +14,7 @@ POOL = SINGLES + PAIRS
 
 
 def tag(mask):
-    return ''.join(map(str, mask)) if mask else '-'
+    return ''.join(map(str, mask)) if len(mask) else '-'
 
 
 def design(seed):

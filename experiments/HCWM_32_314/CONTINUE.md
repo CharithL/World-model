@@ -1,3 +1,11 @@
+# HCWM 3.45E-E | Corrected source checkpoint
+
+[Failure record](study345ee/FAILED.md) · [Protocol](study345ee/PLAN.md) · [Reproduction](study345ee/README.md) · [Workflow](WORKFLOW.md)
+
+The failed run and all partial files remain at e8d0d7e0362d79e03e3fe09722e70e105cc0a627. The ambiguous NumPy array truth test in the descriptive tag formatter was replaced with an explicit length test. No model, task, threshold, seed, optimizer or scoring rule changed. No corrected code has run at this checkpoint. Verify the two corrected source files and branch head, then run all seeds from scratch in a fresh directory.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-E | First execution failed and preserved
 
 [Failure record](study345ee/FAILED.md) · [Log](study345ee/failed/first.log) · [Partial manifest](study345ee/failed/partial.sha256) · [Protocol](study345ee/PLAN.md) · [Workflow](WORKFLOW.md)
