@@ -1,8 +1,8 @@
-# HCWM 3.45E-B | Source checkpoint
+# HCWM 3.45E-B | First batch completed
 
-[Design](study345eb/PLAN.md) · [Reproduction](study345eb/README.md) · [Workflow](WORKFLOW.md)
+[Design](study345eb/PLAN.md) · [Tests](study345eb/results/gates.csv) · [First log](study345eb/first.log) · [Manifest](study345eb/results/manifest.sha256) · [Reproduction](study345eb/README.md)
 
-The researcher authorized a new neural learning experiment. The 3.45E-A stop on the inference about Level 8 remains in force. No 3.45E-B training has run at this checkpoint. Verify the hcwm-23 head and source files, then run the frozen batch once in a fresh directory. Publish and verify all first outputs before replay. No follow-up is automatic.
+Source b723eeaf64de40d390d17becfead699157619bd4 preceded execution. All 32 seeds completed. Eight criteria passed, eight failed. Exact pair discovery occurred in 32 seeds. Generalization failed on the held-out combinations. Verify this output checkpoint before separate replay, reload the saved models, then commit the comparison and interpretation before a new stage. The subsequent request for overnight continuation supersedes the original pause between studies. All original study gates stand.
 
 ## Earlier checkpoints
 

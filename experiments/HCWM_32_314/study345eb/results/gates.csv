@@ -1,0 +1,17 @@
+id,group,criterion,successes,n,fraction,lower,upper,decision
+1,route,Actor reproduction >= .99,32,32,1.0,0.8171595786328871,1.0,PASS
+2,route,Exact two channels,32,32,1.0,0.8171595786328871,1.0,PASS
+3,route,No admission after conditional shuffle,32,32,1.0,0.8171595786328871,1.0,PASS
+4,route,No admission on aligned only,32,32,1.0,0.8171595786328871,1.0,PASS
+5,route,No singleton crosses screen,32,32,1.0,0.8171595786328871,1.0,PASS
+6,use,Reader accuracy >= .90,0,32,0.0,0.0,0.18284042136711248,FAIL
+7,use,Unseen triples >= .80,0,32,0.0,0.0,0.18284042136711248,FAIL
+8,use,World accuracy >= .95,30,32,0.9375,0.7079382408830954,0.9981928040691769,PASS
+9,use,Reader advantage vs locked >= .25,32,32,1.0,0.8171595786328871,1.0,PASS
+10,use,Reader advantage vs random >= .25,31,32,0.96875,0.7576634415575775,0.999951134882183,PASS
+11,intervention,Memory tracking >= .85 and world leakage <= .05,0,32,0.0,0.0,0.18284042136711248,FAIL
+12,intervention,World tracking >= .95 and reader leakage <= .05,0,32,0.0,0.0,0.18284042136711248,FAIL
+13,intervention,Rekey and nuisance changes each <= .05,11,32,0.34375,0.12905680210553946,0.6175305885413434,FAIL
+14,specificity,Unseen advantage vs full RNN >= .05,8,32,0.25,0.0718707008768164,0.5230436593601573,FAIL
+15,specificity,Unseen advantage vs fitted table >= .05,0,32,0.0,0.0,0.18284042136711248,FAIL
+16,specificity,Raw and residual score arrays differ,0,32,0.0,0.0,0.18284042136711248,FAIL
