@@ -1,0 +1,15 @@
+id,criterion,passed,required,decision
+1,recovery,16,12,PASS
+2,gap,16,12,PASS
+3,held,16,12,PASS
+4,never,16,12,PASS
+5,true_gap,16,12,PASS
+6,random_gain,16,12,PASS
+7,wrong_gain,16,12,PASS
+8,shuffled,16,12,PASS
+9,edits,16,12,PASS
+10,external,16,12,PASS
+11,repair,16,12,PASS
+12,rnn_gain,15,12,PASS
+13,reversal,16,12,PASS
+14,true_accuracy,16,16,PASS

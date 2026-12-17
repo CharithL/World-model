@@ -1,3 +1,11 @@
+# HCWM 3.45E-M | First results
+
+Source 1607247e4fdedef97a0e83eb759041467fbd27ff. All 14 checks passed. A two-input reward rule recovered all four pairs on all seeds. Held performance fell from 100% to 25.13% when the unseen connection changed. This is a first-order counterexample. Level 8 remains unresolved.
+
+[Protocol](study345em/PLAN.md) · [Manifest](study345em/results/manifest.sha256) · [Log](study345em/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-M | Source checkpoint
 
 E-L used supplied addresses. Test query-dependent discovery in eight shuffled channels using chosen-action reward and independent held splits. Compare random, correct, incorrect, shuffled-feedback and neural alternatives.
