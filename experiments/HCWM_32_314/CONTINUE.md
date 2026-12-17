@@ -1,3 +1,13 @@
+# HCWM 3.45E-E | Completed and reproduced
+
+[Findings](study345ee/RESULTS.md) · [All 20 decisions](study345ee/results/gates.csv) · [Execution record](study345ee/RUN_LOG.md) · [Protocol](study345ee/PLAN.md) · [Preserved failed run](study345ee/FAILED.md) · [Workflow](WORKFLOW.md)
+
+Source 9bc44a67a63dedd05438e7cab46ce13b65b27e2c. First-result archive a2c938c61efea6614836158ac54cc0495e6d9a09. All 37 output files, parameters, manifest and log reproduced byte for byte. The selected neural learner found the exact pair on all seeds and averaged 99.90% held-out repair accuracy from selected-action reward. Sixteen criteria passed and four specificity criteria failed. A factorized reward model and privileged copy rule were perfect; the all-channel recurrent network was statistically equivalent. Level 8 remains unresolved.
+
+Next unused stage is 3.45E-F. Test causal source identity rather than content alone. Start with a mathematical feasibility analysis using two statistically matched representations, one connected to the operative downstream reader and one external. Demonstrate that passive observation is unidentifiable and quantify the value of controlled interventions. Then preregister fresh seeds and preserve generic causal and copy controls. Publish and verify all design and code before execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-E | Corrected first run complete
 
 [Protocol](study345ee/PLAN.md) · [All 20 decisions](study345ee/results/gates.csv) · [First log](study345ee/first.log) · [Manifest](study345ee/results/manifest.sha256) · [Preserved failed run](study345ee/FAILED.md) · [Workflow](WORKFLOW.md)

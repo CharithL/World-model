@@ -1,5 +1,9 @@
 # HCWM 3.2R–3.45E-E | What can the agent learn about its own errors?
 
+**3.45E-E complete** · [Findings](study345ee/RESULTS.md) · [16 of 20 criteria passed](study345ee/results/gates.csv) · [Replay](study345ee/RUN_LOG.md) · [Status](CONTINUE.md)
+
+The learner discovered two anonymous channels and learned a repair policy from selected-action reward. Held-out accuracy was 99.90%. A factorized first-order model and privileged copy rule were perfect, so Level 8 remains unresolved.
+
 **3.45E-E · Source checkpoint** · [Protocol](study345ee/PLAN.md) · [Run guide](study345ee/README.md) · [Status](CONTINUE.md)
 
 **3.45E-D · Completed and reproduced** · [Protocol](study345ed/PLAN.md) · [Run guide](study345ed/README.md) · [Status](CONTINUE.md)
