@@ -1,3 +1,9 @@
+# HCWM 3.45E-U | First archive, replay pending
+
+[Source](https://github.com/CharithL/World-model/commit/b018d51d0aa814a474cd905463b6623e80d10e4b) · [Manifest](study345eu/results/manifest.sha256) · [Summary](study345eu/results/summary.json) · [Restart](study345eu/README.md). Zero joint, check 12 failed all seeds. Both controls passed their respective criteria in all 16. This continuation owns the replay while active. Check for overlap and verify source and first archive before separate replay only. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-U | Source checkpoint, execution pending
 
 [Plan](study345eu/PLAN.md) · [Restart](study345eu/README.md) · [Hashes](study345eu/sources.sha256). Level 8 unresolved. This continuation owns E-U while active. Check concurrent work and WORKFLOW.md before resuming. Verify remote head and all source bytes, execute only if no first archive, publish and verify all results before separate replay.

@@ -1,0 +1,302 @@
+{
+ "causal": [
+  {
+   "advantage": 1.0,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.75,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 416,
+    "stable": 0.8984375
+   },
+   "reward": 1.0,
+   "specific": 0.499267578125,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  },
+  {
+   "advantage": 0.7277486910994764,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.6125654450261779,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 416,
+    "stable": 0.8984375
+   },
+   "reward": 1.0,
+   "specific": 0.3923429319371728,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  },
+  {
+   "advantage": 1.0,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.776123046875,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "reward": 1.0,
+   "specific": 0.5224609375,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  },
+  {
+   "advantage": 1.0,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.761474609375,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "reward": 1.0,
+   "specific": 0.49951171875,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  },
+  {
+   "advantage": 1.0,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.762939453125,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "reward": 1.0,
+   "specific": 0.5068359375,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  },
+  {
+   "advantage": 1.0,
+   "input": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "loss": 0.710693359375,
+   "removal": {
+    "correct": 0,
+    "other": 0,
+    "regress": 0,
+    "stable": 1.0
+   },
+   "reward": 1.0,
+   "specific": 0.443115234375,
+   "state": {
+    "changed": 1.0,
+    "correct": 0,
+    "full": 1.0,
+    "other": 0,
+    "primary": 1.0,
+    "regress": 0,
+    "stable": 1.0
+   }
+  }
+ ],
+ "change": 1.0,
+ "checks": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true
+ ],
+ "collision": 1.0,
+ "copy": {
+  "all": 0.001953125,
+  "current": 0.225830078125,
+  "keep": 0.8143387603541845,
+  "policy": 0.733154296875,
+  "rewrite": 0.25546218487394956,
+  "value": 0.2081298828125
+ },
+ "disconnected": 1.0,
+ "exact": {
+  "all": 1.0,
+  "current": 1.0,
+  "keep": 1.0,
+  "policy": 1.0,
+  "rewrite": 1.0,
+  "value": 0.36627197265625
+ },
+ "external": {
+  "all": 0.14599609375,
+  "current": 0.343994140625,
+  "keep": 0.8980291345329906,
+  "policy": 0.8193359375,
+  "rewrite": 0.3563025210084034,
+  "value": 0.24310302734375
+ },
+ "flag": 0.6748046875,
+ "flat": {
+  "all": 0.0009765625,
+  "current": 0.2587890625,
+  "keep": 1.0,
+  "policy": 0.854736328125,
+  "rewrite": 0.0,
+  "value": 0.25732421875
+ },
+ "held": 1.0,
+ "joint": false,
+ "latent": 1.0,
+ "local": {
+  "all": 0.0,
+  "current": 0.245849609375,
+  "keep": 1.0,
+  "policy": 0.854736328125,
+  "rewrite": 0.0,
+  "value": 0.25732421875
+ },
+ "model": {
+  "all": 1.0,
+  "control_gate": true,
+  "current": 1.0,
+  "keep": 1.0,
+  "policy": 1.0,
+  "rewrite": 1.0,
+  "value": 0.36627197265625
+ },
+ "never": 1.0,
+ "never_both": {
+  "external": 0.0,
+  "model": 1.0,
+  "pre": 0.0,
+  "recurrent": 1.0,
+  "reward": 1.0
+ },
+ "never_pairs": 301,
+ "old": 1.0,
+ "panel": 1.0,
+ "pre": {
+  "all": 0.136962890625,
+  "current": 0.31103515625,
+  "keep": 0.8871750928306198,
+  "policy": 0.8076171875,
+  "rewrite": 0.33949579831932775,
+  "value": 0.23577880859375
+ },
+ "recurrent": {
+  "all": 1.0,
+  "control_gate": true,
+  "current": 1.0,
+  "keep": 1.0,
+  "policy": 1.0,
+  "rewrite": 1.0,
+  "value": 0.36627197265625
+ },
+ "repair": 1.0,
+ "reward": {
+  "control_gate": true,
+  "keep": 1.0,
+  "policy": 1.0,
+  "rewrite": 1.0,
+  "value": 0.36627197265625
+ },
+ "reward_sufficient": true,
+ "stale": 1.0,
+ "stale_both": {
+  "external": 0.0,
+  "model": 1.0,
+  "pre": 0.0,
+  "recurrent": 1.0,
+  "reward": 1.0
+ },
+ "stale_pairs": 93,
+ "world": 1.0
+}
