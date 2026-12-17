@@ -1,3 +1,9 @@
+# HCWM 3.45E-X | Reproduced, E-Y unstarted
+
+[Findings](study345ex/RESULTS.md) · [Replay](study345ex/RUN_LOG.md) · [Next](study345ex/NEXT.md) · [E-W](study345ew/RESULTS.md). E-W joint 0/16. E-X shared contribution 15/16 for joint training, 9/16 for reward only. Neither path alone met the across-seed criterion. Level 8 unresolved. No stage running from this continuation. Check live head, concurrency and workflow before E-Y. Publish and verify before execution and before replay. No E-W or E-X reruns as fresh confirmation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-X | First archive, replay pending
 
 [Protocol source](https://github.com/CharithL/World-model/commit/b72df1b81466077e2d9a7172d06f7f2c243aa5fb) · [Summary](study345ex/results/summary.json) · [Restart](study345ex/README.md). Shared contribution in 15/16 joint and 9/16 reward-only pairs. This continuation owns replay while active. Verify head, archive and inputs before separate replay only. Level 8 unresolved.
