@@ -1,3 +1,9 @@
+# HCWM 3.45E-Z | Reproduced, E-AA unstarted
+
+[Results](study345ez/RESULTS.md) · [Replay](study345ez/RUN_LOG.md) · [Next](study345ez/NEXT.md) · [E-Y](study345ey/RESULTS.md). One bit at the history interface preserves all tested choices and forecast labels in 16/16 paired fits. Continuous gain equivalence 0/16. Both proposed contents were still visible. Level 8 unresolved. No stage running from this continuation. Check live head, ownership and WORKFLOW.md before E-AA. No repeated fits as confirmation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Z | First archive, replay pending
 
 [Source](https://github.com/CharithL/World-model/commit/24a4108b46299a8c5a510c69e5feeb92873c3771) · [Results](study345ez/results/summary.json) · [Restart](study345ez/README.md). Categorical pointer sufficiency 16/16 in each arm, continuous equivalence 0/16. This continuation owns replay while active. Verify all inputs, archive and head before separate replay. No fresh confirmation.

@@ -1,0 +1,9 @@
+diff -qr exit 0
+cmp logs exit 0
+seeds.json: OK
+summary.json: OK
+f2d29624dfde858664babacb722328e255e24e9936b8912ded660ec37a567fce  results/manifest.sha256
+f2d29624dfde858664babacb722328e255e24e9936b8912ded660ec37a567fce  ../zreplay/manifest.sha256
+1425488b2c2a934da7de709ef5deeb2f2b9c96e7a91a915503935df5a1f13948  results.log
+1425488b2c2a934da7de709ef5deeb2f2b9c96e7a91a915503935df5a1f13948  replay.log
+60a36662b42126312ad63c00ae49bf2b537dae7a1895cba7cb3c62c46edc6df2  sources.sha256
