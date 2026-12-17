@@ -1,3 +1,13 @@
+# HCWM 3.45E-J | Completed and reproduced
+
+[Findings](study345ej/RESULTS.md) · [Reproduction](study345ej/RUN_LOG.md) · [Protocol](study345ej/PLAN.md)
+
+Source 9dd9c5f65fafac2760e08440dd7d82f7ccb3569a. First archive b691a766a4b2e7327578743f30bc7b91c0a7eba0. E-J passed 19 of 23 checks. The primary learned recurrent tracking with a supplied planner. A fitted table matched selected Bayesian reward, and the external service matched every action. Four seeds missed the hardest transfer bound. Level 8 remains unresolved.
+
+Next is E-K. Test simultaneous world action and prediction of a learned reader under never-true memory writes, independent world changes and different readers. Check for a sufficient factorized table and a simpler policy before interpreting the manipulation. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-J | First results
 
 Corrected source 9dd9c5f65fafac2760e08440dd7d82f7ccb3569a. All 16 paired seeds completed. Nineteen of 23 tests passed. The fitted table and delayed-reward RNN defeated the registered superiority tests. Matched service and exact rule remain sufficient. Level 8 is unresolved.

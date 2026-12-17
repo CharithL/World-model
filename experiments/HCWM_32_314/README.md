@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-I | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-J | What can the agent learn about its own errors?
+
+**3.45E-J complete** · [Findings](study345ej/RESULTS.md) · [Reproduction](study345ej/RUN_LOG.md) · [Protocol](study345ej/PLAN.md)
+
+E-J passed 19 of 23 checks. The primary learned recurrent tracking with a supplied planner. A fitted table matched selected Bayesian reward, and the external service matched every action. Four seeds missed the hardest transfer bound. Level 8 remains unresolved.
+
 
 **3.45E-I complete** · [Findings](study345ei/RESULTS.md) · [12 of 12 pass](study345ei/results/checks.csv) · [Replay](study345ei/RUN_LOG.md) · [Status](CONTINUE.md)
 

@@ -1,0 +1,27 @@
+active.csv: OK
+detail.csv: OK
+gates.csv: OK
+loss.csv: OK
+scores.csv: OK
+summary.csv: OK
+weights400.csv: OK
+weights401.csv: OK
+weights402.csv: OK
+weights403.csv: OK
+weights404.csv: OK
+weights405.csv: OK
+weights406.csv: OK
+weights407.csv: OK
+weights408.csv: OK
+weights409.csv: OK
+weights410.csv: OK
+weights411.csv: OK
+weights412.csv: OK
+weights413.csv: OK
+weights414.csv: OK
+weights415.csv: OK
+f46dda7f61cc2ee6a5b9ab8483d3e76d2b05e91873b295d68dfadff31622477f  results/manifest.sha256
+f46dda7f61cc2ee6a5b9ab8483d3e76d2b05e91873b295d68dfadff31622477f  replay/manifest.sha256
+d2bee76101ac5bf34a5692b98b416bd26ee79ad97f6af08e8c3f2d944c2e5b22  results.log
+d2bee76101ac5bf34a5692b98b416bd26ee79ad97f6af08e8c3f2d944c2e5b22  replay.log
+Directories and logs identical
