@@ -1,8 +1,11 @@
-# HCWM 3.2R–3.45C | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45D | What can the agent learn about its own errors?
 
-**Pending independent execution · [3.45C](study345c/README.md).** Can the agent correct its earlier choice of which readings to revise? [Design and 35 tests](study345c/PLAN.md) · [Resume](CONTINUE.md).
+**3.45D source checkpoint** · [Design and tests](study345d/PLAN.md) · [Run guide](study345d/README.md) · [Resume](CONTINUE.md)
 
-**Latest result · [3.45B v2](study345b/README.md).** The learner exceeded both reward thresholds, all six equal-information utility targets and all ten early memory tests. It missed all four early-discovery targets, correct durable creation and T2 reward. 26 of 32 passed. [All tests](study345b/confirm/tests.csv) · [Resume](CONTINUE.md).
+**3.45C complete** · [Independent results](study345c/results/README.md) · [Replay](study345c/REPLAY.md). 27/35 passed, all eight failures in T2. All 134 entries matched.
+
+
+**Previous run · [3.45B v2](study345b/README.md).** The learner exceeded both reward thresholds, all six equal-information utility targets and all ten early memory tests. It missed all four early-discovery targets, correct durable creation and T2 reward. 26 of 32 passed. [All tests](study345b/confirm/tests.csv) · [Resume](CONTINUE.md).
 
 **[3.45A](study345a/README.md).** Both feasibility checks passed. On the hidden partial change the online Bayesian observer gained 0.14086 net points beyond a regime-informed global reversal with selective abstention. The experiment supplied the possible laws. No learner was trained. [Restart](CONTINUE.md).
 

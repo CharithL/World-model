@@ -1,3 +1,9 @@
+# Resume at HCWM 3.45D | Published design and code
+
+[Plan](study345d/PLAN.md) · [Handoff](study345d/README.md) · [Input hashes](study345d/sources.sha256) · [Workflow](WORKFLOW.md)
+
+The 3.45C [seven-worker replay](study345c/REPLAY.md) reproduced all 134 manifest entries. D uses fresh seeds. Verify the published D source commit before compiling or running. Keep 1,024 lineages and all 28 tests. After the first run publish the complete lossless records, hash manifest and summaries and verify them before replay. Use a fresh directory and different worker count. Do not rerun a completed source as a new scientific sample. Earlier checkpoints follow in chronological reverse order.
+
 # Resume after the first HCWM 3.45C run
 
 [Run record and archive](study345c/results/README.md) · [Findings](study345c/results/HCWM-3.45C/HCWM-3.45C-report.md) · [All 35 decisions](study345c/results/HCWM-3.45C/output/tests.csv) · [Frozen plan](study345c/PLAN.md) · [Workflow](WORKFLOW.md)
