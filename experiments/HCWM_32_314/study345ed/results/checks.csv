@@ -1,0 +1,11 @@
+id,criterion,decision
+1,All equality-only loss >= .04,PASS
+2,Never-true equality-only loss >= .04,PASS
+3,All requires four states alone,PASS
+4,All requires three additional states given equality,PASS
+5,Never-true requires two states alone,PASS
+6,Priced mismatch loss >= .04,PASS
+7,Routed loss <= .02 on both panels,PASS
+8,Routed gain over joint >= .03 on all,PASS
+9,Early flags incur strictly positive loss,FAIL
+10,Fitted table incurs strictly positive loss,FAIL

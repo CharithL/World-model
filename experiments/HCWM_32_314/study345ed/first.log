@@ -1,0 +1,67 @@
+PLAN.md: OK
+README.md: OK
+dependencies.sha256: OK
+batch.py: OK
+repair.py: OK
+run.sh: OK
+../study345eb/train.py: OK
+../study345eb/discovery.py: OK
+../study345eb/task.py: OK
+../study345eb/network.py: OK
+../study345eb/score.py: OK
+../study345ec/routing.py: OK
+../study345ec/results/routes.csv: OK
+../study345ec/results/manifest.sha256: OK
+../study345ec/results/weights/seed100.csv: OK
+../study345ec/results/weights/seed101.csv: OK
+../study345ec/results/weights/seed102.csv: OK
+../study345ec/results/weights/seed103.csv: OK
+../study345ec/results/weights/seed104.csv: OK
+../study345ec/results/weights/seed105.csv: OK
+../study345ec/results/weights/seed106.csv: OK
+../study345ec/results/weights/seed107.csv: OK
+../study345ec/results/weights/seed108.csv: OK
+../study345ec/results/weights/seed109.csv: OK
+../study345ec/results/weights/seed110.csv: OK
+../study345ec/results/weights/seed111.csv: OK
+../study345ec/results/weights/seed112.csv: OK
+../study345ec/results/weights/seed113.csv: OK
+../study345ec/results/weights/seed114.csv: OK
+../study345ec/results/weights/seed115.csv: OK
+../study345ec/results/weights/seed116.csv: OK
+../study345ec/results/weights/seed117.csv: OK
+../study345ec/results/weights/seed118.csv: OK
+../study345ec/results/weights/seed119.csv: OK
+../study345ec/results/weights/seed120.csv: OK
+../study345ec/results/weights/seed121.csv: OK
+../study345ec/results/weights/seed122.csv: OK
+../study345ec/results/weights/seed123.csv: OK
+../study345ec/results/weights/seed124.csv: OK
+../study345ec/results/weights/seed125.csv: OK
+../study345ec/results/weights/seed126.csv: OK
+../study345ec/results/weights/seed127.csv: OK
+../study345ec/results/weights/seed128.csv: OK
+../study345ec/results/weights/seed129.csv: OK
+../study345ec/results/weights/seed130.csv: OK
+../study345ec/results/weights/seed131.csv: OK
+python 3.12.16 numpy 2.3.5 partitions 15
+1 PASS All equality-only loss >= .04
+2 PASS Never-true equality-only loss >= .04
+3 PASS All requires four states alone
+4 PASS All requires three additional states given equality
+5 PASS Never-true requires two states alone
+6 PASS Priced mismatch loss >= .04
+7 PASS Routed loss <= .02 on both panels
+8 PASS Routed gain over joint >= .03 on all
+9 FAIL Early flags incur strictly positive loss
+10 FAIL Fitted table incurs strictly positive loss
+files 9 manifest 93a3a52d9e214d337e9123ded4c97f04b6752f3409f4317e7ff76ff2ccf16414
+channels0.csv: OK
+channels1.csv: OK
+channels2.csv: OK
+channels3.csv: OK
+checks.csv: OK
+frontier.csv: OK
+policies.csv: OK
+prices.csv: OK
+summary.csv: OK
