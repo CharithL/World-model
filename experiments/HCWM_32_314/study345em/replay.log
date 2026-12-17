@@ -1,0 +1,59 @@
+PLAN.md: OK
+README.md: OK
+run.sh: OK
+discover.py: OK
+../study345el/study.py: OK
+../study345el/RESULTS.md: OK
+gradient check passed
+seed 600 recovery 1.0 held 1.0 rnn 0.930908203125
+seed 601 recovery 1.0 held 1.0 rnn 0.863525390625
+seed 602 recovery 1.0 held 1.0 rnn 0.792724609375
+seed 603 recovery 1.0 held 1.0 rnn 0.825927734375
+seed 604 recovery 1.0 held 1.0 rnn 0.8824462890625
+seed 605 recovery 1.0 held 1.0 rnn 0.792236328125
+seed 606 recovery 1.0 held 1.0 rnn 0.7994384765625
+seed 607 recovery 1.0 held 1.0 rnn 0.873291015625
+seed 608 recovery 1.0 held 1.0 rnn 0.8297119140625
+seed 609 recovery 1.0 held 1.0 rnn 0.830810546875
+seed 610 recovery 1.0 held 1.0 rnn 0.7762451171875
+seed 611 recovery 1.0 held 1.0 rnn 0.83349609375
+seed 612 recovery 1.0 held 1.0 rnn 0.8387451171875
+seed 613 recovery 1.0 held 1.0 rnn 0.9122314453125
+seed 614 recovery 1.0 held 1.0 rnn 0.9632568359375
+seed 615 recovery 1.0 held 1.0 rnn 0.817626953125
+1 recovery 16 PASS
+2 gap 16 PASS
+3 held 16 PASS
+4 never 16 PASS
+5 true_gap 16 PASS
+6 random_gain 16 PASS
+7 wrong_gain 16 PASS
+8 shuffled 16 PASS
+9 edits 16 PASS
+10 external 16 PASS
+11 repair 16 PASS
+12 rnn_gain 15 PASS
+13 reversal 16 PASS
+14 true_accuracy 16 PASS
+manifest 0ab20de959753c31de6eb02db8d0c5076f2b2aaa1413ed5dabe19116949f04fc
+checks.csv: OK
+loss.csv: OK
+pairs.csv: OK
+params600.csv: OK
+params601.csv: OK
+params602.csv: OK
+params603.csv: OK
+params604.csv: OK
+params605.csv: OK
+params606.csv: OK
+params607.csv: OK
+params608.csv: OK
+params609.csv: OK
+params610.csv: OK
+params611.csv: OK
+params612.csv: OK
+params613.csv: OK
+params614.csv: OK
+params615.csv: OK
+scores.csv: OK
+summary.csv: OK

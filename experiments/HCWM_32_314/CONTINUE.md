@@ -1,3 +1,13 @@
+# HCWM 3.45E-M | Completed and reproduced
+
+[Findings](study345em/RESULTS.md) · [Reproduction](study345em/RUN_LOG.md) · [Protocol](study345em/PLAN.md)
+
+Source 1607247e4fdedef97a0e83eb759041467fbd27ff. First archive dff1fa069d0643bcb391f3fce49c1786c2fccf10. All 14 checks passed. A reward-based pair search identified all four input pairs in 16/16 seeds and scored 100% on held reader assignments. A silent connection switch reduced accuracy to 25.13%. The simpler explanation survived. Level 8 remains unresolved.
+
+Next is E-N. Test whether the agent can forecast the effect of its own learning update before new query feedback. Measure value beyond fixed predictors, use a matched external update and retain generic forward-model alternatives. Establish feasibility before neural claims. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-M | First results
 
 Source 1607247e4fdedef97a0e83eb759041467fbd27ff. All 14 checks passed. A two-input reward rule recovered all four pairs on all seeds. Held performance fell from 100% to 25.13% when the unseen connection changed. This is a first-order counterexample. Level 8 remains unresolved.

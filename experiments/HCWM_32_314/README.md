@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-L | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-M | What can the agent learn about its own errors?
+
+**3.45E-M complete** · [Findings](study345em/RESULTS.md) · [Reproduction](study345em/RUN_LOG.md) · [Protocol](study345em/PLAN.md)
+
+All 14 checks passed. A reward-based pair search identified all four input pairs in 16/16 seeds and scored 100% on held reader assignments. A silent connection switch reduced accuracy to 25.13%. The simpler explanation survived. Level 8 remains unresolved.
+
 
 **3.45E-L complete** · [Findings](study345el/RESULTS.md) · [Reproduction](study345el/RUN_LOG.md) · [Protocol](study345el/PLAN.md)
 
