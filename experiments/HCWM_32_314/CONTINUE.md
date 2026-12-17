@@ -1,3 +1,11 @@
+# HCWM 3.45E-K | Source checkpoint
+
+E-J left a fitted table competitive. Audit new reader assignments with content and mapping interventions, including a constructive first-order alternative.
+
+[Plan](study345ek/PLAN.md) · [Run](study345ek/README.md) · [Hashes](study345ek/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-J | Completed and reproduced
 
 [Findings](study345ej/RESULTS.md) · [Reproduction](study345ej/RUN_LOG.md) · [Protocol](study345ej/PLAN.md)
