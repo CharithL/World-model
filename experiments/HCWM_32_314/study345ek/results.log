@@ -1,0 +1,23 @@
+PLAN.md: OK
+README.md: OK
+audit.py: OK
+run.sh: OK
+../study345ej/RESULTS.md: OK
+1 PASS Fitted reader fidelity
+2 PASS State counts
+3 PASS Unseen oracle attained
+4 PASS Memory hidden bound
+5 PASS Wrong bank and static controls
+6 PASS Direct lookup ceiling
+7 PASS Completion gain
+8 PASS Joint accuracy
+9 PASS Selective writes
+10 PASS Reader interventions
+11 PASS Selective erasures
+12 PASS Two examples leave ambiguity
+states 147456
+manifest be4126d1274d3bcbe5e02e207913109dddc85b26fccafe489c361cb28cb1b4f2
+by_reader.csv: OK
+checks.csv: OK
+panels.csv: OK
+weights.csv: OK

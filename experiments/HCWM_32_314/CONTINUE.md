@@ -1,3 +1,11 @@
+# HCWM 3.45E-K | First results
+
+Source 540ea7a325165c7ed9f59103e32e7851361f7f30. All 12 audit checks passed across 147,456 configurations. Three examples let an ordinary table use elimination to solve the whole panel, including 6,912 novel never-true cases, and reproduce the selective interventions. This is evidence against sufficiency of the screen. Level 8 remains unresolved.
+
+[Protocol](study345ek/PLAN.md) · [Manifest](study345ek/results/manifest.sha256) · [Log](study345ek/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-K | Source checkpoint
 
 E-J left a fitted table competitive. Audit new reader assignments with content and mapping interventions, including a constructive first-order alternative.

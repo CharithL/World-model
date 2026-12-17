@@ -1,0 +1,13 @@
+id,criterion,decision
+1,Fitted reader fidelity,PASS
+2,State counts,PASS
+3,Unseen oracle attained,PASS
+4,Memory hidden bound,PASS
+5,Wrong bank and static controls,PASS
+6,Direct lookup ceiling,PASS
+7,Completion gain,PASS
+8,Joint accuracy,PASS
+9,Selective writes,PASS
+10,Reader interventions,PASS
+11,Selective erasures,PASS
+12,Two examples leave ambiguity,PASS
