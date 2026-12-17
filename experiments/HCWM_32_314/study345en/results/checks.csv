@@ -1,0 +1,13 @@
+id,criterion,decision
+1,Pre-update choices,PASS
+2,Full counts,PASS
+3,Public gain,PASS
+4,Local training margin gain,PASS
+5,External gain,PASS
+6,Repair value,PASS
+7,Private margin changes response,PASS
+8,No off-target changes,PASS
+9,Forward score identity,PASS
+10,Conditioning bound,PASS
+11,External value bound,PASS
+12,No ties,PASS

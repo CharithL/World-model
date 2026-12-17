@@ -1,3 +1,11 @@
+# HCWM 3.45E-N | First results
+
+Source f7f897c14419eea1ad76898a651cce3b41096819. All 12 checks passed. In 110,592 interference cases, public prediction ceiling 79.17%, private-profile ceiling 100%, optimal repair gain 0.05729. A generic linear forward rule matched every score. Level 8 unresolved.
+
+[Protocol](study345en/PLAN.md) · [Manifest](study345en/results/manifest.sha256) · [Log](study345en/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-N | Source checkpoint
 
 Replace E-M's unobservable switch with interference from actual training of a reader. Audit the incremental value of pre-update evidence over matched public and external information.
