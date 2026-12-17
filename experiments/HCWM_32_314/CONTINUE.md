@@ -1,3 +1,13 @@
+# HCWM 3.45E-Q | Source checkpoint
+
+E-P is complete. E-Q is an exact audit of whether paid probes can distinguish reader-update thresholds that agree at every E-O training rate. It retains no-probe, fixed-plan, interval-search, exact-table and matched external-service controls. No E-Q code has run at this checkpoint.
+
+[Protocol](study345eq/PLAN.md) · [Reproduction](study345eq/README.md) · [Input hashes](study345eq/sources.sha256) · [Workflow](WORKFLOW.md)
+
+Verify the branch head and all six source bytes before execution. Publish and verify every first output before a separate replay. Stop before neural E-R if no registered price qualifies.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-P | Completed and reproduced
 
 [Findings](study345ep/RESULTS.md) · [Reproduction](study345ep/RUN_LOG.md) · [Protocol](study345ep/PLAN.md)
