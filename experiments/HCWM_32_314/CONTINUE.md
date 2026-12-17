@@ -1,3 +1,13 @@
+# HCWM 3.45E-R | Source checkpoint
+
+E-Q is complete and stopped before neural training. E-R exhaustively audits the minimal state required for simultaneous world action, current and counterfactual reader prediction, falsity and repair under never-true memories. No E-R code has run.
+
+[Protocol](study345er/PLAN.md) · [Reproduction](study345er/README.md) · [Input hashes](study345er/sources.sha256) · [Workflow](WORKFLOW.md)
+
+Verify this head and all six source bytes before execution. Publish and verify first outputs before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Q | Completed and reproduced
 
 [Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
