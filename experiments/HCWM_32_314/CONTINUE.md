@@ -1,3 +1,11 @@
+# HCWM 3.45E-I | Source checkpoint
+
+[Protocol](study345ei/PLAN.md) · [Reproduction](study345ei/README.md) · [Input hashes](study345ei/sources.sha256) · [Workflow](WORKFLOW.md)
+
+E-H is complete and its thresholds remain unchanged. E-I is a new prospective feasibility audit that withholds repair feedback until the 64-trial episode ends. It compares exact belief control against no-probe, memoryless, always-probe and best fixed-interval last-probe-plus-age policies. No E-I code has run at this checkpoint. Verify the branch and all five source bytes before execution. If no cell qualifies, stop before neural E-J.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-H | Completed and reproduced
 
 [Findings](study345eh/RESULTS.md) · [Ten decisions](study345eh/results/checks.csv) · [Full grid](study345eh/results/grid.csv) · [Replay](study345eh/RUN_LOG.md) · [Protocol](study345eh/PLAN.md) · [Workflow](WORKFLOW.md)
