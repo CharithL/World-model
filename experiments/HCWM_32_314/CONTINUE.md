@@ -1,3 +1,11 @@
+# HCWM 3.45E-O | First results
+
+Source ff196b172633f70ec712faa38abd604ce5731064. Eleven of 12 checks passed. All 16 neural predictors and the reward table were perfect on held assignments at training rates. Only 7 of 16 cleared both new-rate criteria jointly. Level 8 remains unresolved.
+
+[Protocol](study345eo/PLAN.md) · [Manifest](study345eo/results/manifest.sha256) · [Log](study345eo/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-O | Source checkpoint
 
 E-N qualified the interference panel. Fit neural forecasts and a small reward table on local scores. Evaluate held permutations and profiles, margin changes and new learning rates.

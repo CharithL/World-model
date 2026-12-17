@@ -1,0 +1,13 @@
+id,criterion,passed,required,decision
+1,held,16,12,PASS
+2,changed,16,12,PASS
+3,stable,16,12,PASS
+4,public_gain,16,12,PASS
+5,external_gain,16,12,PASS
+6,margin_flip,16,12,PASS
+7,repair,16,12,PASS
+8,fitted,16,16,PASS
+9,new_rates,7,12,FAIL
+10,new_repair,16,12,PASS
+11,forward,16,16,PASS
+12,small_sufficient,16,12,PASS
