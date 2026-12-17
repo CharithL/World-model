@@ -1,3 +1,9 @@
+# HCWM 3.45E-X | First archive, replay pending
+
+[Protocol source](https://github.com/CharithL/World-model/commit/b72df1b81466077e2d9a7172d06f7f2c243aa5fb) · [Summary](study345ex/results/summary.json) · [Restart](study345ex/README.md). Shared contribution in 15/16 joint and 9/16 reward-only pairs. This continuation owns replay while active. Verify head, archive and inputs before separate replay only. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-X | Frozen audit ready
 
 [Protocol](study345ex/PLAN.md) · [Inputs](study345ex/sources.sha256) · [Restart](study345ex/README.md). This continuation owns E-X while active. Check overlap and verify source, head and all E-W inputs before execution. No new fits or confirmation. Preserve and verify results before replay.

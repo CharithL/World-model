@@ -1,0 +1,7362 @@
+{
+ "3452301": {
+  "joint": {
+   "bypass": {
+    "acc": 0.97900390625,
+    "keep": 0.9754846066134549,
+    "write": 1.0
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.957,
+     "bypass": {
+      "material": 0.98,
+      "mean": 0.4097731951900771,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13614874897831658,
+      "solo_pair": 0.882
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0003028539881634318,
+     "count": 4000,
+     "never": {
+      "bypass": 0.4081373161322143,
+      "count": 2403,
+      "state": 0.5918582011329961
+     },
+     "shared": 0.98,
+     "stale": {
+      "bypass": 0.40814439998980084,
+      "count": 801,
+      "state": 0.5918515170357915
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.590222165558751,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19719020438139276,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.043
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5302648356954806,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17662369000356334,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00018624757412100124,
+     "count": 2368,
+     "never": {
+      "bypass": 0.5351528956163081,
+      "count": 1179,
+      "state": 0.46483917465011115
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5351435376374507,
+      "count": 393,
+      "state": 0.46484788324772935
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46972411202662256,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1567184337863675,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4610606789455973,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15369021103322678,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007576370781073871,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4610616082242775,
+      "count": 1152,
+      "state": 0.53890047364941
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4610578911095565,
+      "count": 384,
+      "state": 0.5389060841333664
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5389018762703991,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17963646256672824,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3838165336824022,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12793474631382273,
+      "solo_pair": 0.9401041666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008030589197680627,
+     "count": 1536,
+     "never": {
+      "bypass": 0.38382178591755395,
+      "count": 1152,
+      "state": 0.6161719497556482
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.38380077697694687,
+      "count": 384,
+      "state": 0.616189050246016
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6161762248782401,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20540928313497506,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4730690430562276,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15769013641801247,
+      "solo_pair": 0.9791666666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007253042914228125,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4730679014571074,
+      "count": 1152,
+      "state": 0.5269416125880173
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4730724678535881,
+      "count": 384,
+      "state": 0.5269382759232198
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.526940778421818,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17565110226812272,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5071547529209002,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1690486163769689,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0006132805785741269,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5071545045070053,
+      "count": 1152,
+      "state": 0.49285277200158745
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5071554981625849,
+      "count": 384,
+      "state": 0.49284917039254345
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4928518715993265,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.164282027740065,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.946533203125,
+    "keep": 0.9375712656784493,
+    "write": 1.0
+   },
+   "bypass_gate": false,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.91675,
+     "bypass": {
+      "material": 0.999,
+      "mean": 0.552060745744165,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18607278635917243,
+      "solo_pair": 0.87225
+     },
+     "bypass_follows": 0.07725,
+     "contribution_sum_error": 0.0016316289207163326,
+     "count": 4000,
+     "never": {
+      "bypass": 0.5489610278132556,
+      "count": 2403,
+      "state": 0.4509925976235625
+     },
+     "shared": 0.94925,
+     "stale": {
+      "bypass": 0.5486858974938947,
+      "count": 801,
+      "state": 0.45128559004446583
+     },
+     "state": {
+      "material": 0.95025,
+      "mean": 0.44790918685771364,
+      "positive": 0.99925,
+      "reverse": 0.00075,
+      "sham": -0.14719948376038772,
+      "solo_pair": 0.637
+     },
+     "state_follows": 0.006
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7829391891891891,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5999157169987026,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19735369180430054,
+      "solo_pair": 0.9835304054054054
+     },
+     "bypass_follows": 0.20945945945945946,
+     "contribution_sum_error": 0.001495894768328343,
+     "count": 2368,
+     "never": {
+      "bypass": 0.6030015007275912,
+      "count": 1179,
+      "state": 0.3970395228356889
+     },
+     "shared": 0.8897804054054054,
+     "stale": {
+      "bypass": 0.6034213153645748,
+      "count": 393,
+      "state": 0.39661297061789474
+     },
+     "state": {
+      "material": 0.8897804054054054,
+      "mean": 0.40015664668249773,
+      "positive": 0.9961993243243243,
+      "reverse": 0.003800675675675676,
+      "sham": -0.13591375202944767,
+      "solo_pair": 0.6317567567567568
+     },
+     "state_follows": 0.007601351351351352
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9134114583333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5936659245845116,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19778001085804933,
+      "solo_pair": 0.8684895833333334
+     },
+     "bypass_follows": 0.08658854166666667,
+     "contribution_sum_error": 0.004354882261110582,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5935392058157566,
+      "count": 1152,
+      "state": 0.40639206428791047
+     },
+     "shared": 0.9791666666666666,
+     "stale": {
+      "bypass": 0.5940460808907765,
+      "count": 384,
+      "state": 0.4059530462184974
+     },
+     "state": {
+      "material": 0.9791666666666666,
+      "mean": 0.40628230977055724,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13555003356881654,
+      "solo_pair": 0.5026041666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4892116626554011,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16302804260363196,
+      "solo_pair": 0.8125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003972901585336697,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4890544483516237,
+      "count": 1152,
+      "state": 0.5108580074948116
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.48968330556673334,
+      "count": 384,
+      "state": 0.510306799414426
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5107202054747152,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1702921324119839,
+      "solo_pair": 0.8040364583333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8444010416666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6406870504978481,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2134249207637449,
+      "solo_pair": 0.970703125
+     },
+     "bypass_follows": 0.15559895833333334,
+     "contribution_sum_error": 0.004412135086105939,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6406426012913998,
+      "count": 1152,
+      "state": 0.35917273662032345
+     },
+     "shared": 0.9798177083333334,
+     "stale": {
+      "bypass": 0.6408203981171934,
+      "count": 384,
+      "state": 0.3589311924918111
+     },
+     "state": {
+      "material": 0.9798177083333334,
+      "mean": 0.3591123505881953,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.11990744207661101,
+      "solo_pair": 0.6412760416666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9075520833333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.612058271977349,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20449065001604083,
+      "solo_pair": 0.9583333333333334
+     },
+     "bypass_follows": 0.09244791666666667,
+     "contribution_sum_error": 0.004935227509099693,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6123758023543636,
+      "count": 1152,
+      "state": 0.387484629743096
+     },
+     "shared": 0.9270833333333334,
+     "stale": {
+      "bypass": 0.6111056808463049,
+      "count": 384,
+      "state": 0.38879104901884465
+     },
+     "state": {
+      "material": 0.9270833333333334,
+      "mean": 0.3878112345620331,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1288081231224243,
+      "solo_pair": 0.5625
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.94586181640625,
+    "keep": 0.9987172177879133,
+    "write": 0.6305272108843537
+   },
+   "state_gate": false
+  }
+ },
+ "3452302": {
+  "joint": {
+   "bypass": {
+    "acc": 0.98065185546875,
+    "keep": 1.0,
+    "write": 0.8619337979094077
+   },
+   "bypass_gate": false,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8428497942386831,
+     "bypass": {
+      "material": 0.9670781893004116,
+      "mean": 0.41487159211235186,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1357746734064144,
+      "solo_pair": 0.8945473251028807
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008311171775476911,
+     "count": 3888,
+     "never": {
+      "bypass": 0.41152046565412836,
+      "count": 2328,
+      "state": 0.588413320342966
+     },
+     "shared": 0.9670781893004116,
+     "stale": {
+      "bypass": 0.4116099804996233,
+      "count": 776,
+      "state": 0.5883264477158049
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5850693909961674,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19754400307487474,
+      "solo_pair": 0.9621913580246914
+     },
+     "state_follows": 0.15715020576131689
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.48514612212030483,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16164972479447173,
+      "solo_pair": 0.8452181208053692
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007627684206250596,
+     "count": 2384,
+     "never": {
+      "bypass": 0.4858710427419097,
+      "count": 1200,
+      "state": 0.514098996886627
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4859299882770125,
+      "count": 400,
+      "state": 0.5140364896198342
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5148312428803054,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17168625104290944,
+      "solo_pair": 0.8456375838926175
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4289892045432473,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14294395558408837,
+      "solo_pair": 0.9375
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001980894790363008,
+     "count": 1536,
+     "never": {
+      "bypass": 0.42901385152373517,
+      "count": 1152,
+      "state": 0.5709352428764684
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4289152636017836,
+      "count": 384,
+      "state": 0.5710183679638084
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5709560241483034,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19037590305085036,
+      "solo_pair": 0.9296875
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4360204066147813,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1453288372586157,
+      "solo_pair": 0.9752604166666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0020123959925534285,
+     "count": 1536,
+     "never": {
+      "bypass": 0.43604322410053625,
+      "count": 1152,
+      "state": 0.5638694092075467
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.43595195415751636,
+      "count": 384,
+      "state": 0.5639700431062945
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5638945676822336,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18799112732307963,
+      "solo_pair": 0.9114583333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.41849253568422523,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1394938372692935,
+      "solo_pair": 0.6334635416666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0017417184165213762,
+     "count": 1536,
+     "never": {
+      "bypass": 0.41847450656080604,
+      "count": 1152,
+      "state": 0.5815389780832155
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.41854662305448276,
+      "count": 384,
+      "state": 0.5814930639992447
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5815274995622229,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19384506175766822,
+      "solo_pair": 0.9537760416666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.393052089307107,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13112942363485935,
+      "solo_pair": 0.943359375
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001860905469881713,
+     "count": 1536,
+     "never": {
+      "bypass": 0.39305961254765465,
+      "count": 1152,
+      "state": 0.6069257330970079
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.39302951958546445,
+      "count": 384,
+      "state": 0.6069565310750311
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6069334325915138,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20219940356075017,
+      "solo_pair": 0.9635416666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.97454833984375,
+    "keep": 0.9704003407155025,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.999267578125,
+    "keep": 1.0,
+    "write": 0.9947735191637631
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9933127572016461,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5363437029087086,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1780837656191719,
+      "solo_pair": 0.9956275720164609
+     },
+     "bypass_follows": 0.006687242798353909,
+     "contribution_sum_error": 0.0011622001332440846,
+     "count": 3888,
+     "never": {
+      "bypass": 0.5347913543091048,
+      "count": 2328,
+      "state": 0.4652162607440615
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5348919500787721,
+      "count": 776,
+      "state": 0.4651088748834154
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4636582587907961,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15524339434536058,
+      "solo_pair": 0.9925411522633745
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9916107382550335,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5323691211157769,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17848859990505947,
+      "solo_pair": 0.99748322147651
+     },
+     "bypass_follows": 0.008389261744966443,
+     "contribution_sum_error": 0.001272311242041968,
+     "count": 2384,
+     "never": {
+      "bypass": 0.5349109398053175,
+      "count": 1200,
+      "state": 0.4650450052380696
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.535714165138258,
+      "count": 400,
+      "state": 0.4642613591745438
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4675974643416447,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.154840353511563,
+      "solo_pair": 0.9945469798657718
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5171195448341731,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17220041955343146,
+      "solo_pair": 0.9934895833333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0037228230408280494,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5167218465931641,
+      "count": 1152,
+      "state": 0.48329689172515244
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5183126395572001,
+      "count": 384,
+      "state": 0.48169550208333
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4828965443146969,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1611380234931827,
+      "solo_pair": 0.9986979166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5039558586021011,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16793512909389885,
+      "solo_pair": 0.9967447916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003304313136889281,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5041511207660233,
+      "count": 1152,
+      "state": 0.49581947611032995
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5033700721103348,
+      "count": 384,
+      "state": 0.49663569484841347
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4960235307948508,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16542383649202244,
+      "solo_pair": 0.9993489583333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5111339259430787,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17073114949838009,
+      "solo_pair": 0.970703125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003508850970399102,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5112817658230948,
+      "count": 1152,
+      "state": 0.48873134028163023
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5106904063030303,
+      "count": 384,
+      "state": 0.48939998715854943
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4888985020008601,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1626027218561473,
+      "solo_pair": 0.9876302083333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5065161488072761,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16941675021186509,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003737573867261146,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5065449812316878,
+      "count": 1152,
+      "state": 0.49345823696534946
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5064296515340413,
+      "count": 384,
+      "state": 0.4935634209342645
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.49348453295757816,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1639678928263787,
+      "solo_pair": 0.9908854166666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.9986572265625,
+    "keep": 0.9988642816581488,
+    "write": 0.9973867595818815
+   },
+   "state_gate": true
+  }
+ },
+ "3452303": {
+  "joint": {
+   "bypass": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4391890421758658,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14652182002914196,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00037408371943881136,
+     "count": 3920,
+     "never": {
+      "bypass": 0.44069833228313454,
+      "count": 2358,
+      "state": 0.5593046251406457
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4409277941767166,
+      "count": 786,
+      "state": 0.5590780787544649
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5608132821044114,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1868259453249247,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5201256321856895,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1742918070209969,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0004761544532668749,
+     "count": 2288,
+     "never": {
+      "bypass": 0.5185764043232268,
+      "count": 1134,
+      "state": 0.4814236608038268
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5183843011700793,
+      "count": 378,
+      "state": 0.48161440520218673
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4798643008246747,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15905842242498894,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.501895741248184,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16729471940708865,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0010410924783906816,
+     "count": 1536,
+     "never": {
+      "bypass": 0.501886924498504,
+      "count": 1152,
+      "state": 0.49811399811585133
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5019221914972242,
+      "count": 384,
+      "state": 0.4980810133514007
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4981057519247387,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16603578071281244,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.39338946031578165,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1311311006659518,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001893009400691259,
+     "count": 1536,
+     "never": {
+      "bypass": 0.39335916067205645,
+      "count": 1152,
+      "state": 0.6066567988540381
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3934803592469576,
+      "count": 384,
+      "state": 0.6065340823835742
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6066261197364221,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20221650623219936,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4367859785190853,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14559576553320833,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008689433437392147,
+     "count": 1536,
+     "never": {
+      "bypass": 0.43680376149514927,
+      "count": 1152,
+      "state": 0.5631593800567223
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.43673262959089326,
+      "count": 384,
+      "state": 0.56323474776311
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5631782219833192,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18772615179687735,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.49100200793835497,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16366995881164587,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0011371128810055975,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4909856920848854,
+      "count": 1152,
+      "state": 0.509044469533297
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4910509554987634,
+      "count": 384,
+      "state": 0.5089596673104214
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.509023268977578,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16969720880427142,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9862060546875,
+    "keep": 0.9839306029579067,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8915816326530612,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6004219323684814,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20271451318907052,
+      "solo_pair": 0.9683673469387755
+     },
+     "bypass_follows": 0.10841836734693877,
+     "contribution_sum_error": 0.0014505356478968778,
+     "count": 3920,
+     "never": {
+      "bypass": 0.6013543934745778,
+      "count": 2358,
+      "state": 0.3986369327119761
+     },
+     "shared": 0.9494897959183674,
+     "stale": {
+      "bypass": 0.6008205684917893,
+      "count": 786,
+      "state": 0.3991720384584623
+     },
+     "state": {
+      "material": 0.9494897959183674,
+      "mean": 0.39958662825350355,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13059135426217272,
+      "solo_pair": 0.7566326530612245
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8645104895104895,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5927748592179796,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19504827125051682,
+      "solo_pair": 0.9991258741258742
+     },
+     "bypass_follows": 0.1354895104895105,
+     "contribution_sum_error": 0.0014473797874345884,
+     "count": 2288,
+     "never": {
+      "bypass": 0.5948774250956217,
+      "count": 1134,
+      "state": 0.4051764923537983
+     },
+     "shared": 0.9375,
+     "stale": {
+      "bypass": 0.5961743592699122,
+      "count": 378,
+      "state": 0.403893720781188
+     },
+     "state": {
+      "material": 0.9375,
+      "mean": 0.4072850148055904,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1382586652473171,
+      "solo_pair": 0.7543706293706294
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.755859375,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6853335372350541,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.22862999478895948,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.244140625,
+     "contribution_sum_error": 0.004227015190136907,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6850376934482115,
+      "count": 1152,
+      "state": 0.31496355772704515
+     },
+     "shared": 0.876953125,
+     "stale": {
+      "bypass": 0.6862210685955819,
+      "count": 384,
+      "state": 0.3137510678250342
+     },
+     "state": {
+      "material": 0.876953125,
+      "mean": 0.3146604352515424,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1047050704872232,
+      "solo_pair": 0.6640625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.49581131083828417,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16546921444689514,
+      "solo_pair": 0.9583333333333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0038851567821049926,
+     "count": 1536,
+     "never": {
+      "bypass": 0.49597927225422445,
+      "count": 1152,
+      "state": 0.5039899539559889
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.49530742659046306,
+      "count": 384,
+      "state": 0.5047465480491234
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5041791024792726,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16786181790359825,
+      "solo_pair": 0.9095052083333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7604166666666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6735802476726572,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.22523688800404182,
+      "solo_pair": 0.9928385416666666
+     },
+     "bypass_follows": 0.23958333333333334,
+     "contribution_sum_error": 0.004836380401710416,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6736727215700419,
+      "count": 1152,
+      "state": 0.32634364009279904
+     },
+     "shared": 0.8385416666666666,
+     "stale": {
+      "bypass": 0.6733028259805037,
+      "count": 384,
+      "state": 0.3265851100420018
+     },
+     "state": {
+      "material": 0.8385416666666666,
+      "mean": 0.32640400758009974,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.10804037780342411,
+      "solo_pair": 0.7265625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9733072916666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.592883496448256,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19752760946394424,
+      "solo_pair": 0.955078125
+     },
+     "bypass_follows": 0.026692708333333332,
+     "contribution_sum_error": 0.005005310044389422,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5934616650714568,
+      "count": 1152,
+      "state": 0.4065758555939624
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5911489905786537,
+      "count": 384,
+      "state": 0.4089550134302189
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4071706450530265,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13574441968716314,
+      "solo_pair": 0.6666666666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.96148681640625,
+    "keep": 0.9985068259385665,
+    "write": 0.7370689655172413
+   },
+   "state_gate": false
+  }
+ },
+ "3452304": {
+  "joint": {
+   "bypass": {
+    "acc": 0.8304443359375,
+    "keep": 0.8032577903682719,
+    "write": 1.0
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.902127659574468,
+     "bypass": {
+      "material": 0.9797872340425532,
+      "mean": 0.4204023210905377,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13972793167274636,
+      "solo_pair": 0.7651595744680851
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0005460103637497937,
+     "count": 3760,
+     "never": {
+      "bypass": 0.4192026278766466,
+      "count": 2244,
+      "state": 0.5808192442445975
+     },
+     "shared": 0.9797872340425532,
+     "stale": {
+      "bypass": 0.4192659479783288,
+      "count": 748,
+      "state": 0.5807543469612115
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5796220496708555,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1936072122205269,
+      "solo_pair": 0.9303191489361702
+     },
+     "state_follows": 0.09787234042553192
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5316278240019318,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17920058660095026,
+      "solo_pair": 0.9920302013422819
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.000442657553512138,
+     "count": 2384,
+     "never": {
+      "bypass": 0.5314193325131067,
+      "count": 1212,
+      "state": 0.46859799678736347
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5316088847193237,
+      "count": 404,
+      "state": 0.468411776449831
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46839173233161435,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1541294123815986,
+      "solo_pair": 0.9215604026845637
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.455387316666859,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15178902299831828,
+      "solo_pair": 0.3079427083333333
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0010111227448885707,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4553901642770477,
+      "count": 1152,
+      "state": 0.5445990583682145
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4553787738362929,
+      "count": 384,
+      "state": 0.5446013371971844
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5445996280754571,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1815409548164378,
+      "solo_pair": 0.8287760416666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.43230256557838476,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1440686068253738,
+      "solo_pair": 0.5774739583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001743800154412889,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4322809359227504,
+      "count": 1152,
+      "state": 0.5677192718589784
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.43236745454528763,
+      "count": 384,
+      "state": 0.5676387671852895
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5676991456905561,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18924760729596365,
+      "solo_pair": 0.9811197916666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3930743292031286,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1310630305417878,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002200197899224987,
+     "count": 1536,
+     "never": {
+      "bypass": 0.3930865028262964,
+      "count": 1152,
+      "state": 0.6069236206855991
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.393037808333625,
+      "count": 384,
+      "state": 0.6069656540270718
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6069341290209672,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20226470760135232,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.45365564488763255,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1512371233582218,
+      "solo_pair": 0.9453125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0021901398135275585,
+     "count": 1536,
+     "never": {
+      "bypass": 0.45360707727386995,
+      "count": 1152,
+      "state": 0.5464105933789046
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45380134772892045,
+      "count": 384,
+      "state": 0.5462167426350436
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5463621306929395,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18207683798051286,
+      "solo_pair": 0.9459635416666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99176025390625,
+    "keep": 1.0,
+    "write": 0.9403710247349824
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.90191650390625,
+    "keep": 0.8861898016997167,
+    "write": 1.0
+   },
+   "bypass_gate": false,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8151595744680851,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5858663811348511,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19386169827557853,
+      "solo_pair": 0.9018617021276596
+     },
+     "bypass_follows": 0.18377659574468086,
+     "contribution_sum_error": 0.001333128989914556,
+     "count": 3760,
+     "never": {
+      "bypass": 0.5849815945391456,
+      "count": 2244,
+      "state": 0.41496432279435985
+     },
+     "shared": 0.8890957446808511,
+     "stale": {
+      "bypass": 0.584821690742101,
+      "count": 748,
+      "state": 0.4151318250237377
+     },
+     "state": {
+      "material": 0.8890957446808511,
+      "mean": 0.41408089396106784,
+      "positive": 0.9997340425531915,
+      "reverse": 0.00026595744680851064,
+      "sham": -0.1394571783054137,
+      "solo_pair": 0.5867021276595744
+     },
+     "state_follows": 0.0010638297872340426
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8024328859060402,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6201058439657023,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20811043684876007,
+      "solo_pair": 0.9169463087248322
+     },
+     "bypass_follows": 0.19756711409395974,
+     "contribution_sum_error": 0.0013916422136599493,
+     "count": 2384,
+     "never": {
+      "bypass": 0.6191626168934059,
+      "count": 1212,
+      "state": 0.38063528671338076
+     },
+     "shared": 0.899748322147651,
+     "stale": {
+      "bypass": 0.6184432852468664,
+      "count": 404,
+      "state": 0.3813461017970657
+     },
+     "state": {
+      "material": 0.899748322147651,
+      "mean": 0.3796830384513173,
+      "positive": 0.9987416107382551,
+      "reverse": 0.0012583892617449664,
+      "sham": -0.12515937208386888,
+      "solo_pair": 0.5448825503355704
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.853515625,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6488232926647282,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.21654530822608245,
+      "solo_pair": 0.6380208333333334
+     },
+     "bypass_follows": 0.146484375,
+     "contribution_sum_error": 0.003276814730546751,
+     "count": 1536,
+     "never": {
+      "bypass": 0.649212030096937,
+      "count": 1152,
+      "state": 0.35082058226431223
+     },
+     "shared": 0.994140625,
+     "stale": {
+      "bypass": 0.6476570803681015,
+      "count": 384,
+      "state": 0.3523206808384239
+     },
+     "state": {
+      "material": 0.994140625,
+      "mean": 0.35119560690784013,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.11679224002795525,
+      "solo_pair": 0.24153645833333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5673435412654266,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18907659521234718,
+      "solo_pair": 0.8815104166666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0033236462721801807,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5672812073228258,
+      "count": 1152,
+      "state": 0.4324707011250139
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5675305430932288,
+      "count": 384,
+      "state": 0.4321961757653723
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4324020697851035,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14417648351005316,
+      "solo_pair": 0.7356770833333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5226620061720322,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1740796708473886,
+      "solo_pair": 0.8743489583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0039007268790878236,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5219443250674789,
+      "count": 1152,
+      "state": 0.4779648530020353
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5248150494856921,
+      "count": 384,
+      "state": 0.47498512170150536
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.47721992017690273,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15920763732059504,
+      "solo_pair": 0.7916666666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5097008917390146,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16995451902073253,
+      "solo_pair": 0.744140625
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0037178205866892355,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5088756832919459,
+      "count": 1152,
+      "state": 0.4910769767258101
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5121765170802203,
+      "count": 384,
+      "state": 0.48783557821402385
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4902666270978635,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16335112951254285,
+      "solo_pair": 0.7122395833333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.9464111328125,
+    "keep": 1.0,
+    "write": 0.6121908127208481
+   },
+   "state_gate": false
+  }
+ },
+ "3452305": {
+  "joint": {
+   "bypass": {
+    "acc": 0.98199462890625,
+    "keep": 1.0,
+    "write": 0.8754222972972973
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.45718630523976567,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15126995983174632,
+      "solo_pair": 0.8964213709677419
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001628540476737994,
+     "count": 3968,
+     "never": {
+      "bypass": 0.4577746657269297,
+      "count": 2391,
+      "state": 0.5422566898949277
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4577873432025095,
+      "count": 797,
+      "state": 0.5422460095030976
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5428559300338001,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18204669858726819,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4734081638453773,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16006760820324908,
+      "solo_pair": 0.8578345070422535
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0016913987287300314,
+     "count": 2272,
+     "never": {
+      "bypass": 0.4747817040063027,
+      "count": 1119,
+      "state": 0.5252034127728784
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.47477391753090786,
+      "count": 373,
+      "state": 0.5252082153022019
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5266045206475072,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17321555318697768,
+      "solo_pair": 0.9841549295774648
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44560446594505915,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1485311531275446,
+      "solo_pair": 0.9140625
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.006356353731912345,
+     "count": 1536,
+     "never": {
+      "bypass": 0.44561294980273913,
+      "count": 1152,
+      "state": 0.554484120637697
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.44557901437201924,
+      "count": 384,
+      "state": 0.5545134365372352
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5544914496125815,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18482023975500375,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4255351292572434,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1417613673863062,
+      "solo_pair": 0.72265625
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0019507260945630378,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4255360036975832,
+      "count": 1152,
+      "state": 0.5744598441993226
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4255325059362242,
+      "count": 384,
+      "state": 0.574459261707506
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5744596985763685,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1915553236469827,
+      "solo_pair": 0.9544270833333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.48245624058822417,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16081150743435688,
+      "solo_pair": 0.9322916666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0050268348784775485,
+     "count": 1536,
+     "never": {
+      "bypass": 0.48245251684532164,
+      "count": 1152,
+      "state": 0.5175320449422074
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4824674118169315,
+      "count": 384,
+      "state": 0.5175182663285384
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5175286002887901,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17253767760438096,
+      "solo_pair": 0.984375
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.45460858734643755,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15156106756675322,
+      "solo_pair": 0.9401041666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.005299696549219579,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4546067334977967,
+      "count": 1152,
+      "state": 0.5453568529725834
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45461414889235985,
+      "count": 384,
+      "state": 0.5453417635653137
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5453530806207659,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18178577141903143,
+      "solo_pair": 0.9817708333333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.9970703125,
+    "keep": 0.9965753424657534,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.998779296875,
+    "keep": 0.9993578767123288,
+    "write": 0.9953547297297297
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9846270161290323,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5238918896468147,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17341894201099892,
+      "solo_pair": 0.9957157258064516
+     },
+     "bypass_follows": 0.015120967741935484,
+     "contribution_sum_error": 0.0014810973804888494,
+     "count": 3968,
+     "never": {
+      "bypass": 0.5243213117186201,
+      "count": 2391,
+      "state": 0.4756491725739358
+     },
+     "shared": 0.9969758064516129,
+     "stale": {
+      "bypass": 0.5257819950713001,
+      "count": 797,
+      "state": 0.47418756662500444
+     },
+     "state": {
+      "material": 0.9969758064516129,
+      "mean": 0.4760694509723188,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15992952554490106,
+      "solo_pair": 0.9846270161290323
+     },
+     "state_follows": 0.00025201612903225806
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9775528169014085,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4994875164517361,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16833438224626115,
+      "solo_pair": 0.9920774647887324
+     },
+     "bypass_follows": 0.020246478873239437,
+     "contribution_sum_error": 0.0014319599017360574,
+     "count": 2272,
+     "never": {
+      "bypass": 0.50019127686421,
+      "count": 1119,
+      "state": 0.4997843096096771
+     },
+     "shared": 0.9982394366197183,
+     "stale": {
+      "bypass": 0.5015473400920891,
+      "count": 373,
+      "state": 0.49840733564607914
+     },
+     "state": {
+      "material": 0.9982394366197183,
+      "mean": 0.5004856291878775,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16502633370241795,
+      "solo_pair": 0.9894366197183099
+     },
+     "state_follows": 0.0022007042253521128
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5304642336001107,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1768657665644208,
+      "solo_pair": 0.98828125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0037173833566559455,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5304229839217519,
+      "count": 1152,
+      "state": 0.46962691900003406
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5305879826351872,
+      "count": 384,
+      "state": 0.46945782066356617
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46958464441591713,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15649339563359602,
+      "solo_pair": 0.98828125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5352499489248973,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1787764357040252,
+      "solo_pair": 0.9908854166666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0037942343565713355,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5349499006134096,
+      "count": 1152,
+      "state": 0.46497200598782634
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5361500938593601,
+      "count": 384,
+      "state": 0.46398820933143253
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.464726056823728,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15449794652511514,
+      "solo_pair": 0.970703125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5516607570247579,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18388203027269232,
+      "solo_pair": 0.9967447916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0035672315496320106,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5517467775780927,
+      "count": 1152,
+      "state": 0.4481569946180135
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5514026953647536,
+      "count": 384,
+      "state": 0.4485599144981062
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.44825772458803675,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1494272013215583,
+      "solo_pair": 0.96875
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5201342818978075,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17324048029516356,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004216309801833296,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5195806302224808,
+      "count": 1152,
+      "state": 0.48046215127614
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5217952369237878,
+      "count": 384,
+      "state": 0.47822892430561437
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.47990384453350865,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1601294524861736,
+      "solo_pair": 0.9928385416666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99664306640625,
+    "keep": 0.9978595890410958,
+    "write": 0.9894425675675675
+   },
+   "state_gate": true
+  }
+ },
+ "3452306": {
+  "joint": {
+   "bypass": {
+    "acc": 0.9853515625,
+    "keep": 1.0,
+    "write": 0.8961937716262975
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9976464435146444,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.40989715857002806,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13935745529734925,
+      "solo_pair": 0.895397489539749
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0004245441487740198,
+     "count": 3824,
+     "never": {
+      "bypass": 0.4111869705181385,
+      "count": 2301,
+      "state": 0.5888439324985039
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.41124531130534653,
+      "count": 767,
+      "state": 0.5887882166755443
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5901279291853597,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1939881932475123,
+      "solo_pair": 0.9926778242677824
+     },
+     "state_follows": 0.0023535564853556486
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5035866911944921,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1710072278298017,
+      "solo_pair": 0.8561151079136691
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0005045499238576223,
+     "count": 2224,
+     "never": {
+      "bypass": 0.5043331400402421,
+      "count": 1101,
+      "state": 0.49564335090126876
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5042289562237453,
+      "count": 367,
+      "state": 0.4957466827958518
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4963946531027077,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1623359506747896,
+      "solo_pair": 0.9487410071942446
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4504681091644396,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.150155609809996,
+      "solo_pair": 0.9479166666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0014566416838701635,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4504624735406271,
+      "count": 1152,
+      "state": 0.5495451752673302
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45048501603587693,
+      "count": 384,
+      "state": 0.5495292464447153
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5495411930616765,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18317529657244783,
+      "solo_pair": 0.9895833333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4421728966308147,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1473921810469512,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0013793624592937093,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4421534073495168,
+      "count": 1152,
+      "state": 0.5578188730911666
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.44223136447470807,
+      "count": 384,
+      "state": 0.5577435430392442
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.557800040578186,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18592486959907453,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4475111356121701,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14915051922862022,
+      "solo_pair": 0.7369791666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0025689575058172043,
+     "count": 1536,
+     "never": {
+      "bypass": 0.447519503383568,
+      "count": 1152,
+      "state": 0.5524224441476046
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4474860322979763,
+      "count": 384,
+      "state": 0.5524469322672442
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5524285661775145,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18416918569904794,
+      "solo_pair": 0.919921875
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4632720574331141,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15441471731810083,
+      "solo_pair": 0.8932291666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002640426353251346,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4632631988143503,
+      "count": 1152,
+      "state": 0.5367617303669614
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4632986332894055,
+      "count": 384,
+      "state": 0.5367209716219616
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5367515406807116,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17892983936618498,
+      "solo_pair": 0.9713541666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99322509765625,
+    "keep": 0.9921119954519614,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9970703125,
+    "keep": 0.9997157475838545,
+    "write": 0.9809688581314879
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8619246861924686,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5582347001261206,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18448424498608681,
+      "solo_pair": 0.9780334728033473
+     },
+     "bypass_follows": 0.12996861924686193,
+     "contribution_sum_error": 0.0017870183412505014,
+     "count": 3824,
+     "never": {
+      "bypass": 0.5568745697512705,
+      "count": 2301,
+      "state": 0.44304077360059096
+     },
+     "shared": 0.9089958158995816,
+     "stale": {
+      "bypass": 0.5556960440995028,
+      "count": 767,
+      "state": 0.4442299567544601
+     },
+     "state": {
+      "material": 0.9089958158995816,
+      "mean": 0.4416754914280016,
+      "positive": 0.997907949790795,
+      "reverse": 0.0020920502092050207,
+      "sham": -0.14887079624781327,
+      "solo_pair": 0.890428870292887
+     },
+     "state_follows": 0.008106694560669456
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8507194244604317,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6010769218135132,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19979766075620822,
+      "solo_pair": 0.9824640287769785
+     },
+     "bypass_follows": 0.14928057553956833,
+     "contribution_sum_error": 0.001836762217956922,
+     "count": 2224,
+     "never": {
+      "bypass": 0.6078624324482453,
+      "count": 1101,
+      "state": 0.3920635505178513
+     },
+     "shared": 0.9132194244604317,
+     "stale": {
+      "bypass": 0.6064077300767434,
+      "count": 367,
+      "state": 0.39352884089809853
+     },
+     "state": {
+      "material": 0.9132194244604317,
+      "mean": 0.3988340025713972,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13357621734738148,
+      "solo_pair": 0.8929856115107914
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9869791666666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.553435729290024,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18426172422697795,
+      "solo_pair": 0.9765625
+     },
+     "bypass_follows": 0.013020833333333334,
+     "contribution_sum_error": 0.007843002319231074,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5535782700592145,
+      "count": 1152,
+      "state": 0.4464033638932164
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5530081069824528,
+      "count": 384,
+      "state": 0.4469272383911262
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.44653433251769387,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.149155939557304,
+      "solo_pair": 0.9348958333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5437525653723748,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18222873863214664,
+      "solo_pair": 0.962890625
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.006539449169663536,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5436430600573168,
+      "count": 1152,
+      "state": 0.4563228611312191
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.544081081317549,
+      "count": 384,
+      "state": 0.45587303492753134
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4562104045802971,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1510848069744669,
+      "solo_pair": 0.9212239583333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5480874828005923,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18211040089228267,
+      "solo_pair": 0.970703125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00607904291398631,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5479828528295295,
+      "count": 1152,
+      "state": 0.45208490345329466
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5484013727137805,
+      "count": 384,
+      "state": 0.4515404176071482
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.45194878199175803,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1512038974325347,
+      "solo_pair": 0.8919270833333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.6223958333333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6984823814062122,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.23271474539378692,
+      "solo_pair": 0.9993489583333334
+     },
+     "bypass_follows": 0.3776041666666667,
+     "contribution_sum_error": 0.010303838962424927,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6985284623375484,
+      "count": 1152,
+      "state": 0.30142922749586715
+     },
+     "shared": 0.9479166666666666,
+     "stale": {
+      "bypass": 0.6983441386122035,
+      "count": 384,
+      "state": 0.30168121606890225
+     },
+     "state": {
+      "material": 0.9479166666666666,
+      "mean": 0.3014922246391259,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.10070695660507663,
+      "solo_pair": 0.7545572916666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.96990966796875,
+    "keep": 0.9813104036384309,
+    "write": 0.9005190311418685
+   },
+   "state_gate": false
+  }
+ },
+ "3452307": {
+  "joint": {
+   "bypass": {
+    "acc": 0.9998779296875,
+    "keep": 1.0,
+    "write": 0.9991289198606271
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4187443364188786,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14024568783073277,
+      "solo_pair": 0.9978632478632479
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008437403561123435,
+     "count": 3744,
+     "never": {
+      "bypass": 0.41894968617987544,
+      "count": 2241,
+      "state": 0.5810644302396213
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4188792712752937,
+      "count": 747,
+      "state": 0.5811363304488856
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5812697434133908,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19310118188244454,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5340425545953369,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17744567315185059,
+      "solo_pair": 0.9978298611111112
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0009065446175683389,
+     "count": 2304,
+     "never": {
+      "bypass": 0.5350323354070466,
+      "count": 1161,
+      "state": 0.4648816435305047
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5349491151183555,
+      "count": 387,
+      "state": 0.4649651716675467
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46587112908652006,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1558783476204569,
+      "solo_pair": 0.9995659722222222
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.468302563386574,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15608489793945965,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0018279985123397235,
+     "count": 1536,
+     "never": {
+      "bypass": 0.46825243686226237,
+      "count": 1152,
+      "state": 0.5318343741061393
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.468452942959509,
+      "count": 384,
+      "state": 0.5316715296336397
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5317936629880146,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1772424462435038,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44599067609229565,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14865548230411932,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002263713537202783,
+     "count": 1536,
+     "never": {
+      "bypass": 0.44598470280810304,
+      "count": 1152,
+      "state": 0.5540142796374341
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4460085959448734,
+      "count": 384,
+      "state": 0.5540171156732053
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5540149886463769,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18462856538574113,
+      "solo_pair": 0.9908854166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44134818084670613,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14712998397016283,
+      "solo_pair": 0.9947916666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002566069076759825,
+     "count": 1536,
+     "never": {
+      "bypass": 0.44140006545895805,
+      "count": 1152,
+      "state": 0.5586066237271582
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4411925270099504,
+      "count": 384,
+      "state": 0.5588010602411713
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5586552328556614,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18620280025663596,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.42779588289836656,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14260431712553054,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0026405380070948503,
+     "count": 1536,
+     "never": {
+      "bypass": 0.42778614646628177,
+      "count": 1152,
+      "state": 0.5722126515202477
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.427825092194621,
+      "count": 384,
+      "state": 0.5721463072285836
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5721960654473318,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19071057232550429,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99945068359375,
+    "keep": 0.9993611584327087,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.993408203125,
+    "keep": 0.9963089153889836,
+    "write": 0.975609756097561
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9342948717948718,
+     "bypass": {
+      "material": 0.9967948717948718,
+      "mean": 0.5090079831915564,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17055970034990245,
+      "solo_pair": 0.969017094017094
+     },
+     "bypass_follows": 0.03632478632478633,
+     "contribution_sum_error": 0.0019380119760850079,
+     "count": 3744,
+     "never": {
+      "bypass": 0.5091771221350413,
+      "count": 2241,
+      "state": 0.49068687812943784
+     },
+     "shared": 0.9927884615384616,
+     "stale": {
+      "bypass": 0.5096682414604684,
+      "count": 747,
+      "state": 0.4902105249428044
+     },
+     "state": {
+      "material": 0.9959935897435898,
+      "mean": 0.4908527012574995,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16275937054028455,
+      "solo_pair": 0.9805021367521367
+     },
+     "state_follows": 0.02938034188034188
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9782986111111112,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5365580118062883,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17848823353559298,
+      "solo_pair": 0.9813368055555556
+     },
+     "bypass_follows": 0.021701388888888888,
+     "contribution_sum_error": 0.0016533467305275273,
+     "count": 2304,
+     "never": {
+      "bypass": 0.5431816954110238,
+      "count": 1161,
+      "state": 0.45680816455105316
+     },
+     "shared": 0.9934895833333334,
+     "stale": {
+      "bypass": 0.5419294776802112,
+      "count": 387,
+      "state": 0.4580662228130464
+     },
+     "state": {
+      "material": 0.9934895833333334,
+      "mean": 0.4634174015748209,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1548885345600991,
+      "solo_pair": 0.9822048611111112
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5075927037276493,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1689568544288104,
+      "solo_pair": 0.9928385416666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0048847145287330695,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5075279165820406,
+      "count": 1152,
+      "state": 0.49245861167039806
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5077870651644757,
+      "count": 384,
+      "state": 0.49236886840331695
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4924361758536277,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16435216486774518,
+      "solo_pair": 0.9947916666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5450841234983935,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18159349868464805,
+      "solo_pair": 0.9915364583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004823027667772539,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5451476856713993,
+      "count": 1152,
+      "state": 0.4547523213211046
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5448934369793763,
+      "count": 384,
+      "state": 0.4549755032699627
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.45480811680831906,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15172338233618243,
+      "solo_pair": 0.994140625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5298252849320263,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17677935293486924,
+      "solo_pair": 0.9459635416666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.005524902346637162,
+     "count": 1536,
+     "never": {
+      "bypass": 0.530267892969682,
+      "count": 1152,
+      "state": 0.46963564624465587
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5284974608190594,
+      "count": 384,
+      "state": 0.4713707512646142
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4700694224996455,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15648637371993002,
+      "solo_pair": 0.9440104166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5346311884276228,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17834235751813735,
+      "solo_pair": 0.955078125
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00412503162861233,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5348019872886556,
+      "count": 1152,
+      "state": 0.46522756381412084
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5341187918445243,
+      "count": 384,
+      "state": 0.46597101005931707
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46541342537541985,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15500517923215185,
+      "solo_pair": 0.9498697916666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.9891357421875,
+    "keep": 0.990488358886996,
+    "write": 0.980836236933798
+   },
+   "state_gate": false
+  }
+ },
+ "3452308": {
+  "joint": {
+   "bypass": {
+    "acc": 0.99981689453125,
+    "keep": 0.9997853463079565,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.873046875,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4759414488261431,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16155176474420127,
+      "solo_pair": 0.999267578125
+     },
+     "bypass_follows": 0.017578125,
+     "contribution_sum_error": 0.0012949999379988641,
+     "count": 4096,
+     "never": {
+      "bypass": 0.4763534051051296,
+      "count": 2463,
+      "state": 0.5235852694122742
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4763155642700687,
+      "count": 821,
+      "state": 0.5236128398472258
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5239828909925037,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17176295902333302,
+      "solo_pair": 0.994140625
+     },
+     "state_follows": 0.109375
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.603716093901588,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2013298234485805,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0014217298184655558,
+     "count": 2400,
+     "never": {
+      "bypass": 0.600598901365288,
+      "count": 1191,
+      "state": 0.3995139478359524
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.600629606406794,
+      "count": 397,
+      "state": 0.39948676927533233
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.3963866671525725,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.132044016767923,
+      "solo_pair": 0.99
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4445488636964789,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14827149446601692,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002364647456361224,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4445258192350246,
+      "count": 1152,
+      "state": 0.5555488718259648
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.44461799708084193,
+      "count": 384,
+      "state": 0.5554603887309005
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5555267510521987,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1850632171670067,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5071435074584217,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1689139417857376,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004718716028707326,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5071405385876591,
+      "count": 1152,
+      "state": 0.49287643345404636
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.50715241407071,
+      "count": 384,
+      "state": 0.49285571289533997
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4928712533143697,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16438128092372614,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5393600056126834,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17982901693117562,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.005705318675946369,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5393812897411121,
+      "count": 1152,
+      "state": 0.46068209561429874
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5392961532273971,
+      "count": 384,
+      "state": 0.4607748885360879
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46070529384474607,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15352515486625812,
+      "solo_pair": 0.9973958333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5122629591313316,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17077602382351512,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0039710959999860185,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5122632030346406,
+      "count": 1152,
+      "state": 0.48759652338099424
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5122622274214049,
+      "count": 384,
+      "state": 0.48758957158596933
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.487594785432238,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16250502238732176,
+      "solo_pair": 0.9739583333333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99853515625,
+    "keep": 1.0,
+    "write": 0.9900332225913622
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.99658203125,
+    "keep": 0.9969232970807098,
+    "write": 0.9946013289036545
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.813720703125,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6103094330584007,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20320771819776615,
+      "solo_pair": 0.992431640625
+     },
+     "bypass_follows": 0.183837890625,
+     "contribution_sum_error": 0.0013758466938347258,
+     "count": 4096,
+     "never": {
+      "bypass": 0.6107887237689666,
+      "count": 2463,
+      "state": 0.38913350173392336
+     },
+     "shared": 0.916748046875,
+     "stale": {
+      "bypass": 0.6101395188146431,
+      "count": 821,
+      "state": 0.38979848167279413
+     },
+     "state": {
+      "material": 0.916748046875,
+      "mean": 0.3896216233399521,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1300717552993527,
+      "solo_pair": 0.78125
+     },
+     "state_follows": 0.00244140625
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.63875,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6797791563287868,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.22593559344956482,
+      "solo_pair": 0.9945833333333334
+     },
+     "bypass_follows": 0.36125,
+     "contribution_sum_error": 0.001079809343948357,
+     "count": 2400,
+     "never": {
+      "bypass": 0.6775267992707943,
+      "count": 1191,
+      "state": 0.3225295710504326
+     },
+     "shared": 0.7741666666666667,
+     "stale": {
+      "bypass": 0.6769615548166766,
+      "count": 397,
+      "state": 0.3230982744599632
+     },
+     "state": {
+      "material": 0.7741666666666667,
+      "mean": 0.3203001807375987,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.10737265317035938,
+      "solo_pair": 0.7195833333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.982421875,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5242892497946072,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17499681903223532,
+      "solo_pair": 0.9772135416666666
+     },
+     "bypass_follows": 0.017578125,
+     "contribution_sum_error": 0.003977433350067949,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5239705110448918,
+      "count": 1152,
+      "state": 0.47599580754285875
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5252454660437537,
+      "count": 384,
+      "state": 0.4747067508976976
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4756735433815685,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15831289140206886,
+      "solo_pair": 0.94140625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9401041666666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6427223056882437,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.21460123756210803,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.059895833333333336,
+     "contribution_sum_error": 0.003203144425552029,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6426390650525525,
+      "count": 1152,
+      "state": 0.357380841827409
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.6429720275953178,
+      "count": 384,
+      "state": 0.35704146717137425
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.3572959981634003,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.11874144690861992,
+      "solo_pair": 0.8463541666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7161458333333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6625709620294592,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.22126215386499407,
+      "solo_pair": 0.9973958333333334
+     },
+     "bypass_follows": 0.2838541666666667,
+     "contribution_sum_error": 0.004185074156540347,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6624682218082023,
+      "count": 1152,
+      "state": 0.33737061500968946
+     },
+     "shared": 0.81640625,
+     "stale": {
+      "bypass": 0.6628791826932301,
+      "count": 384,
+      "state": 0.3370844599881804
+     },
+     "state": {
+      "material": 0.81640625,
+      "mean": 0.33729907625431216,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.11199602435765521,
+      "solo_pair": 0.6764322916666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.95703125,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5916935035663848,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19707129197506557,
+      "solo_pair": 0.984375
+     },
+     "bypass_follows": 0.04296875,
+     "contribution_sum_error": 0.0031818430868766345,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5914533763517957,
+      "count": 1152,
+      "state": 0.4084972932888237
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.592413885210152,
+      "count": 384,
+      "state": 0.40749050497855294
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.40824559621125606,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13621598802457693,
+      "solo_pair": 0.79296875
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.96942138671875,
+    "keep": 0.9991413852318259,
+    "write": 0.7969269102990033
+   },
+   "state_gate": false
+  }
+ },
+ "3452309": {
+  "joint": {
+   "bypass": {
+    "acc": 0.9984130859375,
+    "keep": 1.0,
+    "write": 0.988831615120275
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.39617760812487235,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13135871345199568,
+      "solo_pair": 0.986734693877551
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.000702689061716999,
+     "count": 3920,
+     "never": {
+      "bypass": 0.396259876228132,
+      "count": 2364,
+      "state": 0.603756988680345
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3962547693161216,
+      "count": 788,
+      "state": 0.6037570566884942
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6038277084611053,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2020006239996713,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.49091543630289103,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16367401121457595,
+      "solo_pair": 0.9761690647482014
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007577377287111275,
+     "count": 2224,
+     "never": {
+      "bypass": 0.49060757802181326,
+      "count": 1092,
+      "state": 0.5093430244974708
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.49046483437537386,
+      "count": 364,
+      "state": 0.5094882989456134
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.50902898649046,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16967786834580692,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4721788796635665,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15737998046007462,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001863331806810864,
+     "count": 1536,
+     "never": {
+      "bypass": 0.47215701322256365,
+      "count": 1152,
+      "state": 0.5278161440132888
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.472244478986575,
+      "count": 384,
+      "state": 0.5277307556172182
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5277947969142712,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17596331410493535,
+      "solo_pair": 0.9908854166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.42656992890480133,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14218264929097105,
+      "solo_pair": 0.9498697916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004140714826532554,
+     "count": 1536,
+     "never": {
+      "bypass": 0.42659222843165673,
+      "count": 1152,
+      "state": 0.5733165037658979
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.42650303032423537,
+      "count": 384,
+      "state": 0.5733956300869272
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5733362853461551,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1911486100113784,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.41810439285489825,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13938805378817434,
+      "solo_pair": 0.9798177083333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002756530463078777,
+     "count": 1536,
+     "never": {
+      "bypass": 0.41809686334243373,
+      "count": 1152,
+      "state": 0.5819324910090222
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4181269813922916,
+      "count": 384,
+      "state": 0.5818992898462797
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5819241907183366,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19395484142321429,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.41590654979798164,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13862108724900732,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0028520242511991256,
+     "count": 1536,
+     "never": {
+      "bypass": 0.41598956698226003,
+      "count": 1152,
+      "state": 0.5840385543348897
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.41565749824514625,
+      "count": 384,
+      "state": 0.5843712247708158
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5841217219438711,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1947241706840436,
+      "solo_pair": 0.9986979166666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99951171875,
+    "keep": 0.9994308480364257,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9991455078125,
+    "keep": 1.0,
+    "write": 0.9939862542955327
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9931122448979591,
+     "bypass": {
+      "material": 0.9997448979591836,
+      "mean": 0.48818167120269274,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16254602325430986,
+      "solo_pair": 0.9951530612244898
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0011931339462931678,
+     "count": 3920,
+     "never": {
+      "bypass": 0.4885721222101082,
+      "count": 2364,
+      "state": 0.511405477757122
+     },
+     "shared": 0.9997448979591836,
+     "stale": {
+      "bypass": 0.48946174116015656,
+      "count": 788,
+      "state": 0.5105128586560158
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5117923295904971,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1707780613949604,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0068877551020408165
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9968525179856115,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4964794368542786,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1656803942302618,
+      "solo_pair": 0.9959532374100719
+     },
+     "bypass_follows": 0.0004496402877697842,
+     "contribution_sum_error": 0.0013032702611939229,
+     "count": 2224,
+     "never": {
+      "bypass": 0.4964160948909692,
+      "count": 1092,
+      "state": 0.5035043010143577
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.49491378038492007,
+      "count": 364,
+      "state": 0.50502578976423
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5034563381391102,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16763038950237918,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.002697841726618705
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5274740715403534,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17564678515026144,
+      "solo_pair": 0.9986979166666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00408820573543589,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5269641356578877,
+      "count": 1152,
+      "state": 0.4730736639059485
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5290038791877504,
+      "count": 384,
+      "state": 0.4710393567131108
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.47256508710773915,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15765558039788988,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9921875,
+     "bypass": {
+      "material": 0.9993489583333334,
+      "mean": 0.43835606245930886,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14647320540237954,
+      "solo_pair": 0.9811197916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003816386817043882,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4378893515910811,
+      "count": 1152,
+      "state": 0.5620288218945757
+     },
+     "shared": 0.9993489583333334,
+     "stale": {
+      "bypass": 0.43975619506399216,
+      "count": 384,
+      "state": 0.5600984073892203
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5615462182682369,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18677601204763075,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0078125
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4506611335027733,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1503491418948661,
+      "solo_pair": 0.994140625
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.005778590540151063,
+     "count": 1536,
+     "never": {
+      "bypass": 0.45043393118854663,
+      "count": 1152,
+      "state": 0.5495288542901705
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45134274044545347,
+      "count": 384,
+      "state": 0.5486797975021857
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5493165900931744,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18294169720840484,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5126047382980076,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1700925962081298,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00481305530136078,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5117081437443783,
+      "count": 1152,
+      "state": 0.48831410744579107
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.515294521958895,
+      "count": 384,
+      "state": 0.4847325811442282
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.48741872587040036,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16319272754560937,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99993896484375,
+    "keep": 0.9999288560045532,
+    "write": 1.0
+   },
+   "state_gate": true
+  }
+ },
+ "3452310": {
+  "joint": {
+   "bypass": {
+    "acc": 0.947509765625,
+    "keep": 1.0,
+    "write": 0.6228070175438597
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9871244635193133,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.39704280254904,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13285940722541417,
+      "solo_pair": 0.5708154506437768
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00030153478976258086,
+     "count": 3728,
+     "never": {
+      "bypass": 0.3968839706486913,
+      "count": 2238,
+      "state": 0.6031091823496828
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3968793590972049,
+      "count": 746,
+      "state": 0.6031141986974775
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.602948649115167,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20046861970276705,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.012875536480686695
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4596380039108697,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1534759274272719,
+      "solo_pair": 0.6600719424460432
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00027887097596801524,
+     "count": 2224,
+     "never": {
+      "bypass": 0.45787812137871586,
+      "count": 1110,
+      "state": 0.5421214256507315
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4578947008546073,
+      "count": 370,
+      "state": 0.542106709788517
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.540369558609827,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17984969175444818,
+      "solo_pair": 0.9190647482014388
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3605492517930342,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12019163472033899,
+      "solo_pair": 0.6380208333333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0015767461595657117,
+     "count": 1536,
+     "never": {
+      "bypass": 0.36055052792977565,
+      "count": 1152,
+      "state": 0.6394287400250848
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.36054542338281,
+      "count": 384,
+      "state": 0.6394316367384705
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6394294642034312,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2131278880002009,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.45411310257765364,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15134428021755855,
+      "solo_pair": 0.8333333333333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0012839465124274696,
+     "count": 1536,
+     "never": {
+      "bypass": 0.45411225695037605,
+      "count": 1152,
+      "state": 0.5458990652525526
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45411563945948624,
+      "count": 384,
+      "state": 0.5458924156214292
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5458974028447718,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1819707096674004,
+      "solo_pair": 0.8932291666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.47478046761305986,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15823769133968527,
+      "solo_pair": 0.6197916666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008586860290387133,
+     "count": 1536,
+     "never": {
+      "bypass": 0.47477803888635567,
+      "count": 1152,
+      "state": 0.5252101502967438
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4747877537931727,
+      "count": 384,
+      "state": 0.5252031346367221
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5252083963817383,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1750792329953066,
+      "solo_pair": 0.8046875
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.39861112097346446,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1328614296058603,
+      "solo_pair": 0.3697916666666667
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008580668302027306,
+     "count": 1536,
+     "never": {
+      "bypass": 0.3986132236189312,
+      "count": 1152,
+      "state": 0.6014013099741558
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.39860481303706435,
+      "count": 384,
+      "state": 0.6014134794024644
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.601404352331233,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20046311411923587,
+      "solo_pair": 0.92578125
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.955810546875,
+    "keep": 0.948667044809983,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.98223876953125,
+    "keep": 0.9999290981281905,
+    "write": 0.8728070175438597
+   },
+   "bypass_gate": false,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7958690987124464,
+     "bypass": {
+      "material": 0.9855150214592274,
+      "mean": 0.5647151485492968,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18937487159613317,
+      "solo_pair": 0.8857296137339056
+     },
+     "bypass_follows": 0.17542918454935622,
+     "contribution_sum_error": 0.001820830132925555,
+     "count": 3728,
+     "never": {
+      "bypass": 0.5633389059087822,
+      "count": 2238,
+      "state": 0.43662473245926514
+     },
+     "shared": 0.8827789699570815,
+     "stale": {
+      "bypass": 0.5636905399800446,
+      "count": 746,
+      "state": 0.436263107570758
+     },
+     "state": {
+      "material": 0.8972639484978541,
+      "mean": 0.4352791145412526,
+      "positive": 0.9943669527896996,
+      "reverse": 0.005633047210300429,
+      "sham": -0.14392271593146375,
+      "solo_pair": 0.7113733905579399
+     },
+     "state_follows": 0.028701716738197425
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8381294964028777,
+     "bypass": {
+      "material": 0.9847122302158273,
+      "mean": 0.5572404736360823,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18671376450629262,
+      "solo_pair": 0.8714028776978417
+     },
+     "bypass_follows": 0.12455035971223022,
+     "contribution_sum_error": 0.0017527469904485837,
+     "count": 2224,
+     "never": {
+      "bypass": 0.5536861391364061,
+      "count": 1110,
+      "state": 0.44636671147800316
+     },
+     "shared": 0.9150179856115108,
+     "stale": {
+      "bypass": 0.5535650338029636,
+      "count": 370,
+      "state": 0.4464837996431358
+     },
+     "state": {
+      "material": 0.9303057553956835,
+      "mean": 0.44279937859732976,
+      "positive": 0.997751798561151,
+      "reverse": 0.0022482014388489208,
+      "sham": -0.14656693104409885,
+      "solo_pair": 0.6218525179856115
+     },
+     "state_follows": 0.03732014388489208
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5529337302081688,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18397008178455787,
+      "solo_pair": 0.8899739583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004259628786878467,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5528207217491259,
+      "count": 1152,
+      "state": 0.44728763282169354
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5532727555852979,
+      "count": 384,
+      "state": 0.446879954496379
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4471857132403649,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14941838251846287,
+      "solo_pair": 0.8567708333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9876302083333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5375182225800942,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17957938390369996,
+      "solo_pair": 0.8352864583333334
+     },
+     "bypass_follows": 0.012369791666666666,
+     "contribution_sum_error": 0.005340315412046603,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5372647137921306,
+      "count": 1152,
+      "state": 0.4629555704646451
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5382787489439854,
+      "count": 384,
+      "state": 0.4618658194146785
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46268313270215344,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1538086286642016,
+      "solo_pair": 0.7845052083333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9973958333333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.56379767256968,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18782608248654872,
+      "solo_pair": 0.9446614583333334
+     },
+     "bypass_follows": 0.0026041666666666665,
+     "contribution_sum_error": 0.004157343448723427,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5640522988061716,
+      "count": 1152,
+      "state": 0.4359792790789487
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5630337938602054,
+      "count": 384,
+      "state": 0.4370761293582304
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.43625349164876903,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14551812078264845,
+      "solo_pair": 0.8287760416666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.955078125,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5750093931944847,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19058395246008972,
+      "solo_pair": 0.80859375
+     },
+     "bypass_follows": 0.044921875,
+     "contribution_sum_error": 0.005795402545964556,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5748534531572249,
+      "count": 1152,
+      "state": 0.42492225265407924
+     },
+     "shared": 0.9921875,
+     "stale": {
+      "bypass": 0.5754772133062644,
+      "count": 384,
+      "state": 0.4242011485534917
+     },
+     "state": {
+      "material": 0.9921875,
+      "mean": 0.4247419766289324,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14272516255306614,
+      "solo_pair": 0.6276041666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.8138427734375,
+    "keep": 0.7843874078275667,
+    "write": 0.9960526315789474
+   },
+   "state_gate": false
+  }
+ },
+ "3452311": {
+  "joint": {
+   "bypass": {
+    "acc": 0.99359130859375,
+    "keep": 0.9966101694915255,
+    "write": 0.9743705035971223
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9824134199134199,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4193131644674929,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13876829809873215,
+      "solo_pair": 0.9502164502164502
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0004377525579570829,
+     "count": 3696,
+     "never": {
+      "bypass": 0.41833507566019196,
+      "count": 2205,
+      "state": 0.5816846163814741
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.41820009374763667,
+      "count": 735,
+      "state": 0.5818220165349458
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5807037687531578,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19457976919956013,
+      "solo_pair": 0.9924242424242424
+     },
+     "state_follows": 0.017586580086580088
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8180272108843537,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5745295812558437,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19093561737598655,
+      "solo_pair": 0.953656462585034
+     },
+     "bypass_follows": 0.18197278911564627,
+     "contribution_sum_error": 0.0005181127399984664,
+     "count": 2352,
+     "never": {
+      "bypass": 0.576686211222874,
+      "count": 1197,
+      "state": 0.4233164762187531
+     },
+     "shared": 0.8784013605442177,
+     "stale": {
+      "bypass": 0.576605343207873,
+      "count": 399,
+      "state": 0.4233954513376563
+     },
+     "state": {
+      "material": 0.8784013605442177,
+      "mean": 0.4254716294300743,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14240869113272478,
+      "solo_pair": 0.798469387755102
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9134114583333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.551955850434076,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18400357926924668,
+      "solo_pair": 0.986328125
+     },
+     "bypass_follows": 0.08658854166666667,
+     "contribution_sum_error": 0.0012903359637002065,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5519668816998045,
+      "count": 1152,
+      "state": 0.4480879878924028
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5519227566368907,
+      "count": 384,
+      "state": 0.44813641529564946
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4481000947432145,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14936737707672978,
+      "solo_pair": 0.9479166666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44606201798977424,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14868783110839692,
+      "solo_pair": 0.951171875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001115540230732126,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4460315222287076,
+      "count": 1152,
+      "state": 0.5539990799273729
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4461535052729741,
+      "count": 384,
+      "state": 0.5538831825102867
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5539701055731013,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18465696862984834,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3810535388076386,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12703051416345523,
+      "solo_pair": 0.9557291666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0013310145328906398,
+     "count": 1536,
+     "never": {
+      "bypass": 0.38106659756265837,
+      "count": 1152,
+      "state": 0.6188828759536421
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3810143625425791,
+      "count": 384,
+      "state": 0.6189442736329506
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6188982253734693,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20628113569620676,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4454533090722237,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14848868573612814,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0013085227318041515,
+     "count": 1536,
+     "never": {
+      "bypass": 0.44544560010488077,
+      "count": 1152,
+      "state": 0.5545987318591893
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4454764359742523,
+      "count": 384,
+      "state": 0.5545693907219175
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5545913965748713,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18485508073425072,
+      "solo_pair": 0.9993489583333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.98291015625,
+    "keep": 0.980225988700565,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.99420166015625,
+    "keep": 0.9966807909604519,
+    "write": 0.9784172661870504
+   },
+   "bypass_gate": false,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8614718614718615,
+     "bypass": {
+      "material": 0.9994588744588745,
+      "mean": 0.557712388502395,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18379035914832667,
+      "solo_pair": 0.9745670995670995
+     },
+     "bypass_follows": 0.1333874458874459,
+     "contribution_sum_error": 0.0016563502665308816,
+     "count": 3696,
+     "never": {
+      "bypass": 0.5594715575593276,
+      "count": 2205,
+      "state": 0.4405445756789173
+     },
+     "shared": 0.9142316017316018,
+     "stale": {
+      "bypass": 0.5571191921573251,
+      "count": 735,
+      "state": 0.44289865731599576
+     },
+     "state": {
+      "material": 0.9147727272727273,
+      "mean": 0.4423158970450883,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14951047627029934,
+      "solo_pair": 0.8885281385281385
+     },
+     "state_follows": 0.005140692640692641
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.826530612244898,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5923607367867934,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19993479236889689,
+      "solo_pair": 0.9740646258503401
+     },
+     "bypass_follows": 0.17304421768707484,
+     "contribution_sum_error": 0.0020583356317841472,
+     "count": 2352,
+     "never": {
+      "bypass": 0.587212012730252,
+      "count": 1197,
+      "state": 0.4127119208103846
+     },
+     "shared": 0.8903061224489796,
+     "stale": {
+      "bypass": 0.5889511282148701,
+      "count": 399,
+      "state": 0.41097012285570267
+     },
+     "state": {
+      "material": 0.8903061224489796,
+      "mean": 0.4075561682982021,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1333139918655846,
+      "solo_pair": 0.8698979591836735
+     },
+     "state_follows": 0.00042517006802721087
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.8600260416666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5948031460566388,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19821729160141502,
+      "solo_pair": 0.9407552083333334
+     },
+     "bypass_follows": 0.13997395833333334,
+     "contribution_sum_error": 0.005556053598499311,
+     "count": 1536,
+     "never": {
+      "bypass": 0.59470896375843,
+      "count": 1152,
+      "state": 0.40538622489883913
+     },
+     "shared": 0.953125,
+     "stale": {
+      "bypass": 0.595085692951265,
+      "count": 384,
+      "state": 0.4049682159162468
+     },
+     "state": {
+      "material": 0.953125,
+      "mean": 0.40528172265319107,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13521501074944034,
+      "solo_pair": 0.845703125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.880859375,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6096422254467116,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20312421574870468,
+      "solo_pair": 0.9915364583333334
+     },
+     "bypass_follows": 0.119140625,
+     "contribution_sum_error": 0.0046525251990066074,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6096670729934329,
+      "count": 1152,
+      "state": 0.3902928859918279
+     },
+     "shared": 0.9830729166666666,
+     "stale": {
+      "bypass": 0.6095676828065478,
+      "count": 384,
+      "state": 0.3903860119019132
+     },
+     "state": {
+      "material": 0.9830729166666666,
+      "mean": 0.3903161674693492,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13015803004670465,
+      "solo_pair": 0.8587239583333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5108994736346283,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1700638587083827,
+      "solo_pair": 0.9778645833333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0050696633259534885,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5106211007148581,
+      "count": 1152,
+      "state": 0.4893301645331953
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.511734592393939,
+      "count": 384,
+      "state": 0.4881670388021789
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.48903938310044115,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16318427380530923,
+      "solo_pair": 0.927734375
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5006340662711201,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1673064299295728,
+      "solo_pair": 0.98046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003972223179080747,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5012284962134487,
+      "count": 1152,
+      "state": 0.4986311807181939
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.49885077644413417,
+      "count": 384,
+      "state": 0.5010336651724612
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.49923180183176075,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1660101506006583,
+      "solo_pair": 0.9485677083333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.96795654296875,
+    "keep": 0.971045197740113,
+    "write": 0.9482913669064749
+   },
+   "state_gate": false
+  }
+ },
+ "3452312": {
+  "joint": {
+   "bypass": {
+    "acc": 0.9979248046875,
+    "keep": 1.0,
+    "write": 0.9850877192982456
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9418103448275862,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3879112710901028,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12909073625540202,
+      "solo_pair": 0.9951508620689655
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008489470096014751,
+     "count": 3712,
+     "never": {
+      "bypass": 0.38982257596425096,
+      "count": 2220,
+      "state": 0.6101266903626077
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3897844032329781,
+      "count": 740,
+      "state": 0.6101609560583396
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6120354528647016,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20424335370140664,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.05818965517241379
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44452207660030457,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14769817032225835,
+      "solo_pair": 0.9782986111111112
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0008482959746622942,
+     "count": 2304,
+     "never": {
+      "bypass": 0.44322666446213266,
+      "count": 1164,
+      "state": 0.5567264079982047
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4432833176633833,
+      "count": 388,
+      "state": 0.5566686178524526
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5554188610713936,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1856415657925429,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.34372779832053535,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.11455982467838383,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0029008506564545122,
+     "count": 1536,
+     "never": {
+      "bypass": 0.3437225425611049,
+      "count": 1152,
+      "state": 0.6561769190635478
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.34374356559882696,
+      "count": 384,
+      "state": 0.6561654544620795
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6561740529131806,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2187696953357354,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3877979791974621,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12920618407352444,
+      "solo_pair": 0.9609375
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0024129207575301903,
+     "count": 1536,
+     "never": {
+      "bypass": 0.3878476725799078,
+      "count": 1152,
+      "state": 0.6121115033527456
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.38764889905012495,
+      "count": 384,
+      "state": 0.6123188480188181
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6121633395192637,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20408339137048137,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.44964768458152954,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1500252947316081,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002556894101497953,
+     "count": 1536,
+     "never": {
+      "bypass": 0.44968178816602106,
+      "count": 1152,
+      "state": 0.5502456534227237
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4495453738280549,
+      "count": 384,
+      "state": 0.5503936933801755
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5502826634120866,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18329391211479354,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.36395169153639745,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12130024317279638,
+      "solo_pair": 0.9908854166666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0016621377572895168,
+     "count": 1536,
+     "never": {
+      "bypass": 0.363949719491922,
+      "count": 1152,
+      "state": 0.6359639340964403
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.3639576076698239,
+      "count": 384,
+      "state": 0.6359501510081552
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6359604883243689,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.21200074162031646,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9970703125,
+    "keep": 0.996596710153148,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9501616379310345,
+     "bypass": {
+      "material": 0.9986530172413793,
+      "mean": 0.5365074945716009,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17837917707917336,
+      "solo_pair": 0.9946120689655172
+     },
+     "bypass_follows": 0.044989224137931036,
+     "contribution_sum_error": 0.0022624615586958052,
+     "count": 3712,
+     "never": {
+      "bypass": 0.5381563509972933,
+      "count": 2220,
+      "state": 0.4617775915301284
+     },
+     "shared": 0.9822198275862069,
+     "stale": {
+      "bypass": 0.5362594877800446,
+      "count": 740,
+      "state": 0.46367688909870375
+     },
+     "state": {
+      "material": 0.9835668103448276,
+      "mean": 0.4634377084165727,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15493406230617945,
+      "solo_pair": 0.9011314655172413
+     },
+     "state_follows": 0.004849137931034483
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9578993055555556,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5439084742523786,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18209004733600112,
+      "solo_pair": 0.9969618055555556
+     },
+     "bypass_follows": 0.0390625,
+     "contribution_sum_error": 0.001630504032566149,
+     "count": 2304,
+     "never": {
+      "bypass": 0.5434652914398523,
+      "count": 1164,
+      "state": 0.456618146400231
+     },
+     "shared": 0.9852430555555556,
+     "stale": {
+      "bypass": 0.5410443838047323,
+      "count": 388,
+      "state": 0.4590188073921918
+     },
+     "state": {
+      "material": 0.9852430555555556,
+      "mean": 0.45618488481777775,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15125100444441258,
+      "solo_pair": 0.9088541666666666
+     },
+     "state_follows": 0.0030381944444444445
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4541202183909298,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15133285002522792,
+      "solo_pair": 0.9889322916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00522337804792361,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4537720370122721,
+      "count": 1152,
+      "state": 0.5459677710574247
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.455164762526903,
+      "count": 384,
+      "state": 0.5445633247507143
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5456166594807471,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18191940371995638,
+      "solo_pair": 0.9733072916666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9576822916666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5952827109092637,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19823379124950044,
+      "solo_pair": 0.998046875
+     },
+     "bypass_follows": 0.042317708333333336,
+     "contribution_sum_error": 0.005264787113915204,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5952320336300465,
+      "count": 1152,
+      "state": 0.4046255403588799
+     },
+     "shared": 0.9934895833333334,
+     "stale": {
+      "bypass": 0.595434742746915,
+      "count": 384,
+      "state": 0.40439654793722873
+     },
+     "state": {
+      "material": 0.9934895833333334,
+      "mean": 0.4045682922534671,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13504432229734245,
+      "solo_pair": 0.8098958333333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.978515625,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5937629271105863,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1978952408347894,
+      "solo_pair": 0.99609375
+     },
+     "bypass_follows": 0.021484375,
+     "contribution_sum_error": 0.005054908460945695,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5935762620768288,
+      "count": 1152,
+      "state": 0.40661086506256694
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5943229222118586,
+      "count": 384,
+      "state": 0.4059037384862878
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4064340834184972,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13547658197735699,
+      "solo_pair": 0.8424479166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.49969564134976996,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16656711599134474,
+      "solo_pair": 0.9915364583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004352050839914634,
+     "count": 1536,
+     "never": {
+      "bypass": 0.49955747508113685,
+      "count": 1152,
+      "state": 0.5004870709751364
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5001101401556692,
+      "count": 384,
+      "state": 0.49994633568138497
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5003518871516986,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16680255726506713,
+      "solo_pair": 0.9713541666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.9876708984375,
+    "keep": 1.0,
+    "write": 0.9114035087719298
+   },
+   "state_gate": false
+  }
+ },
+ "3452313": {
+  "joint": {
+   "bypass": {
+    "acc": 0.97833251953125,
+    "keep": 0.9747582480091013,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.42198337124453256,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14071361772583546,
+      "solo_pair": 0.9740423387096774
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0006802658314684074,
+     "count": 3968,
+     "never": {
+      "bypass": 0.4230852145750757,
+      "count": 2391,
+      "state": 0.5769016310881689
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4231473191906358,
+      "count": 797,
+      "state": 0.5768427977863667
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5780019806952746,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19261051493266498,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5120333082266257,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17098606263186023,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0006175993149910575,
+     "count": 2272,
+     "never": {
+      "bypass": 0.5166078867293523,
+      "count": 1119,
+      "state": 0.4834177346303692
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5164731415589939,
+      "count": 373,
+      "state": 0.48355061276505923
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4879814773963672,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16234027685851377,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4051744051276896,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13507921294396974,
+      "solo_pair": 0.9583333333333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0020493354506325723,
+     "count": 1536,
+     "never": {
+      "bypass": 0.40517214467277496,
+      "count": 1152,
+      "state": 0.5947425174864724
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.40518118649243345,
+      "count": 384,
+      "state": 0.5947405169549659
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5947420173535959,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19822321450500643,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4165805330401368,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13880522106397641,
+      "solo_pair": 0.98046875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0026201749685899056,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4165472508738021,
+      "count": 1152,
+      "state": 0.5835685328083164
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.41668037953914056,
+      "count": 384,
+      "state": 0.5834622813026984
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5835419699319119,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1945258399355793,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4696654182779955,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1565760212472388,
+      "solo_pair": 0.9967447916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001640353384730453,
+     "count": 1536,
+     "never": {
+      "bypass": 0.46967830942680894,
+      "count": 1152,
+      "state": 0.5302726390511507
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4696267448315548,
+      "count": 384,
+      "state": 0.5303307109955299
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5302871570372455,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17673878924294592,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.43650948784198706,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1455357722892016,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0015960748298862182,
+     "count": 1536,
+     "never": {
+      "bypass": 0.43645490321162306,
+      "count": 1152,
+      "state": 0.5635843717980821
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.43667324173307903,
+      "count": 384,
+      "state": 0.5633849827506258
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5635345245362179,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18781159270056422,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9951171875,
+    "keep": 0.9943117178612059,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9735383064516129,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.544564128717394,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1821544801774554,
+      "solo_pair": 0.993195564516129
+     },
+     "bypass_follows": 0.026461693548387098,
+     "contribution_sum_error": 0.0013697465088742256,
+     "count": 3968,
+     "never": {
+      "bypass": 0.5443536822596278,
+      "count": 2391,
+      "state": 0.45565188430526693
+     },
+     "shared": 0.9982358870967742,
+     "stale": {
+      "bypass": 0.5438705940594221,
+      "count": 797,
+      "state": 0.45611918033518817
+     },
+     "state": {
+      "material": 0.9982358870967742,
+      "mean": 0.4554491468411105,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1511596157030323,
+      "solo_pair": 0.8949092741935484
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9744718309859155,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5637730721234436,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18677079835320307,
+      "solo_pair": 0.9973591549295775
+     },
+     "bypass_follows": 0.025528169014084508,
+     "contribution_sum_error": 0.001145615222792884,
+     "count": 2272,
+     "never": {
+      "bypass": 0.5693690907647788,
+      "count": 1119,
+      "state": 0.43063179619847514
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5717879373175034,
+      "count": 373,
+      "state": 0.4282202267743904
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.43623463962522957,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1465231598721464,
+      "solo_pair": 0.8617957746478874
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4873072587689678,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16238565366263977,
+      "solo_pair": 0.9837239583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.004885478874461224,
+     "count": 1536,
+     "never": {
+      "bypass": 0.48667663745166734,
+      "count": 1152,
+      "state": 0.5132332314871277
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4891991227208692,
+      "count": 384,
+      "state": 0.5106388036207331
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5125846245205291,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1708659699518992,
+      "solo_pair": 0.953125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5509838913128621,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18359515604247742,
+      "solo_pair": 0.9934895833333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0035680296635799413,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5517063685802698,
+      "count": 1152,
+      "state": 0.44813281553579315
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5488164595106388,
+      "count": 384,
+      "state": 0.4510621941152923
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.44886516018066797,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1496807719685995,
+      "solo_pair": 0.8307291666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5446741913224576,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18159736776935867,
+      "solo_pair": 0.9954427083333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.003621641929141939,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5442376370035975,
+      "count": 1152,
+      "state": 0.45594437222170037
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5459838542790382,
+      "count": 384,
+      "state": 0.4542017986114227
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.45550872881913085,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1516995383274868,
+      "solo_pair": 0.923828125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9973958333333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5950413463741305,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19798018363945258,
+      "solo_pair": 0.986328125
+     },
+     "bypass_follows": 0.0026041666666666665,
+     "contribution_sum_error": 0.004759577963966866,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5952568000429648,
+      "count": 1152,
+      "state": 0.40480033443068403
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5943949853676279,
+      "count": 384,
+      "state": 0.4057105027129892
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4050278765012603,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1353747819104514,
+      "solo_pair": 0.7571614583333334
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.98370361328125,
+    "keep": 1.0,
+    "write": 0.8849137931034483
+   },
+   "state_gate": false
+  }
+ },
+ "3452314": {
+  "joint": {
+   "bypass": {
+    "acc": 0.999267578125,
+    "keep": 1.0,
+    "write": 0.9949494949494949
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.40993460045298463,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13765780273207887,
+      "solo_pair": 0.9969879518072289
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.000570714748619805,
+     "count": 3984,
+     "never": {
+      "bypass": 0.4101310050713024,
+      "count": 2397,
+      "state": 0.5898901492790793
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4101299176515179,
+      "count": 799,
+      "state": 0.5898885397411575
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5900871393948529,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19568019121862004,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5100004659495504,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17185088784650673,
+      "solo_pair": 0.9896551724137931
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007105385057160074,
+     "count": 2320,
+     "never": {
+      "bypass": 0.5098138054785883,
+      "count": 1149,
+      "state": 0.4902188554368599
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5096476729525146,
+      "count": 383,
+      "state": 0.49038037928113204
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.49003210454246854,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.161486006014689,
+      "solo_pair": 0.9237068965517241
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.453684841462932,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15121385845651583,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0028095169507109663,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4536598540852478,
+      "count": 1152,
+      "state": 0.5463269573912979
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.45375980359598467,
+      "count": 384,
+      "state": 0.5462291765161799
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5463025121725184,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18210291477732718,
+      "solo_pair": 0.9401041666666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4159691343898763,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13864614085911334,
+      "solo_pair": 0.9973958333333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0014763731053135665,
+     "count": 1536,
+     "never": {
+      "bypass": 0.41597568238159494,
+      "count": 1152,
+      "state": 0.5840465048722012
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4159494904147207,
+      "count": 384,
+      "state": 0.5840936147972681
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5840582823534679,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19467998678274093,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4218392599696899,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14061570819608435,
+      "solo_pair": 0.984375
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0031383904348012415,
+     "count": 1536,
+     "never": {
+      "bypass": 0.42182515431356304,
+      "count": 1152,
+      "state": 0.578189786589178
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4218815769380706,
+      "count": 384,
+      "state": 0.5781505282100289
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5781799719943906,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19269752545633279,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4533864439811636,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1511273851256434,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002274434123084479,
+     "count": 1536,
+     "never": {
+      "bypass": 0.45337517067286764,
+      "count": 1152,
+      "state": 0.5466887813967705
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4534202639060518,
+      "count": 384,
+      "state": 0.5466579472487948
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5466810728597766,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1822094053138296,
+      "solo_pair": 0.9401041666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99151611328125,
+    "keep": 0.9900770988006853,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9873046875,
+    "keep": 1.0,
+    "write": 0.9124579124579124
+   },
+   "bypass_gate": false,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9673694779116466,
+     "bypass": {
+      "material": 0.998995983935743,
+      "mean": 0.5076994169663421,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16697622852835448,
+      "solo_pair": 0.9151606425702812
+     },
+     "bypass_follows": 0.014056224899598393,
+     "contribution_sum_error": 0.002250283655421903,
+     "count": 3984,
+     "never": {
+      "bypass": 0.5090981486109131,
+      "count": 2397,
+      "state": 0.49083663839326375
+     },
+     "shared": 0.9964859437751004,
+     "stale": {
+      "bypass": 0.5089670205631179,
+      "count": 799,
+      "state": 0.4909921027627191
+     },
+     "state": {
+      "material": 0.9974899598393574,
+      "mean": 0.4922474906021801,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16635299573561427,
+      "solo_pair": 0.9066265060240963
+     },
+     "state_follows": 0.01857429718875502
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9698275862068966,
+     "bypass": {
+      "material": 0.9935344827586207,
+      "mean": 0.5249320694151038,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17733589714836961,
+      "solo_pair": 0.896551724137931
+     },
+     "bypass_follows": 0.013793103448275862,
+     "contribution_sum_error": 0.0023918536592398842,
+     "count": 2320,
+     "never": {
+      "bypass": 0.5239618835738316,
+      "count": 1149,
+      "state": 0.47606894924736665
+     },
+     "shared": 0.9922413793103448,
+     "stale": {
+      "bypass": 0.5242949965626267,
+      "count": 383,
+      "state": 0.47572318006266817
+     },
+     "state": {
+      "material": 0.9987068965517242,
+      "mean": 0.4750707845769964,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15603398621597633,
+      "solo_pair": 0.9176724137931035
+     },
+     "state_follows": 0.016379310344827588
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5043491636109493,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16790083378446619,
+      "solo_pair": 0.9680989583333334
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0051475824769031675,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5041980040166004,
+      "count": 1152,
+      "state": 0.49588437049255796
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5048026423939963,
+      "count": 384,
+      "state": 0.49525747225898975
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.495727645934166,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16550939710533843,
+      "solo_pair": 0.9752604166666666
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5537629499974625,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1850516435687659,
+      "solo_pair": 0.9264322916666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.00534683614733622,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5534294444779232,
+      "count": 1152,
+      "state": 0.4464414448528602
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5547634665560802,
+      "count": 384,
+      "state": 0.44520971957056393
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.44613351353228614,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14822846585749547,
+      "solo_pair": 0.9453125
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.943359375,
+     "bypass": {
+      "material": 0.9869791666666666,
+      "mean": 0.5085222101054923,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16972464366266835,
+      "solo_pair": 0.90234375
+     },
+     "bypass_follows": 0.009765625,
+     "contribution_sum_error": 0.00515962609693954,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5084509301100526,
+      "count": 1152,
+      "state": 0.49163066440886866
+     },
+     "shared": 0.9869791666666666,
+     "stale": {
+      "bypass": 0.5087360500918111,
+      "count": 384,
+      "state": 0.4912833038562625
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4915438242707171,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16357475562236656,
+      "solo_pair": 0.861328125
+     },
+     "state_follows": 0.046875
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9895833333333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5756568915417063,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1918590173737229,
+      "solo_pair": 0.9147135416666666
+     },
+     "bypass_follows": 0.010416666666666666,
+     "contribution_sum_error": 0.0058010479474222,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5756553336921121,
+      "count": 1152,
+      "state": 0.4244262590304433
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5756615650904887,
+      "count": 384,
+      "state": 0.4245302224418975
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4244522498833068,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14148416095400906,
+      "solo_pair": 0.8365885416666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.94793701171875,
+    "keep": 0.9391062250142775,
+    "write": 1.0
+   },
+   "state_gate": false
+  }
+ },
+ "3452315": {
+  "joint": {
+   "bypass": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4628895498031072,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15424302837114703,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0003349153047306208,
+     "count": 4144,
+     "never": {
+      "bypass": 0.4612889581720424,
+      "count": 2499,
+      "state": 0.5386899355184555
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.46125622188157067,
+      "count": 833,
+      "state": 0.5387247672929132
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.537090512021739,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1790892988970543,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9485544217687075,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.48645245661074404,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1637533612345991,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.05144557823129252,
+     "contribution_sum_error": 0.00031443403269204584,
+     "count": 2352,
+     "never": {
+      "bypass": 0.48596272644817684,
+      "count": 1155,
+      "state": 0.5140332393301583
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.485960276797506,
+      "count": 385,
+      "state": 0.5140328222685124
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5135365431247138,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16958036682038932,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4928757063101141,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16429612194153076,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0005024088228138268,
+     "count": 1536,
+     "never": {
+      "bypass": 0.49285205734525406,
+      "count": 1152,
+      "state": 0.5071187004915108
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4929466532046943,
+      "count": 384,
+      "state": 0.5070312955986884
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5070968492683051,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16902693569529034,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.42393908958490445,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14131562328948843,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0005497326877930142,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4239392194852713,
+      "count": 1152,
+      "state": 0.5760521658384246
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4239386998838041,
+      "count": 384,
+      "state": 0.5760517197112801
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5760520543066384,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1920132210113714,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.47245289422145414,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15748089153329883,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.000493262958044749,
+     "count": 1536,
+     "never": {
+      "bypass": 0.47243221978283995,
+      "count": 1152,
+      "state": 0.5275951021488553
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.47251491753729685,
+      "count": 384,
+      "state": 0.5275127645114077
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5275745177394935,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17585597036669923,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4311954060744452,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1437312995393715,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0006653700953793695,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4312019702612273,
+      "count": 1152,
+      "state": 0.5687524425082631
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4311757135140986,
+      "count": 384,
+      "state": 0.5687781903140917
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5687588794597201,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18958857828647616,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 1.0,
+    "keep": 1.0,
+    "write": 1.0
+   },
+   "state_gate": true
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.989501953125,
+    "keep": 0.9886949055523755,
+    "write": 0.9941860465116279
+   },
+   "bypass_gate": true,
+   "conflict_gate": false,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7386583011583011,
+     "bypass": {
+      "material": 0.9968629343629344,
+      "mean": 0.6632886147243424,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.22168403840595774,
+      "solo_pair": 0.9968629343629344
+     },
+     "bypass_follows": 0.25506756756756754,
+     "contribution_sum_error": 0.0017416082244472442,
+     "count": 4144,
+     "never": {
+      "bypass": 0.6631737393691337,
+      "count": 2499,
+      "state": 0.33682580684434477
+     },
+     "shared": 0.8351833976833977,
+     "stale": {
+      "bypass": 0.6634546187118061,
+      "count": 833,
+      "state": 0.33654071775640493
+     },
+     "state": {
+      "material": 0.8383204633204633,
+      "mean": 0.3367118954456169,
+      "positive": 0.9855212355212355,
+      "reverse": 0.01447876447876448,
+      "sham": -0.11165635229711861,
+      "solo_pair": 0.7345559845559846
+     },
+     "state_follows": 0.006274131274131274
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.7385204081632653,
+     "bypass": {
+      "material": 0.9931972789115646,
+      "mean": 0.6210731055713818,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20728707074155947,
+      "solo_pair": 0.9919217687074829
+     },
+     "bypass_follows": 0.23979591836734693,
+     "contribution_sum_error": 0.0016594523192482447,
+     "count": 2352,
+     "never": {
+      "bypass": 0.6211971850481113,
+      "count": 1155,
+      "state": 0.3787692783989852
+     },
+     "shared": 0.8210034013605442,
+     "stale": {
+      "bypass": 0.6203328681710844,
+      "count": 385,
+      "state": 0.37963192934192763
+     },
+     "state": {
+      "material": 0.8278061224489796,
+      "mean": 0.3788609500797175,
+      "positive": 0.9821428571428571,
+      "reverse": 0.017857142857142856,
+      "sham": -0.12603053249908,
+      "solo_pair": 0.7355442176870748
+     },
+     "state_follows": 0.021683673469387755
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9212239583333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5939642076658306,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.19741729076175285,
+      "solo_pair": 0.9798177083333334
+     },
+     "bypass_follows": 0.07877604166666667,
+     "contribution_sum_error": 0.004298361302970344,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5940026139637536,
+      "count": 1152,
+      "state": 0.4057988883005865
+     },
+     "shared": 0.9759114583333334,
+     "stale": {
+      "bypass": 0.5938489887720616,
+      "count": 384,
+      "state": 0.40589974081297625
+     },
+     "state": {
+      "material": 0.9759114583333334,
+      "mean": 0.4058241014286839,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1358295814200075,
+      "solo_pair": 0.765625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9830729166666666,
+     "bypass": {
+      "material": 0.9993489583333334,
+      "mean": 0.6092393854570043,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2023966215589498,
+      "solo_pair": 0.982421875
+     },
+     "bypass_follows": 0.012369791666666666,
+     "contribution_sum_error": 0.00489085427135727,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6093892222420908,
+      "count": 1152,
+      "state": 0.3905679953134067
+     },
+     "shared": 0.9993489583333334,
+     "stale": {
+      "bypass": 0.6087898751017448,
+      "count": 384,
+      "state": 0.39105851377450457
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.39069062492868106,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1309246516907859,
+      "solo_pair": 0.7877604166666666
+     },
+     "state_follows": 0.004557291666666667
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9557291666666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.6058726867984046,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.20159207197303808,
+      "solo_pair": 0.9518229166666666
+     },
+     "bypass_follows": 0.044270833333333336,
+     "contribution_sum_error": 0.004666261419969953,
+     "count": 1536,
+     "never": {
+      "bypass": 0.6058671322804509,
+      "count": 1152,
+      "state": 0.3940698542029402
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.6058893503522654,
+      "count": 384,
+      "state": 0.39416463519819817
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.39409354945175473,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13175533520394442,
+      "solo_pair": 0.755859375
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.986328125,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.534524318923137,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17837414907623203,
+      "solo_pair": 0.978515625
+     },
+     "bypass_follows": 0.013671875,
+     "contribution_sum_error": 0.0043073485591564875,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5345967676044842,
+      "count": 1152,
+      "state": 0.4654337510764164
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.5343069728790953,
+      "count": 384,
+      "state": 0.46577289047920956
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4655185359271146,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15505402765654133,
+      "solo_pair": 0.90625
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": false,
+   "state": {
+    "acc": 0.94439697265625,
+    "keep": 0.9587149398969662,
+    "write": 0.8612956810631229
+   },
+   "state_gate": false
+  }
+ },
+ "3452316": {
+  "joint": {
+   "bypass": {
+    "acc": 0.9990234375,
+    "keep": 1.0,
+    "write": 0.9927797833935018
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9757709251101322,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.47952282663199547,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15738783838473394,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0007465307030936064,
+     "count": 3632,
+     "never": {
+      "bypass": 0.47913064055490673,
+      "count": 2163,
+      "state": 0.5208441942334586
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.47926885072870534,
+      "count": 721,
+      "state": 0.5207080689542806
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.52046312398596,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17592901645959938,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.024229074889867842
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.48764747292089744,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16144968009266533,
+      "solo_pair": 0.9863945578231292
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.000512377471962866,
+     "count": 2352,
+     "never": {
+      "bypass": 0.4886936469730282,
+      "count": 1203,
+      "state": 0.5113793511760394
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4886522915908124,
+      "count": 401,
+      "state": 0.5114155648610957
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5124181839804909,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17187111229877242,
+      "solo_pair": 0.9523809523809523
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5318145585662674,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17726966827821802,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.002154432598105549,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5318068147577052,
+      "count": 1152,
+      "state": 0.46820292396765084
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.531837789991954,
+      "count": 384,
+      "state": 0.46815022724912575
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.46818974978801947,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1560418964657407,
+      "solo_pair": 0.8704427083333334
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.3613742113560728,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.12045770454594297,
+      "solo_pair": 0.9947916666666666
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0016952990090592923,
+     "count": 1536,
+     "never": {
+      "bypass": 0.36139283164428543,
+      "count": 1152,
+      "state": 0.6386939961717698
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.36131835049143496,
+      "count": 384,
+      "state": 0.6387541400002162
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.6387090321288814,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.2128610916965766,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.4419068923550504,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14731391411152786,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0019535483531480935,
+     "count": 1536,
+     "never": {
+      "bypass": 0.4418705759016382,
+      "count": 1152,
+      "state": 0.5581608282701153
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.44201584171528663,
+      "count": 384,
+      "state": 0.5580316861814519
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5581285427479494,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18600360390542517,
+      "solo_pair": 0.9765625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 1.0,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.43724366685327426,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14574767837313748,
+      "solo_pair": 0.984375
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.001543805447267399,
+     "count": 1536,
+     "never": {
+      "bypass": 0.43723990236189636,
+      "count": 1152,
+      "state": 0.562773170816639
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.4372549603274083,
+      "count": 384,
+      "state": 0.5627734090904561
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.5627732303850933,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1875826684064701,
+      "solo_pair": 1.0
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.99249267578125,
+    "keep": 0.991318464144551,
+    "write": 1.0
+   },
+   "state_gate": false
+  },
+  "reward": {
+   "bypass": {
+    "acc": 0.9993896484375,
+    "keep": 1.0,
+    "write": 0.9954873646209387
+   },
+   "bypass_gate": true,
+   "conflict_gate": true,
+   "external": 1.0,
+   "roles": [
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9620044052863436,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5400869717192429,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.17996275723982683,
+      "solo_pair": 0.9961453744493393
+     },
+     "bypass_follows": 0.03716960352422907,
+     "contribution_sum_error": 0.0012015393379520845,
+     "count": 3632,
+     "never": {
+      "bypass": 0.538079049649291,
+      "count": 2163,
+      "state": 0.4620454853792819
+     },
+     "shared": 0.9887114537444934,
+     "stale": {
+      "bypass": 0.5372618847980491,
+      "count": 721,
+      "state": 0.4628745165810245
+     },
+     "state": {
+      "material": 0.9887114537444934,
+      "mean": 0.460033205578596,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15341104628317712,
+      "solo_pair": 0.9782488986784141
+     },
+     "state_follows": 0.0008259911894273128
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9693877551020408,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5446205254197516,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18126170179214218,
+      "solo_pair": 0.9948979591836735
+     },
+     "bypass_follows": 0.02891156462585034,
+     "contribution_sum_error": 0.0010173637548409609,
+     "count": 2352,
+     "never": {
+      "bypass": 0.5470751246046897,
+      "count": 1203,
+      "state": 0.45298539595371007
+     },
+     "shared": 0.9940476190476191,
+     "stale": {
+      "bypass": 0.5475321138362753,
+      "count": 401,
+      "state": 0.4525343687210823
+     },
+     "state": {
+      "material": 0.9940476190476191,
+      "mean": 0.4554478506567663,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.15208529733692464,
+      "solo_pair": 0.9783163265306123
+     },
+     "state_follows": 0.0017006802721088435
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9869791666666666,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5640625635227038,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1876153234279485,
+      "solo_pair": 0.9947916666666666
+     },
+     "bypass_follows": 0.013020833333333334,
+     "contribution_sum_error": 0.003886460710928352,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5640020740833693,
+      "count": 1152,
+      "state": 0.4361679269088363
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.564244031840707,
+      "count": 384,
+      "state": 0.4359247752311917
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.43610713898942527,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.14579129996144993,
+      "solo_pair": 0.951171875
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.994140625,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.501635505964742,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16756084786598077,
+      "solo_pair": 0.9921875
+     },
+     "bypass_follows": 0.0,
+     "contribution_sum_error": 0.0032455129852242415,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5017573938138108,
+      "count": 1152,
+      "state": 0.4983031828689292
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.501269842417536,
+      "count": 384,
+      "state": 0.49872646235166185
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.49840900273961236,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.16577538150364388,
+      "solo_pair": 0.9928385416666666
+     },
+     "state_follows": 0.005859375
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9641927083333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5984954221187987,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1992542974393252,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.035807291666666664,
+     "contribution_sum_error": 0.004294043387096158,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5992221017464222,
+      "count": 1152,
+      "state": 0.4009083451556888
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.596315383235928,
+      "count": 384,
+      "state": 0.4038389312746474
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.40164099168542844,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.13413009404762768,
+      "solo_pair": 0.97265625
+     },
+     "state_follows": 0.0
+    },
+    {
+     "both_keep": 0.0,
+     "both_write": 0.9876302083333334,
+     "bypass": {
+      "material": 1.0,
+      "mean": 0.5643892005637189,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.18816758935084765,
+      "solo_pair": 1.0
+     },
+     "bypass_follows": 0.012369791666666666,
+     "contribution_sum_error": 0.003526764915941838,
+     "count": 1536,
+     "never": {
+      "bypass": 0.5640600148181196,
+      "count": 1152,
+      "state": 0.4359048164267755
+     },
+     "shared": 1.0,
+     "stale": {
+      "bypass": 0.565376757800517,
+      "count": 384,
+      "state": 0.434644724477993
+     },
+     "state": {
+      "material": 1.0,
+      "mean": 0.4355897934395799,
+      "positive": 1.0,
+      "reverse": 0.0,
+      "sham": -0.1451090216725823,
+      "solo_pair": 0.9791666666666666
+     },
+     "state_follows": 0.0
+    }
+   ],
+   "shared_gate": true,
+   "state": {
+    "acc": 0.9962158203125,
+    "keep": 0.9985883681535855,
+    "write": 0.9810469314079422
+   },
+   "state_gate": true
+  }
+ }
+}
