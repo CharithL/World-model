@@ -1,0 +1,17 @@
+id,criterion,passed,required,decision
+1,joint,5,12,FAIL
+2,never,5,12,FAIL
+3,collision,7,12,FAIL
+4,bijection,2,12,FAIL
+5,world,16,12,PASS
+6,blind_gain,16,12,PASS
+7,elimination_gain,16,12,PASS
+8,external_gain,16,12,PASS
+9,edits,5,12,FAIL
+10,donor,12,12,PASS
+11,spare_external,16,12,PASS
+12,erasure,16,12,PASS
+13,repair,5,12,FAIL
+14,factor,16,16,PASS
+15,reward,16,16,PASS
+16,factor_donor,16,16,PASS

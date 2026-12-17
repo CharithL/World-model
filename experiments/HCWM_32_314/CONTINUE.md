@@ -1,3 +1,11 @@
+# HCWM 3.45E-L | First results
+
+Source 6878be963df3b645941dd7b621679c53ebfdfea9. Ten of sixteen checks passed. Joint accuracy was 96.40% on familiar assignments and 83.96% on held assignments. Only 5/16 seeds cleared .90 held accuracy. Both factor tables reached 100%. Level 8 remains unresolved.
+
+[Protocol](study345el/PLAN.md) · [Manifest](study345el/results/manifest.sha256) · [Log](study345el/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-L | Source checkpoint
 
 E-K was solved by elimination. Use four compound queries and potentially colliding outputs per assignment. Test transfer, state interventions, and fitted first-order alternatives.
