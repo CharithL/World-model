@@ -1,3 +1,13 @@
+# HCWM 3.45E-F | Completed and reproduced
+
+[Findings](study345ef/RESULTS.md) · [Ten checks](study345ef/results/checks.csv) · [Probe frontier](study345ef/results/prices.csv) · [Replay](study345ef/RUN_LOG.md) · [Protocol](study345ef/PLAN.md) · [Workflow](WORKFLOW.md)
+
+Source 0f2b087e4b923c90890f71de628244c20a34e36e. First-result archive 4e26b3503cd06d714a2212bbb5fcd339b17194e1. All four CSVs, the manifest and console log reproduced byte for byte. Passive source identification is exactly chance and passive repair regret is 33/128 token. One controlled intervention identifies the operative source. At cost 1/16, contingent intervention gains 51/256 token. All ten checks passed. A generic causal rule reaches the same optimum, so Level 8 remains unresolved.
+
+Next unused stage is 3.45E-G. Use fresh independent seeds to test whether a learner acquires contingent probing and source-specific repair from only selected probe and repair outcomes, then transfers after the operative connection changes. Preserve passive, content-only, direct table, recurrent and generic causal controls. The intervention interface is supplied and must be disclosed. Publish and verify design and code before execution, results before replay, and verification before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-F | First exact audit complete
 
 [Protocol](study345ef/PLAN.md) · [Checks](study345ef/results/checks.csv) · [Probe frontier](study345ef/results/prices.csv) · [First log](study345ef/first.log) · [Manifest](study345ef/results/manifest.sha256) · [Workflow](WORKFLOW.md)

@@ -1,0 +1,3 @@
+ddc3940c1f29893a7bd26f730b96738afcf0cf237daee6029f4a325eb938949a  efFirst/manifest.sha256
+ddc3940c1f29893a7bd26f730b96738afcf0cf237daee6029f4a325eb938949a  efReplay/manifest.sha256
+All four CSV files, manifest and console log are byte-identical.

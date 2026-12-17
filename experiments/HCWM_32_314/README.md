@@ -1,4 +1,8 @@
-# HCWM 3.2R–3.45E-E | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-F | What can the agent learn about its own errors?
+
+**3.45E-F complete** · [Findings](study345ef/RESULTS.md) · [10 of 10 exact checks passed](study345ef/results/checks.csv) · [Replay](study345ef/RUN_LOG.md) · [Status](CONTINUE.md)
+
+Passive observations cannot identify which matched representation controls the reader. One supplied perturbation can identify it and improve repair reward. A generic causal rule is equally sufficient, so Level 8 remains unresolved.
 
 **3.45E-E complete** · [Findings](study345ee/RESULTS.md) · [16 of 20 criteria passed](study345ee/results/gates.csv) · [Replay](study345ee/RUN_LOG.md) · [Status](CONTINUE.md)
 
