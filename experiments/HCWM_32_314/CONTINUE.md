@@ -1,8 +1,8 @@
-# HCWM 3.45E-C | Source checkpoint
+# HCWM 3.45E-C | First batch completed
 
-[Design](study345ec/PLAN.md) · [Reproduction](study345ec/README.md) · [Workflow](WORKFLOW.md)
+[Design](study345ec/PLAN.md) · [Tests](study345ec/results/gates.csv) · [First log](study345ec/first.log) · [Manifest](study345ec/results/manifest.sha256) · [Reproduction](study345ec/README.md)
 
-E-B replay is complete. This new stage tests learned source selection with seeds 100–131 and 14 locked criteria. No E-C simulation at this checkpoint. Verify the remote head and files, run once, preserve all results on the branch, verify, then separately replay and report. Keep all earlier outcomes.
+Source 8aeb5cbb2031017570cebbd6257a56e927d9486c was verified before execution. Thirteen criteria passed and criterion 14 failed. The routed neural learner scored 99.80% on held-out combinations compared with 4.20% in the joint control and 100% for the fitted table. Verify the output checkpoint before clean replay. Reload the archived models and publish the verification before advancing. Keep the simpler strategy in subsequent designs.
 
 ## Earlier checkpoints
 

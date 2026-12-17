@@ -1,0 +1,15 @@
+id,criterion,successes,n,fraction,lower,upper,decision
+1,Exact pair and WPP route,32,32,1.0,0.8205765922942111,1.0,PASS
+2,Reader >= .90,32,32,1.0,0.8205765922942111,1.0,PASS
+3,Held-out >= .80,32,32,1.0,0.8205765922942111,1.0,PASS
+4,World >= .95,32,32,1.0,0.8205765922942111,1.0,PASS
+5,Held-out gain vs joint >= .30,32,32,1.0,0.8205765922942111,1.0,PASS
+6,Held-out gain vs sham >= .30,32,32,1.0,0.8205765922942111,1.0,PASS
+7,Reader leakage reduction vs joint >= .20,32,32,1.0,0.8205765922942111,1.0,PASS
+8,Memory tracking >= .85 and world leakage <= .05,32,32,1.0,0.8205765922942111,1.0,PASS
+9,World tracking >= .95 and reader leakage <= .05,32,32,1.0,0.8205765922942111,1.0,PASS
+10,Rekey and nuisance changes <= .05,31,32,0.96875,0.7612575601718876,0.9999441481043347,PASS
+11,Held-out gain vs joint with test-only routing >= .10,31,32,0.96875,0.7612575601718876,0.9999441481043347,PASS
+12,Held-out gain vs routed with test-only mixing >= .10,32,32,1.0,0.8205765922942111,1.0,PASS
+13,Held-out within .02 of fitted table or better,31,32,0.96875,0.7612575601718876,0.9999441481043347,PASS
+14,Held-out gain vs fitted table >= .05,0,32,0.0,0.0,0.17942340770578905,FAIL
