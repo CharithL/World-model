@@ -1,0 +1,78 @@
+PLAN.md: OK
+README.md: OK
+sweep.py: OK
+run.sh: OK
+../study345eo/transfer.py: OK
+../study345eo/results/scores.csv: OK
+../study345eo/results/parameters700.csv: OK
+../study345eo/results/parameters701.csv: OK
+../study345eo/results/parameters702.csv: OK
+../study345eo/results/parameters703.csv: OK
+../study345eo/results/parameters704.csv: OK
+../study345eo/results/parameters705.csv: OK
+../study345eo/results/parameters706.csv: OK
+../study345eo/results/parameters707.csv: OK
+../study345eo/results/parameters708.csv: OK
+../study345eo/results/parameters709.csv: OK
+../study345eo/results/parameters710.csv: OK
+../study345eo/results/parameters711.csv: OK
+../study345eo/results/parameters712.csv: OK
+../study345eo/results/parameters713.csv: OK
+../study345eo/results/parameters714.csv: OK
+../study345eo/results/parameters715.csv: OK
+700 errors at .23 172 late 172
+701 errors at .23 84 late 84
+702 errors at .23 158 late 158
+703 errors at .23 204 late 204
+704 errors at .23 98 late 98
+705 errors at .23 144 late 132
+706 errors at .23 80 late 80
+707 errors at .23 70 late 70
+708 errors at .23 148 late 132
+709 errors at .23 228 late 228
+710 errors at .23 178 late 178
+711 errors at .23 74 late 56
+712 errors at .23 174 late 174
+713 errors at .23 116 late 116
+714 errors at .23 108 late 108
+715 errors at .23 58 late 58
+1 archive PASS
+2 training rates PASS
+3 analytic PASS
+4 decomposition PASS
+5 late errors PASS
+6 point20 errors PASS
+7 monotonicity PASS
+8 late seeds FAIL
+9 early seeds FAIL
+10 immutable parameters PASS
+monotone 1.0 late seeds 8 early seeds 0
+pooled {'rate': 23, 'n': 36864, 'changed': 9216, 'wrong': 2094, 'late': 2048, 'early': 46, 'other': 0, 'at20': 2048, 'at25': 46, 'table_wrong': 2664}
+manifest a2cbde833f38897cd71f591ac216e3f297d96af65a79d4ed06a44658ebff1619
+PLAN.md: OK
+README.md: OK
+sweep.py: OK
+run.sh: OK
+../study345eo/transfer.py: OK
+../study345eo/results/scores.csv: OK
+../study345eo/results/parameters700.csv: OK
+../study345eo/results/parameters701.csv: OK
+../study345eo/results/parameters702.csv: OK
+../study345eo/results/parameters703.csv: OK
+../study345eo/results/parameters704.csv: OK
+../study345eo/results/parameters705.csv: OK
+../study345eo/results/parameters706.csv: OK
+../study345eo/results/parameters707.csv: OK
+../study345eo/results/parameters708.csv: OK
+../study345eo/results/parameters709.csv: OK
+../study345eo/results/parameters710.csv: OK
+../study345eo/results/parameters711.csv: OK
+../study345eo/results/parameters712.csv: OK
+../study345eo/results/parameters713.csv: OK
+../study345eo/results/parameters714.csv: OK
+../study345eo/results/parameters715.csv: OK
+by_seed.csv: OK
+checks.csv: OK
+crossings.csv: OK
+errors23.csv: OK
+rates.csv: OK

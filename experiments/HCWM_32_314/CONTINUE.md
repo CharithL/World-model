@@ -1,3 +1,13 @@
+# HCWM 3.45E-P | Completed and reproduced
+
+[Findings](study345ep/RESULTS.md) · [Reproduction](study345ep/RUN_LOG.md) · [Protocol](study345ep/PLAN.md)
+
+Source bfe073c6faec867ede0c2c30cc8b02e383b775bb. First archive 63ca2986e9e3aec23fc864912f1d82279eea6db4. Eight of ten descriptive checks passed on the 16 frozen E-O networks. At .23, 2,048 of 2,094 errors were delayed switches. All transitions were monotone, but only 8/16 seeds met the mean-delay threshold. Level 8 remains unresolved.
+
+Next is E-Q. E-P did not qualify the proposed continuous-training branch. First test identifiability with competing reader-update rules that agree on prior training observations but diverge between rates. Assess informative paid interventions against generic rule selection, simple lookup, and interval search. Preserve all prior thresholds. Use prospective, independently seeded transfer and confirmation before substantive claims. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-P | First results
 
 Source bfe073c6faec867ede0c2c30cc8b02e383b775bb. Eight of ten descriptive checks passed. At .23, 2,048 of 2,094 errors were late changes. The 12-seed threshold for mean delay was missed (8/16), and no seed reached the opposite early-switch threshold. Level 8 remains unresolved.
