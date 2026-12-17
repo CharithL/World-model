@@ -1,3 +1,13 @@
+# HCWM 3.45E-G | Completed and reproduced
+
+[Findings](study345eg/RESULTS.md) · [All 20 decisions](study345eg/results/gates.csv) · [Replay](study345eg/RUN_LOG.md) · [Protocol](study345eg/PLAN.md) · [Workflow](WORKFLOW.md)
+
+Source adeb6051074c88ac621e66c41ea90679e97beaf6. First-result archive fa706647271902b342ade840e03cba0bce9f91ca. All 35 CSV files, parameter archives, manifest and console log reproduced byte for byte. Thirteen criteria passed, six failed and one was inconclusive. Active reward was 0.529901 against the 0.529994 optimum, held-out regret was 0.000072 and paired source-flip final accuracy was 98.33%. The learner over-probed at prices 1/8 and sometimes 1/2. The equality table and generic one-bit causal rule were perfect. Level 8 remains unresolved.
+
+Next unused stage is 3.45E-H. First compute a persistent-source change-point task with sparse or costly probes, establishing that unprobed decisions have material value and always probing is suboptimal. Then use fresh seeds to compare a recurrent belief learner with a last-probe bit, exact Bayesian tracker, memoryless equality table and content controls. The probe interface remains supplied. Publish and verify all design and code before execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-G | First run complete
 
 [Protocol](study345eg/PLAN.md) · [All 20 decisions](study345eg/results/gates.csv) · [Scores](study345eg/results/scores.csv) · [First log](study345eg/first.log) · [Manifest](study345eg/results/manifest.sha256) · [Workflow](WORKFLOW.md)

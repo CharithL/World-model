@@ -1,0 +1,97 @@
+PLAN.md: OK
+README.md: OK
+network.py: OK
+study.py: OK
+score.py: OK
+run.py: OK
+run.sh: OK
+python 3.12.16 numpy 2.3.5 scipy 1.17.0
+gradient check passed
+completed 300
+completed 301
+completed 302
+completed 303
+completed 304
+completed 305
+completed 306
+completed 307
+completed 308
+completed 309
+completed 310
+completed 311
+completed 312
+completed 313
+completed 314
+completed 315
+completed 316
+completed 317
+completed 318
+completed 319
+completed 320
+completed 321
+completed 322
+completed 323
+completed 324
+completed 325
+completed 326
+completed 327
+completed 328
+completed 329
+completed 330
+completed 331
+1 PASS 32 / 32 Active regret <= .03
+2 PASS 32 / 32 Active held-out regret <= .04
+3 PASS 32 / 32 Active optimal-state fraction >= .85
+4 PASS 32 / 32 Active held-out optimal fraction >= .80
+5 PASS 32 / 32 Reward gain over passive >= .15
+6 PASS 32 / 32 Reward gain over content-only >= .15
+7 PASS 32 / 32 Held reward gain over flat table >= .10
+8 PASS 32 / 32 Inverted-signal reward loss >= .15
+9 PASS 32 / 32 Neutralized-signal reward loss >= .15
+10 INCONCLUSIVE 18 / 32 Probe rate at cost 1/2 <= .05
+11 FAIL 1 / 32 Probe rate at cost 1/8 within .10 of 9/16
+12 PASS 32 / 32 Probe rate at cost 1/16 within .10 of 15/16
+13 PASS 32 / 32 Source-flip final accuracy >= .90
+14 PASS 32 / 32 Generic causal rule has zero regret
+15 PASS 32 / 32 Active regret within .03 of equality table
+16 FAIL 0 / 32 Active reward gain over equality table >= .05
+17 PASS 32 / 32 Active reward gain over always probe >= .02
+18 FAIL 0 / 32 Active reward gain over generic rule >= .05
+19 FAIL 0 / 32 Equality table has positive regret
+20 FAIL 0 / 32 Generic one-bit rule has positive regret
+files 35 manifest 077e22f19c0876ef3defc9895032542d0bb9b023ed16f4cbdeade122e5127abc
+gates.csv: OK
+scores.csv: OK
+summary.csv: OK
+weights/seed300.csv: OK
+weights/seed301.csv: OK
+weights/seed302.csv: OK
+weights/seed303.csv: OK
+weights/seed304.csv: OK
+weights/seed305.csv: OK
+weights/seed306.csv: OK
+weights/seed307.csv: OK
+weights/seed308.csv: OK
+weights/seed309.csv: OK
+weights/seed310.csv: OK
+weights/seed311.csv: OK
+weights/seed312.csv: OK
+weights/seed313.csv: OK
+weights/seed314.csv: OK
+weights/seed315.csv: OK
+weights/seed316.csv: OK
+weights/seed317.csv: OK
+weights/seed318.csv: OK
+weights/seed319.csv: OK
+weights/seed320.csv: OK
+weights/seed321.csv: OK
+weights/seed322.csv: OK
+weights/seed323.csv: OK
+weights/seed324.csv: OK
+weights/seed325.csv: OK
+weights/seed326.csv: OK
+weights/seed327.csv: OK
+weights/seed328.csv: OK
+weights/seed329.csv: OK
+weights/seed330.csv: OK
+weights/seed331.csv: OK
