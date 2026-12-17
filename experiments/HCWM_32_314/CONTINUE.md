@@ -1,3 +1,13 @@
+# HCWM 3.45E-T | First archive complete, verify before replay
+
+[Source](https://github.com/CharithL/World-model/commit/473613b68526f14a5d5773fa6c3b4cc4bc224124) · [Checks](study345et/results/checks.csv) · [Summary](study345et/results/summary.csv) · [Manifest](study345et/results/manifest.sha256) · [Reproduction](study345et/README.md)
+
+All 16 frozen networks reproduced the E-S intervention results. Neither protecting other probe scores nor using paired post-activation directions satisfied memory rescue in any seed. In preactivation coordinates all 16 reproduced exact donor predictions and all 16 passed the donor-free transfer diagnostic. Exact input changes still violated preservation in every seed. No method passed the four causal checks together. Level 8 is unresolved.
+
+This interactive session owns the replay while active. Check for concurrent work. If interrupted, verify all inputs and the complete first archive at this head. Run only the separate two-worker E-T replay, compare directories, log and hashes and publish the record before proceeding. No E-S retraining.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-T | Frozen diagnostic published, first evaluation pending
 
 [Protocol](study345et/PLAN.md) · [Reproduction](study345et/README.md) · [Input hashes](study345et/sources.sha256) · [Verified E-S replay](https://github.com/CharithL/World-model/commit/d1360caf5ca2a0b155db76ad7f85d2e6978a596f)

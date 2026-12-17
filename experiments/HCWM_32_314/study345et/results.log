@@ -1,0 +1,141 @@
+README.md: OK
+PLAN.md: OK
+diagnostic.py: OK
+run.sh: OK
+../study345es/sources.sha256: OK
+../study345es/results/manifest.sha256: OK
+../study345es/RESULTS.md: OK
+../study345es/RUN_LOG.md: OK
+PLAN.md: OK
+README.md: OK
+experiment.py: OK
+run.sh: OK
+../study345er/RESULTS.md: OK
+../study345er/results/ceilings.csv: OK
+checks.csv: OK
+decisions.csv: OK
+interventions.csv: OK
+metrics.csv: OK
+parameters8301.json: OK
+parameters8302.json: OK
+parameters8303.json: OK
+parameters8304.json: OK
+parameters8305.json: OK
+parameters8306.json: OK
+parameters8307.json: OK
+parameters8308.json: OK
+parameters8309.json: OK
+parameters8310.json: OK
+parameters8311.json: OK
+parameters8312.json: OK
+parameters8313.json: OK
+parameters8314.json: OK
+parameters8315.json: OK
+parameters8316.json: OK
+scores.csv: OK
+seed8301.json: OK
+seed8302.json: OK
+seed8303.json: OK
+seed8304.json: OK
+seed8305.json: OK
+seed8306.json: OK
+seed8307.json: OK
+seed8308.json: OK
+seed8309.json: OK
+seed8310.json: OK
+seed8311.json: OK
+seed8312.json: OK
+seed8313.json: OK
+seed8314.json: OK
+seed8315.json: OK
+seed8316.json: OK
+summary.csv: OK
+trace.csv: OK
+Python 3.12.16 NumPy 2.3.5
+Overlap, independent coordinates, key identity and inverse rotations passed
+8301 original intervention checks matched
+8302 original intervention checks matched
+8303 original intervention checks matched
+8304 original intervention checks matched
+8305 original intervention checks matched
+8306 original intervention checks matched
+8307 original intervention checks matched
+8308 original intervention checks matched
+8309 original intervention checks matched
+8310 original intervention checks matched
+8311 original intervention checks matched
+8312 original intervention checks matched
+8313 original intervention checks matched
+8314 original intervention checks matched
+8315 original intervention checks matched
+8316 original intervention checks matched
+probe_transfer 0 of 16
+probe_over_sham 0 of 16
+probe_necessary 0 of 16
+probe_exclusive 8 of 16
+probe_four 0 of 16
+probe_all12 0 of 16
+dual_transfer 0 of 16
+dual_over_sham 4 of 16
+dual_necessary 0 of 16
+dual_exclusive 10 of 16
+dual_four 0 of 16
+dual_all12 0 of 16
+paired_transfer 0 of 16
+paired_over_sham 3 of 16
+paired_necessary 0 of 16
+paired_exclusive 6 of 16
+paired_four 0 of 16
+paired_all12 0 of 16
+pre_transfer 0 of 16
+pre_over_sham 16 of 16
+pre_necessary 16 of 16
+pre_exclusive 15 of 16
+pre_four 0 of 16
+pre_all12 0 of 16
+dual_memory_rescue 0 of 16
+paired_memory_rescue 0 of 16
+memory_alignment 10 of 16
+coordinate_check 16 of 16
+shift_post_transfer 0 of 16
+shift_pre_transfer 16 of 16
+input_shortfall 16 of 16
+manifest f79f542bc8812eb519b44afbad259ed8310a606891a5aa7fa9f5087359acd171
+axes8301.json: OK
+axes8302.json: OK
+axes8303.json: OK
+axes8304.json: OK
+axes8305.json: OK
+axes8306.json: OK
+axes8307.json: OK
+axes8308.json: OK
+axes8309.json: OK
+axes8310.json: OK
+axes8311.json: OK
+axes8312.json: OK
+axes8313.json: OK
+axes8314.json: OK
+axes8315.json: OK
+axes8316.json: OK
+checks.csv: OK
+decisions.csv: OK
+inputs.csv: OK
+interventions.csv: OK
+operators.json: OK
+seed8301.json: OK
+seed8302.json: OK
+seed8303.json: OK
+seed8304.json: OK
+seed8305.json: OK
+seed8306.json: OK
+seed8307.json: OK
+seed8308.json: OK
+seed8309.json: OK
+seed8310.json: OK
+seed8311.json: OK
+seed8312.json: OK
+seed8313.json: OK
+seed8314.json: OK
+seed8315.json: OK
+seed8316.json: OK
+summary.csv: OK
