@@ -1,3 +1,9 @@
+# HCWM 3.45E-V | Decoding fix ready, no completed seeds
+
+[Failure archive](https://github.com/CharithL/World-model/commit/20c53aaf29b5ad1c867e874bcbdc4d754e1e761b) · [Restart](study345ev/README.md). Check overlap, verify corrected source and inputs before executing all seeds. This continuation owns recovery while active. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-V | First attempt failed before seed 1
 
 [Source](https://github.com/CharithL/World-model/commit/0f30be2a62135f1c0025b573fabaf11e4a124ed9) · [Traceback](study345ev/failure01/results.log) · [Partial results](study345ev/failure01/manifest.sha256). All input checks passed. E-U writes a trailing LF after each base85 payload. Remove that terminator before decoding, publish and verify fix before rerunning. No completed seed. This continuation owns recovery while active. Level 8 unresolved.

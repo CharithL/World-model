@@ -23,7 +23,7 @@ best=damage.min(1)
 write('bounds.json',dict(fixed=(1-damage.mean(0)/4).tolist(),adaptive=float(1-best.mean()/4),
     unavoidable_maps=int((best>0).sum()),by_map=damage.tolist()))
 def audit(seed):
-    d=json.loads(zlib.decompress(base64.b85decode((src/f'{seed}.b85').read_bytes())))
+    d=json.loads(zlib.decompress(base64.b85decode((src/f'{seed}.b85').read_bytes().removesuffix(bytes([10])))))
     f=json.loads((src/f'{seed}.json').read_text())
     ids=np.array(d['ids'])[192:]
     ph=pairs[np.array(d['pi'])[8:]]
