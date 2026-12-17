@@ -1,3 +1,9 @@
+# HCWM 3.45E-V | First complete archive, replay pending
+
+[Fixed source](https://github.com/CharithL/World-model/commit/6f4d3b32c6633060dfaa48b6f5852ec8b5da46d6) · [Results](study345ev/results/summary.json) · [Restart](study345ev/README.md). All 16 frozen reward fits sufficient. Both removal failures explained in every seed. This continuation owns replay while active. Verify all inputs and archive before separate replay only. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-V | Decoding fix ready, no completed seeds
 
 [Failure archive](https://github.com/CharithL/World-model/commit/20c53aaf29b5ad1c867e874bcbdc4d754e1e761b) · [Restart](study345ev/README.md). Check overlap, verify corrected source and inputs before executing all seeds. This continuation owns recovery while active. Level 8 unresolved.

@@ -1,0 +1,1042 @@
+[
+ {
+  "basis_error": [
+   7.239412735948747e-09,
+   6.876882174822185e-09
+  ],
+  "explained": true,
+  "max_difference_error": 8.563093678581879e-09,
+  "observed": [
+   0.90625,
+   0.90625
+  ],
+  "predicted": 0.90625,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8642578125,
+     "errors": 213504,
+     "regret": 0.043362087673611105,
+     "worst_order": 0.849609375
+    },
+    "rate": 0.271484375
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9095052083333334,
+     "errors": 142336,
+     "regret": 0.015082465277777775,
+     "worst_order": 0.89794921875
+    },
+    "rate": 0.1357421875
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9095052083333334,
+     "errors": 142336,
+     "regret": 0.022623697916666657,
+     "worst_order": 0.89794921875
+    },
+    "rate": 0.045247395833333336
+   }
+  ],
+  "seed": 3452101,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.299960886302358e-09,
+   6.332018243071502e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.317895511782524e-09,
+  "observed": [
+   0.8984375,
+   0.8984375
+  ],
+  "predicted": 0.8984375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8583984375,
+     "errors": 222720,
+     "regret": 0.04523383246527777,
+     "worst_order": 0.8544921875
+    },
+    "rate": 0.283203125
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9055989583333334,
+     "errors": 148480,
+     "regret": 0.01573350694444444,
+     "worst_order": 0.89990234375
+    },
+    "rate": 0.1416015625
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9055989583333334,
+     "errors": 148480,
+     "regret": 0.023600260416666657,
+     "worst_order": 0.89990234375
+    },
+    "rate": 0.047200520833333336
+   }
+  ],
+  "seed": 3452102,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   5.9843399125014685e-09,
+   6.68211330712154e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.271205304526518e-09,
+  "observed": [
+   0.890625,
+   0.890625
+  ],
+  "predicted": 0.890625,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.86181640625,
+     "errors": 217344,
+     "regret": 0.04414198133680555,
+     "worst_order": 0.8486328125
+    },
+    "rate": 0.2763671875
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9078776041666666,
+     "errors": 144896,
+     "regret": 0.015353732638888886,
+     "worst_order": 0.8983154296875
+    },
+    "rate": 0.13818359375
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9078776041666666,
+     "errors": 144896,
+     "regret": 0.023030598958333325,
+     "worst_order": 0.8983154296875
+    },
+    "rate": 0.046061197916666664
+   }
+  ],
+  "seed": 3452103,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   7.059150597399366e-09,
+   6.243979111530962e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.909331523059393e-09,
+  "observed": [
+   0.88671875,
+   0.88671875
+  ],
+  "predicted": 0.88671875,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.861328125,
+     "errors": 218112,
+     "regret": 0.04429796006944444,
+     "worst_order": 0.85986328125
+    },
+    "rate": 0.27734375
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9075520833333334,
+     "errors": 145408,
+     "regret": 0.01540798611111111,
+     "worst_order": 0.9058837890625
+    },
+    "rate": 0.138671875
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9075520833333334,
+     "errors": 145408,
+     "regret": 0.023111979166666657,
+     "worst_order": 0.9058837890625
+    },
+    "rate": 0.046223958333333336
+   }
+  ],
+  "seed": 3452104,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.601395430294588e-09,
+   5.898172839025051e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.207976215894973e-09,
+  "observed": [
+   0.9140625,
+   0.9140625
+  ],
+  "predicted": 0.9140625,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8642578125,
+     "errors": 213504,
+     "regret": 0.043362087673611105,
+     "worst_order": 0.85986328125
+    },
+    "rate": 0.271484375
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9095052083333334,
+     "errors": 142336,
+     "regret": 0.015082465277777775,
+     "worst_order": 0.904541015625
+    },
+    "rate": 0.1357421875
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9095052083333334,
+     "errors": 142336,
+     "regret": 0.022623697916666657,
+     "worst_order": 0.904541015625
+    },
+    "rate": 0.045247395833333336
+   }
+  ],
+  "seed": 3452105,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.025480336901978e-09,
+   6.165694621529383e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.8609411485454075e-09,
+  "observed": [
+   0.8984375,
+   0.8984375
+  ],
+  "predicted": 0.8984375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8603515625,
+     "errors": 219648,
+     "regret": 0.04460991753472222,
+     "worst_order": 0.85546875
+    },
+    "rate": 0.279296875
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9069010416666666,
+     "errors": 146432,
+     "regret": 0.015516493055555552,
+     "worst_order": 0.90185546875
+    },
+    "rate": 0.1396484375
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9069010416666666,
+     "errors": 146432,
+     "regret": 0.023274739583333325,
+     "worst_order": 0.90185546875
+    },
+    "rate": 0.046549479166666664
+   }
+  ],
+  "seed": 3452106,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   7.176369054562315e-09,
+   6.506774896664069e-09
+  ],
+  "explained": true,
+  "max_difference_error": 8.014910846121381e-09,
+  "observed": [
+   0.9140625,
+   0.9140625
+  ],
+  "predicted": 0.9140625,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.85693359375,
+     "errors": 225024,
+     "regret": 0.04570176866319444,
+     "worst_order": 0.85546875
+    },
+    "rate": 0.2861328125
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9046223958333334,
+     "errors": 150016,
+     "regret": 0.01589626736111111,
+     "worst_order": 0.902587890625
+    },
+    "rate": 0.14306640625
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9046223958333334,
+     "errors": 150016,
+     "regret": 0.023844401041666657,
+     "worst_order": 0.902587890625
+    },
+    "rate": 0.047688802083333336
+   }
+  ],
+  "seed": 3452107,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.925928497381051e-09,
+   7.3667771882668376e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.905566867805192e-09,
+  "observed": [
+   0.91796875,
+   0.91796875
+  ],
+  "predicted": 0.91796875,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.857421875,
+     "errors": 224256,
+     "regret": 0.04554578993055555,
+     "worst_order": 0.8497314453125
+    },
+    "rate": 0.28515625
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9049479166666666,
+     "errors": 149504,
+     "regret": 0.015842013888888885,
+     "worst_order": 0.896484375
+    },
+    "rate": 0.142578125
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9049479166666666,
+     "errors": 149504,
+     "regret": 0.023763020833333325,
+     "worst_order": 0.896484375
+    },
+    "rate": 0.047526041666666664
+   }
+  ],
+  "seed": 3452108,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.377808725588352e-09,
+   5.656767942952001e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.9523133916504776e-09,
+  "observed": [
+   0.90234375,
+   0.90234375
+  ],
+  "predicted": 0.90234375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.86328125,
+     "errors": 215040,
+     "regret": 0.04367404513888889,
+     "worst_order": 0.8626708984375
+    },
+    "rate": 0.2734375
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9088541666666666,
+     "errors": 143360,
+     "regret": 0.015190972222222219,
+     "worst_order": 0.9078369140625
+    },
+    "rate": 0.13671875
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9088541666666666,
+     "errors": 143360,
+     "regret": 0.022786458333333325,
+     "worst_order": 0.9078369140625
+    },
+    "rate": 0.045572916666666664
+   }
+  ],
+  "seed": 3452109,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   7.164164483874913e-09,
+   6.1152510832940266e-09
+  ],
+  "explained": true,
+  "max_difference_error": 8.198531964431766e-09,
+  "observed": [
+   0.8984375,
+   0.8984375
+  ],
+  "predicted": 0.8984375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.859375,
+     "errors": 221184,
+     "regret": 0.044921875,
+     "worst_order": 0.8580322265625
+    },
+    "rate": 0.28125
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.90625,
+     "errors": 147456,
+     "regret": 0.015624999999999995,
+     "worst_order": 0.9041748046875
+    },
+    "rate": 0.140625
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.90625,
+     "errors": 147456,
+     "regret": 0.02343749999999999,
+     "worst_order": 0.9041748046875
+    },
+    "rate": 0.046875
+   }
+  ],
+  "seed": 3452110,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   5.710490746935193e-09,
+   5.629188892797288e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.702844834727273e-09,
+  "observed": [
+   0.8984375,
+   0.8984375
+  ],
+  "predicted": 0.8984375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.85791015625,
+     "errors": 223488,
+     "regret": 0.045389811197916664,
+     "worst_order": 0.85546875
+    },
+    "rate": 0.2841796875
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9052734375,
+     "errors": 148992,
+     "regret": 0.01578776041666666,
+     "worst_order": 0.903076171875
+    },
+    "rate": 0.14208984375
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9052734375,
+     "errors": 148992,
+     "regret": 0.02368164062499999,
+     "worst_order": 0.903076171875
+    },
+    "rate": 0.04736328125
+   }
+  ],
+  "seed": 3452111,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.086279480399526e-09,
+   5.693755467106598e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.335825946697128e-09,
+  "observed": [
+   0.89453125,
+   0.89453125
+  ],
+  "predicted": 0.89453125,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.859375,
+     "errors": 221184,
+     "regret": 0.044921875,
+     "worst_order": 0.8504638671875
+    },
+    "rate": 0.28125
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.90625,
+     "errors": 147456,
+     "regret": 0.015624999999999995,
+     "worst_order": 0.897705078125
+    },
+    "rate": 0.140625
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.90625,
+     "errors": 147456,
+     "regret": 0.02343749999999999,
+     "worst_order": 0.897705078125
+    },
+    "rate": 0.046875
+   }
+  ],
+  "seed": 3452112,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.313196854179637e-09,
+   5.8908316002970196e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.725483614467009e-09,
+  "observed": [
+   0.921875,
+   0.921875
+  ],
+  "predicted": 0.921875,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8603515625,
+     "errors": 219648,
+     "regret": 0.04460991753472222,
+     "worst_order": 0.852783203125
+    },
+    "rate": 0.279296875
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9069010416666666,
+     "errors": 146432,
+     "regret": 0.015516493055555552,
+     "worst_order": 0.8978271484375
+    },
+    "rate": 0.1396484375
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9069010416666666,
+     "errors": 146432,
+     "regret": 0.023274739583333325,
+     "worst_order": 0.8978271484375
+    },
+    "rate": 0.046549479166666664
+   }
+  ],
+  "seed": 3452113,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.678904984624978e-09,
+   6.181879563804671e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.809096175786067e-09,
+  "observed": [
+   0.90625,
+   0.90625
+  ],
+  "predicted": 0.90625,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.857421875,
+     "errors": 224256,
+     "regret": 0.04554578993055555,
+     "worst_order": 0.854736328125
+    },
+    "rate": 0.28515625
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9049479166666666,
+     "errors": 149504,
+     "regret": 0.015842013888888885,
+     "worst_order": 0.9017333984375
+    },
+    "rate": 0.142578125
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9049479166666666,
+     "errors": 149504,
+     "regret": 0.023763020833333325,
+     "worst_order": 0.9017333984375
+    },
+    "rate": 0.047526041666666664
+   }
+  ],
+  "seed": 3452114,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.520649242780507e-09,
+   6.071098623827709e-09
+  ],
+  "explained": true,
+  "max_difference_error": 6.290035936551419e-09,
+  "observed": [
+   0.9296875,
+   0.9296875
+  ],
+  "predicted": 0.9296875,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.8662109375,
+     "errors": 210432,
+     "regret": 0.04273817274305555,
+     "worst_order": 0.8629150390625
+    },
+    "rate": 0.267578125
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9108072916666666,
+     "errors": 140288,
+     "regret": 0.014865451388888886,
+     "worst_order": 0.9068603515625
+    },
+    "rate": 0.1337890625
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9108072916666666,
+     "errors": 140288,
+     "regret": 0.022298177083333325,
+     "worst_order": 0.9068603515625
+    },
+    "rate": 0.044596354166666664
+   }
+  ],
+  "seed": 3452115,
+  "sufficient": true
+ },
+ {
+  "basis_error": [
+   6.262686369495896e-09,
+   5.878462272512763e-09
+  ],
+  "explained": true,
+  "max_difference_error": 7.45837858140419e-09,
+  "observed": [
+   0.90234375,
+   0.90234375
+  ],
+  "predicted": 0.90234375,
+  "prices": [
+   {
+    "cost": 0.125,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.85546875,
+     "errors": 227328,
+     "regret": 0.046169704861111105,
+     "worst_order": 0.8515625
+    },
+    "rate": 0.2890625
+   },
+   {
+    "cost": 0.375,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9036458333333334,
+     "errors": 151552,
+     "regret": 0.016059027777777773,
+     "worst_order": 0.900146484375
+    },
+    "rate": 0.14453125
+   },
+   {
+    "cost": 0.75,
+    "direct": {
+     "accuracy": 1.0,
+     "errors": 0,
+     "regret": 0.0,
+     "worst_order": 1.0
+    },
+    "favorite": {
+     "accuracy": 0.9036458333333334,
+     "errors": 151552,
+     "regret": 0.024088541666666657,
+     "worst_order": 0.900146484375
+    },
+    "rate": 0.048177083333333336
+   }
+  ],
+  "seed": 3452116,
+  "sufficient": true
+ }
+]

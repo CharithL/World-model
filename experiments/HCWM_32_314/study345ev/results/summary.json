@@ -1,0 +1,20 @@
+{
+ "explained": 16,
+ "largest_basis_error": 7.3667771882668376e-09,
+ "largest_delta_error": 8.563093678581879e-09,
+ "means": [
+  {
+   "direct": 1.0,
+   "favorite": 0.860260009765625
+  },
+  {
+   "direct": 1.0,
+   "favorite": 0.9068400065104167
+  },
+  {
+   "direct": 1.0,
+   "favorite": 0.9068400065104167
+  }
+ ],
+ "sufficient": 16
+}
