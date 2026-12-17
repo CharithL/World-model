@@ -1,0 +1,13 @@
+id,criterion,decision
+1,All rules agree at training rates,PASS
+2,Passive accuracy is below .85,PASS
+3,At least one price qualifies,FAIL
+4,Selected gain over no probe is at least .05,FAIL
+5,Selected gain over fixed is at least .005,FAIL
+6,Selected probe count is strictly between 1.05 and 1.95,FAIL
+7,Active weakly beats fixed at every price,PASS
+8,Active weakly beats greedy at every price,PASS
+9,Selected greedy gap is at most .005,FAIL
+10,First outcome changes the second action,FAIL
+11,Subset table equals dynamic program,PASS
+12,External service is identical,PASS

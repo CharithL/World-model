@@ -1,3 +1,13 @@
+# HCWM 3.45E-Q | First exact audit complete
+
+[Protocol](study345eq/PLAN.md) · [Checks](study345eq/results/checks.csv) · [Grid](study345eq/results/grid.csv) · [Policy](study345eq/results/policy.csv) · [Manifest](study345eq/results/manifest.sha256) · [Log](study345eq/results.log)
+
+Source b454d107b66610763071e39f4d9fd5415c4b20c5. No registered price qualified. Six of twelve checks failed. The exact policy used both probes at every registered price, so the required contingent 1.05–1.95 range was never entered. Active control nevertheless gained 0.13095–0.20387 token per forecast over no probing and 0.02381 over the best fixed plan. Greedy interval search matched exact control. Level 8 remains unresolved.
+
+Verify every output on GitHub, then replay separately. Stop before neural E-R under this task.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Q | Source checkpoint
 
 E-P is complete. E-Q is an exact audit of whether paid probes can distinguish reader-update thresholds that agree at every E-O training rate. It retains no-probe, fixed-plan, interval-search, exact-table and matched external-service controls. No E-Q code has run at this checkpoint.
