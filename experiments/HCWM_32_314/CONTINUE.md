@@ -1,3 +1,11 @@
+# HCWM 3.45E-J | First results
+
+Corrected source 9dd9c5f65fafac2760e08440dd7d82f7ccb3569a. All 16 paired seeds completed. Nineteen of 23 tests passed. The fitted table and delayed-reward RNN defeated the registered superiority tests. Matched service and exact rule remain sufficient. Level 8 is unresolved.
+
+[Protocol](study345ej/PLAN.md) · [Manifest](study345ej/results/manifest.sha256) · [Log](study345ej/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-J | Corrected source checkpoint
 
 The first attempt at e3a4747ca1c1ea2bdb1de33cb7774666b070b4fa passed gradient and E-I value checks, then failed before any seed was returned. [Trace](study345ej/failed-attempt.log). The fitted table indexed every policy history in place of its own. The correction selects row 2 of age and last signal only. The results directory was empty. No thresholds, seeds, training, controls or hypotheses changed. Verify the corrected [sources](study345ej/sources.sha256) and use a new output directory before replay.

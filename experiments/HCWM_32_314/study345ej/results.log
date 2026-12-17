@@ -1,0 +1,73 @@
+PLAN.md: OK
+README.md: OK
+run.sh: OK
+run.py: OK
+network.py: OK
+score.py: OK
+study.py: OK
+../study345ei/results/selection.csv: OK
+python 3.12.16 numpy 2.3.5
+gradient check passed
+E-I value matches 0.4730865281194452
+completed 400
+completed 401
+completed 402
+completed 403
+completed 404
+completed 405
+completed 406
+completed 407
+completed 408
+completed 409
+completed 410
+completed 411
+completed 412
+completed 413
+completed 414
+completed 415
+1 PASS 16 / 16 Selected belief MAE <= .06
+2 PASS 16 / 16 Held belief MAE <= .08
+3 PASS 16 / 16 Selected repair regret <= .01
+4 PASS 16 / 16 Held repair regret <= .015
+5 PASS 16 / 16 Selected gain over memoryless >= .03
+6 PASS 12 / 16 Selected gain over four-step table >= .005
+7 PASS 16 / 16 Selected gain over raw last bit >= .005
+8 PASS 16 / 16 Probe-sign inversion regret increase >= .01
+9 PASS 16 / 16 Recurrence neutralization regret increase >= .01
+10 PASS 16 / 16 Opposite donor belief separation >= .20
+11 PASS 16 / 16 Recurrent regret within .01 of exact on selected and held
+12 PASS 16 / 16 Exact Bayesian regret is zero
+13 PASS 16 / 16 Reward-only recurrence equals memoryless
+14 PASS 16 / 16 External and internal metrics are identical
+15 FAIL 0 / 16 Recurrent learner exceeds matched external by .01
+16 FAIL 0 / 16 Recurrent learner exceeds exact Bayesian by .01
+17 PASS 16 / 16 Active advantage vs interval3 >= .01 at selected cell
+18 PASS 12 / 16 All active paired deficits to Bayesian <= .01
+19 PASS 16 / 16 Active source relabeling reward shift <= .005
+20 PASS 16 / 16 All service actions, probes and rewards match
+21 FAIL 0 / 16 Active gain vs fitted table >= .005 selected
+22 FAIL 0 / 16 Active gain vs delayed-reward RNN >= .005 selected
+23 PASS 16 / 16 Donor changes at least .10 of repairs
+files 22 manifest f46dda7f61cc2ee6a5b9ab8483d3e76d2b05e91873b295d68dfadff31622477f
+active.csv: OK
+detail.csv: OK
+gates.csv: OK
+loss.csv: OK
+scores.csv: OK
+summary.csv: OK
+weights400.csv: OK
+weights401.csv: OK
+weights402.csv: OK
+weights403.csv: OK
+weights404.csv: OK
+weights405.csv: OK
+weights406.csv: OK
+weights407.csv: OK
+weights408.csv: OK
+weights409.csv: OK
+weights410.csv: OK
+weights411.csv: OK
+weights412.csv: OK
+weights413.csv: OK
+weights414.csv: OK
+weights415.csv: OK

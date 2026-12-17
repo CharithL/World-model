@@ -1,0 +1,24 @@
+id,criterion,passed_seeds,total_seeds,decision
+1,Selected belief MAE <= .06,16,16,PASS
+2,Held belief MAE <= .08,16,16,PASS
+3,Selected repair regret <= .01,16,16,PASS
+4,Held repair regret <= .015,16,16,PASS
+5,Selected gain over memoryless >= .03,16,16,PASS
+6,Selected gain over four-step table >= .005,12,16,PASS
+7,Selected gain over raw last bit >= .005,16,16,PASS
+8,Probe-sign inversion regret increase >= .01,16,16,PASS
+9,Recurrence neutralization regret increase >= .01,16,16,PASS
+10,Opposite donor belief separation >= .20,16,16,PASS
+11,Recurrent regret within .01 of exact on selected and held,16,16,PASS
+12,Exact Bayesian regret is zero,16,16,PASS
+13,Reward-only recurrence equals memoryless,16,16,PASS
+14,External and internal metrics are identical,16,16,PASS
+15,Recurrent learner exceeds matched external by .01,0,16,FAIL
+16,Recurrent learner exceeds exact Bayesian by .01,0,16,FAIL
+17,Active advantage vs interval3 >= .01 at selected cell,16,16,PASS
+18,All active paired deficits to Bayesian <= .01,12,16,PASS
+19,Active source relabeling reward shift <= .005,16,16,PASS
+20,"All service actions, probes and rewards match",16,16,PASS
+21,Active gain vs fitted table >= .005 selected,0,16,FAIL
+22,Active gain vs delayed-reward RNN >= .005 selected,0,16,FAIL
+23,Donor changes at least .10 of repairs,16,16,PASS
