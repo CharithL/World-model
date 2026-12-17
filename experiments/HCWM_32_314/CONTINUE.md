@@ -1,3 +1,13 @@
+# HCWM 3.45E-S | Prospective code published, first training pending
+
+[Protocol](study345es/PLAN.md) · [Source hashes](study345es/sources.sha256) · [Reproduction](study345es/README.md) · [Corrected E-R](https://github.com/CharithL/World-model/commit/a273e22f760f0a5ab3a4f099051b0bf772317daa)
+
+The current interactive continuation owns this run while active. Do not duplicate a running stage. E-S tests joint predictive states on stale and never-true contents, including false memories whose repair leaves the action unchanged. All 16 seeds and the 12-part joint gate are fixed in the protocol. The first-order and reward alternatives remain explicit. Level 8 is unresolved.
+
+If interrupted, verify the head, check concurrent activity, preserve and publish any partial results and logs before retries. If this is still a source-only checkpoint with no existing run, verify every source and input and run the first archive in a fresh directory. Publish and verify all parameters, controls, per-seed results, failures and hashes before replay. Use a separate directory with two workers for replay. Compare, publish and verify before advancing. No fresh confirmation can be inferred from replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-R | Correction complete and reproduced
 
 [Findings](study345er/RESULTS.md) · [Original scoring](study345er/results/original_criteria.csv) · [Amendment](study345er/PLAN.md) · [Replay](study345er/RUN_LOG.md)

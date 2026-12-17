@@ -1,0 +1,10 @@
+# Reproducing E-S
+
+Use Python 3.12 and NumPy 2.3.5 on CPU. Read [the prospective design](PLAN.md), [workflow](../WORKFLOW.md) and [restart notes](../CONTINUE.md). The input manifest includes the corrected E-R findings and exact counts for provenance. No downloads or external compute are needed.
+
+1. Verify the branch head and every source, plan and hash file against GitHub before testing, compiling or executing. Use fresh paths. Preserve previous archives.
+2. In this directory, use `set -euo pipefail` and `JOBS=4 bash run.sh "$PWD/first" 2>&1 | tee first.log`. A run starts with source validation and gradient checks. Each seed produces a complete parameter archive and metric checkpoint. If interrupted, publish all available files including the log and any incomplete seed before any retry. Do not select or replace seeds. Verify and publish any recovery change before executing it.
+3. Publish the complete first directory as `results/` and the log as `results.log`. Verify all remote files and the branch head before replay. Run `JOBS=2 bash run.sh "$PWD/second" 2>&1 | tee second.log` into a separate fresh directory.
+4. Use `diff -qr first second`, `cmp first.log second.log` and `(cd second && sha256sum -c ../first/manifest.sha256)`. Publish both copies if they differ. Otherwise retain the shared content by hash and publish the replay log, comparison, findings and next plan. Verify before advancing.
+
+The base64 field for each array in parametersSEED.json contains zlib-compressed C-order bytes. Decode with base64, decompress with zlib, and read using that field's NumPy dtype and shape. The archives include both fitted networks, code, reader weights, fit masks, map splits and order, nuisance draws, fitted lookup and reward parameters, and probe and sham subspaces. Histories, reward proposals and batches regenerate from the published seed streams. The tables scores.csv, interventions.csv, metrics.csv, trace.csv and decisions.csv preserve measurements per seed. checks.csv reports the joint gate and two separate controls. The shared manifest covers every file inside the output directory other than itself.
