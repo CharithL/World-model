@@ -1,0 +1,5 @@
+# E-V verification | 17 December 2026
+
+Python 3.12.16, NumPy 2.3.5, single-threaded. [Initial protocol](https://github.com/CharithL/World-model/commit/0f30be2a62135f1c0025b573fabaf11e4a124ed9) and 36 E-U paths verified on GitHub before execution. [Original failure](https://github.com/CharithL/World-model/commit/20c53aaf29b5ad1c867e874bcbdc4d754e1e761b) preserved and verified before correction. Terminal LF decoding error before any seed. Partial bounds identical to completed run.
+
+[Fix](https://github.com/CharithL/World-model/commit/6f4d3b32c6633060dfaa48b6f5852ec8b5da46d6) verified with continuation, five study paths and 36 E-U paths before retry. No design change. [First complete outputs](https://github.com/CharithL/World-model/commit/1504f1abd3ade6f69826e5c741ffc5d69e196b30) verified with six changed paths plus the same 41 inputs before separate replay. Used [commands](README.md) with ../vreplay as fresh destination. Both completed, directories and logs byte-identical, manifest checked against replay. See [comparison and hashes](comparison.txt), [first log](results.log), [replay log](replay.log). Store identical files once. No new training.

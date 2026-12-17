@@ -1,3 +1,9 @@
+# HCWM 3.45E-V | Reproduced, E-W unstarted
+
+[Findings](study345ev/RESULTS.md) · [Replay](study345ev/RUN_LOG.md) · [Proposed E-W](study345ev/NEXT.md) · [E-U](study345eu/RESULTS.md). Level 8 unresolved. E-U joint 0/16. E-V explained both removal scores in all seeds and frozen direct reward extension made zero errors over 75,497,472 utility decisions. Both studies reproduced exactly. No new confirmation. Check concurrent work and WORKFLOW.md before E-W. Publish and verify protocol, code, hashes and restart instructions before execution. Do not repeat completed studies as new evidence.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-V | First complete archive, replay pending
 
 [Fixed source](https://github.com/CharithL/World-model/commit/6f4d3b32c6633060dfaa48b6f5852ec8b5da46d6) · [Results](study345ev/results/summary.json) · [Restart](study345ev/README.md). All 16 frozen reward fits sufficient. Both removal failures explained in every seed. This continuation owns replay while active. Verify all inputs and archive before separate replay only. Level 8 unresolved.
