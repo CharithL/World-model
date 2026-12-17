@@ -1,3 +1,9 @@
+# HCWM 3.45D | Corrected scorer
+
+[Correction](study345d/RECOVERY.md) · [Frozen protocol](study345d/PLAN.md) · [Runner](study345d/README.md)
+
+Use the corrected source for fresh execution. The pre-analysis consistency check now respects the registered follow-up window. Only the scorer validation changed. The first-run archive and diagnostic log have been retained separately pending results publication.
+
 # Resume at HCWM 3.45D | Published design and code
 
 [Plan](study345d/PLAN.md) · [Handoff](study345d/README.md) · [Input hashes](study345d/sources.sha256) · [Workflow](WORKFLOW.md)

@@ -47,7 +47,12 @@ def data(root):
     locked = d[d.method=="locked"]
     require((locked.initial==locked.endmask).all() and not locked.edited.any(), "lock")
     require((d.loc[d.source==0,"redirects"]==0).all(), "intact routing")
-    require((d.loc[d.stable==1,"target"]==d.loc[d.stable==1,"endmask"]).all(), "retention")
+    # stable ends at min(birth+128, death). endmask is recorded at death.
+    # Only compare them when the two endpoints coincide or no edit ever occurred.
+    require(((d.stable==0)|(d.birth>=0)).all(), "recovery before promotion")
+    same_end=(d.panel!="natural")|(d.birth+128>=1072)|(d.edited==0)
+    chk=d[(d.stable==1)&same_end]
+    require((chk.target==chk.endmask).all(), "retention at common endpoint")
     require((d.stable<=d.behavior).all(), "action support")
     return d,h
 
