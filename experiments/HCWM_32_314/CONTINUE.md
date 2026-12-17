@@ -1,3 +1,11 @@
+# HCWM 3.45E-T | Frozen diagnostic published, first evaluation pending
+
+[Protocol](study345et/PLAN.md) · [Reproduction](study345et/README.md) · [Input hashes](study345et/sources.sha256) · [Verified E-S replay](https://github.com/CharithL/World-model/commit/d1360caf5ca2a0b155db76ad7f85d2e6978a596f)
+
+The interactive continuation owns this stage while active. Check for overlapping work first. On interruption, verify the branch and inputs, preserve partial outputs before retries, and follow [WORKFLOW.md](WORKFLOW.md). Run the new E-T diagnostic on all 16 frozen E-S fits. Publish every outcome before replay with two workers. Keep E-S unchanged. This is explanatory analysis, not fresh confirmation. Level 8 remains unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-S | Reproduced, E-T pending
 
 [Findings](study345es/RESULTS.md) · [Run log](study345es/RUN_LOG.md) · [First archive](https://github.com/CharithL/World-model/commit/28232bf4593dce066a0d24136d95f076515c10f4) · [Decisions](study345es/results/decisions.csv)
