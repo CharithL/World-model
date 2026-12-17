@@ -1,3 +1,11 @@
+# HCWM 3.45E-B | Source checkpoint
+
+[Design](study345eb/PLAN.md) · [Reproduction](study345eb/README.md) · [Workflow](WORKFLOW.md)
+
+The researcher authorized a new neural learning experiment. The 3.45E-A stop on the inference about Level 8 remains in force. No 3.45E-B training has run at this checkpoint. Verify the hcwm-23 head and source files, then run the frozen batch once in a fresh directory. Publish and verify all first outputs before replay. No follow-up is automatic.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-A | Completed and reproduced
 
 [Findings](study345ea/RESULTS.md) · [All 13 checks](study345ea/results/gates.csv) · [Replay and restart](study345ea/RUN_LOG.md) · [Design](study345ea/PLAN.md) · [Workflow](WORKFLOW.md)

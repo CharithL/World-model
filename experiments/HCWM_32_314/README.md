@@ -1,4 +1,6 @@
-# HCWM 3.2R–3.45E-A | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-B | What can the agent learn about its own errors?
+
+**3.45E-B · Source checkpoint** · [Protocol](study345eb/PLAN.md) · [Run guide](study345eb/README.md) · [Status](CONTINUE.md)
 
 **3.45E-A complete** · [Findings](study345ea/RESULTS.md) · [14 outputs replayed](study345ea/RUN_LOG.md) · [Mathematical preflight](study345ea/PLAN.md) · [Reproduction instructions](study345ea/README.md) · [Status](CONTINUE.md)
 
