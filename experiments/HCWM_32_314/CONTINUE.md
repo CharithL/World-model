@@ -1,3 +1,13 @@
+# HCWM 3.45E-S | First archive, replay pending
+
+[Source](https://github.com/CharithL/World-model/commit/44d1a7bbee450fc7d8fb44b1129962b05037ce8f) · [Checks](study345es/results/checks.csv) · [Per-seed values](study345es/results/metrics.csv) · [Interventions](study345es/results/interventions.csv) · [Manifest](study345es/results/manifest.sha256) · [First log](study345es/results.log)
+
+All 16 seeds completed. Zero met all primary conditions. The reward-based control reached perfect joint performance and input intervention accuracy. The first seven primary checks passed on every seed. Input stability, latent transplants and selective necessity remain unresolved. No Level 8 claim.
+
+This interactive continuation owns the active replay. Check for concurrent work. On interruption verify this head, every first file including all 16 parameter archives and the published sources. Use a fresh separate two-worker replay according to study345es/README.md, compare both directories and logs against the first manifest, then publish the reproduction record, findings and next plan. Do not retrain a new study before those are verified.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-S | Prospective code published, first training pending
 
 [Protocol](study345es/PLAN.md) · [Source hashes](study345es/sources.sha256) · [Reproduction](study345es/README.md) · [Corrected E-R](https://github.com/CharithL/World-model/commit/a273e22f760f0a5ab3a4f099051b0bf772317daa)

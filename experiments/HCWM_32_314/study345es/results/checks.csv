@@ -1,0 +1,16 @@
+criterion,seeds,required,met
+world_and_both_histories,16,12,1
+current_and_full_panel,16,12,1
+held_combinations,16,12,1
+repair_and_collisions,16,12,1
+all_seven,16,12,1
+flag_copy_flat_external,16,12,1
+train_only_decoders,16,12,1
+input_selectivity,0,12,0
+transplant,0,12,0
+rank_matched_control,0,12,0
+necessity,0,12,0
+ablation_exclusivity,8,12,0
+all_primary,0,12,0
+reward_sufficient,16,12,1
+recurrent_behavior,16,12,1
