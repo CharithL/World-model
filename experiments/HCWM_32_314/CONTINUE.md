@@ -1,3 +1,9 @@
+# HCWM 3.45E-J | Source checkpoint
+
+[Plan](study345ej/PLAN.md) · [Run](study345ej/README.md) · [Hashes](study345ej/sources.sha256). E-I qualified the selected cell. E-J has not yet run. Verify this head, every source and the E-I selection before execution. Publish all first outputs, verify, then replay separately. The matched service and Bayesian comparator constrain interpretation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-I | Completed and reproduced
 
 [Findings](study345ei/RESULTS.md) · [Twelve decisions](study345ei/results/checks.csv) · [Selected cell](study345ei/results/selection.csv) · [Replay](study345ei/RUN_LOG.md) · [Protocol](study345ei/PLAN.md)
