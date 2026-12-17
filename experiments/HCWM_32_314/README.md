@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-K | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-L | What can the agent learn about its own errors?
+
+**3.45E-L complete** · [Findings](study345el/RESULTS.md) · [Reproduction](study345el/RUN_LOG.md) · [Protocol](study345el/PLAN.md)
+
+Ten of 16 checks passed. Only five networks of 16 met .90 accuracy on held reader assignments. Both structured tables reached 100% using supplied addresses. Level 8 is unresolved.
+
 
 **3.45E-K complete** · [Findings](study345ek/RESULTS.md) · [Reproduction](study345ek/RUN_LOG.md) · [Protocol](study345ek/PLAN.md)
 

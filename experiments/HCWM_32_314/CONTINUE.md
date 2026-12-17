@@ -1,3 +1,13 @@
+# HCWM 3.45E-L | Completed and reproduced
+
+[Findings](study345el/RESULTS.md) · [Reproduction](study345el/RUN_LOG.md) · [Protocol](study345el/PLAN.md)
+
+Source 6878be963df3b645941dd7b621679c53ebfdfea9. First archive 456b60b25e0891097c074a3b8fc5e1985338813d. Ten of 16 checks passed. Only five networks of 16 met .90 accuracy on held reader assignments. Both structured tables reached 100% using supplied addresses. Level 8 is unresolved.
+
+Next is E-M. Hide each query's input pair in shuffled channels, test whether a simple reward-based selector discovers the pair, and compare with supplied, random and incorrect addressing as well as unstructured recurrence. Use a fresh split for each seed. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-L | First results
 
 Source 6878be963df3b645941dd7b621679c53ebfdfea9. Ten of sixteen checks passed. Joint accuracy was 96.40% on familiar assignments and 83.96% on held assignments. Only 5/16 seeds cleared .90 held accuracy. Both factor tables reached 100%. Level 8 remains unresolved.
