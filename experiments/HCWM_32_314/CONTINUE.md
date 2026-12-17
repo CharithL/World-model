@@ -1,3 +1,11 @@
+# HCWM 3.45E-D | Source checkpoint
+
+[Design](study345ed/PLAN.md) · [Reproduction](study345ed/README.md) · [Workflow](WORKFLOW.md)
+
+E-C verification is complete. E-D is an exact assay on frozen E-C circuits, with a separate delayed information calculation. No E-D evaluation at this checkpoint. Verify the remote head and sources before running. Publish and verify all first outputs before replay and further study.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-C | Completed and reproduced
 
 [Findings](study345ec/RESULTS.md) · [Tests](study345ec/results/gates.csv) · [Replay](study345ec/RUN_LOG.md) · [Design](study345ec/PLAN.md) · [Workflow](WORKFLOW.md)
