@@ -1,0 +1,97 @@
+PLAN.md: OK
+README.md: OK
+dependencies.sha256: OK
+batch.py: OK
+routing.py: OK
+run.sh: OK
+../study345eb/train.py: OK
+../study345eb/discovery.py: OK
+../study345eb/task.py: OK
+../study345eb/network.py: OK
+../study345eb/score.py: OK
+3.12.16 2.3.5 1.17.0
+gradient check passed
+completed 100
+completed 101
+completed 102
+completed 103
+completed 104
+completed 105
+completed 106
+completed 107
+completed 108
+completed 109
+completed 110
+completed 111
+completed 112
+completed 113
+completed 114
+completed 115
+completed 116
+completed 117
+completed 118
+completed 119
+completed 120
+completed 121
+completed 122
+completed 123
+completed 124
+completed 125
+completed 126
+completed 127
+completed 128
+completed 129
+completed 130
+completed 131
+1 PASS 32 / 32 Exact pair and WPP route
+2 PASS 32 / 32 Reader >= .90
+3 PASS 32 / 32 Held-out >= .80
+4 PASS 32 / 32 World >= .95
+5 PASS 32 / 32 Held-out gain vs joint >= .30
+6 PASS 32 / 32 Held-out gain vs sham >= .30
+7 PASS 32 / 32 Reader leakage reduction vs joint >= .20
+8 PASS 32 / 32 Memory tracking >= .85 and world leakage <= .05
+9 PASS 32 / 32 World tracking >= .95 and reader leakage <= .05
+10 PASS 31 / 32 Rekey and nuisance changes <= .05
+11 PASS 31 / 32 Held-out gain vs joint with test-only routing >= .10
+12 PASS 32 / 32 Held-out gain vs routed with test-only mixing >= .10
+13 PASS 31 / 32 Held-out within .02 of fitted table or better
+14 FAIL 0 / 32 Held-out gain vs fitted table >= .05
+files 37 manifest 120f6dd2984dcbf418ea78a9a14c46719ce4d53bdac1e50f350be0e77162e8ed
+candidates.csv: OK
+gates.csv: OK
+routes.csv: OK
+scores.csv: OK
+summary.csv: OK
+weights/seed100.csv: OK
+weights/seed101.csv: OK
+weights/seed102.csv: OK
+weights/seed103.csv: OK
+weights/seed104.csv: OK
+weights/seed105.csv: OK
+weights/seed106.csv: OK
+weights/seed107.csv: OK
+weights/seed108.csv: OK
+weights/seed109.csv: OK
+weights/seed110.csv: OK
+weights/seed111.csv: OK
+weights/seed112.csv: OK
+weights/seed113.csv: OK
+weights/seed114.csv: OK
+weights/seed115.csv: OK
+weights/seed116.csv: OK
+weights/seed117.csv: OK
+weights/seed118.csv: OK
+weights/seed119.csv: OK
+weights/seed120.csv: OK
+weights/seed121.csv: OK
+weights/seed122.csv: OK
+weights/seed123.csv: OK
+weights/seed124.csv: OK
+weights/seed125.csv: OK
+weights/seed126.csv: OK
+weights/seed127.csv: OK
+weights/seed128.csv: OK
+weights/seed129.csv: OK
+weights/seed130.csv: OK
+weights/seed131.csv: OK

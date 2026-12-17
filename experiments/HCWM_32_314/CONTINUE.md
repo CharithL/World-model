@@ -1,8 +1,10 @@
-# HCWM 3.45E-C | First batch completed
+# HCWM 3.45E-C | Completed and reproduced
 
-[Design](study345ec/PLAN.md) · [Tests](study345ec/results/gates.csv) · [First log](study345ec/first.log) · [Manifest](study345ec/results/manifest.sha256) · [Reproduction](study345ec/README.md)
+[Findings](study345ec/RESULTS.md) · [Tests](study345ec/results/gates.csv) · [Replay](study345ec/RUN_LOG.md) · [Design](study345ec/PLAN.md) · [Workflow](WORKFLOW.md)
 
-Source 8aeb5cbb2031017570cebbd6257a56e927d9486c was verified before execution. Thirteen criteria passed and criterion 14 failed. The routed neural learner scored 99.80% on held-out combinations compared with 4.20% in the joint control and 100% for the fitted table. Verify the output checkpoint before clean replay. Reload the archived models and publish the verification before advancing. Keep the simpler strategy in subsequent designs.
+The source checkpoint was 8aeb5cbb2031017570cebbd6257a56e927d9486c and first results are at c9c33b29e4001b1266c40cf2ec0376d7d8f7250a. All 37 CSVs reproduced. Thirteen criteria passed, including the prespecified transfer rescue. Held-out accuracy was 99.80% with routing, 4.20% with mixed inputs and 100% for the fitted reward table. Validation ties on every seed favored smaller sources by design. Level 8 remains unresolved.
+
+Next unused stage is 3.45E-D. Test a repair decision requiring both memory and world, check the achievable value versus simpler rules first, and retain the table. Publish and verify code before execution, results before replay, then verification before another study.
 
 ## Earlier checkpoints
 
