@@ -1,3 +1,11 @@
+# HCWM 3.45E-E | First execution failed and preserved
+
+[Failure record](study345ee/FAILED.md) · [Log](study345ee/failed/first.log) · [Partial manifest](study345ee/failed/partial.sha256) · [Protocol](study345ee/PLAN.md) · [Workflow](WORKFLOW.md)
+
+Source 8011d20a930bc35089ba99cc5af297cdcaaa91c6 preceded execution. Source hashes and the gradient check passed. A reporting-only NumPy truth-value error stopped the driver before scientific scoring. Partial parameters for seeds 200–217 are preserved and may not be reused. Publish and verify the one-line reporting correction before a complete run in a new directory.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-E | Source checkpoint
 
 [Protocol](study345ee/PLAN.md) · [Reproduction](study345ee/README.md) · [Workflow](WORKFLOW.md)

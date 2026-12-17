@@ -1,0 +1,50 @@
+PLAN.md: OK
+README.md: OK
+qnet.py: OK
+study.py: OK
+score.py: OK
+run.py: OK
+run.sh: OK
+python 3.12.16 numpy 2.3.5 scipy 1.17.0
+gradient check passed
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ee/study.py", line 309, in run_seed
+    info = dict(seed=seed,slots=tag(slots),permutation=tag(pi),true_pair=tag(true_pair),
+                                ^^^^^^^^^^
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ee/study.py", line 17, in tag
+    return ''.join(map(str, mask)) if mask else '-'
+                                      ^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ee/run.py", line 43, in <module>
+    main()
+  File "/workspace/scratch/ff40215536cc/experiments/HCWM_32_314/study345ee/run.py", line 26, in main
+    for info,detail,rows in pool.map(run_seed,[(s,args.out) for s in SEEDS]):
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
