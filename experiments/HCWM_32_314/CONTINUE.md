@@ -1,3 +1,11 @@
+# HCWM 3.45E-H | Source checkpoint
+
+[Protocol](study345eh/PLAN.md) · [Reproduction](study345eh/README.md) · [Input hashes](study345eh/sources.sha256) · [Workflow](WORKFLOW.md)
+
+E-G is complete. E-H prospectively audits a persistent two-source change-point task with exact dynamic programming over frozen hazard and probe-price grids. No E-H code has run at this checkpoint. Verify the branch head and all five source bytes before execution. If no grid cell meets every registered value and probe-rate condition, stop before neural E-I. Publish and verify every first output before replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-G | Completed and reproduced
 
 [Findings](study345eg/RESULTS.md) · [All 20 decisions](study345eg/results/gates.csv) · [Replay](study345eg/RUN_LOG.md) · [Protocol](study345eg/PLAN.md) · [Workflow](WORKFLOW.md)
