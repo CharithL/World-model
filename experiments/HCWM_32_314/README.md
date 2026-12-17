@@ -1,8 +1,8 @@
 # HCWM 3.2R–3.45E-R | What can the agent learn about its own errors?
 
-**3.45E-R correction pending** · [Protocol](study345er/PLAN.md) · [Original archive](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er)
+**3.45E-R corrected and reproduced** · [Findings](study345er/RESULTS.md) · [Original scoring](study345er/results/original_criteria.csv) · [Exact counts](study345er/results/ceilings.csv) · [Replay](study345er/RUN_LOG.md)
 
-The old 14/14 claim is withdrawn. Four checks used constants. The expected ceiling given world, both maps and the false flag is 50%. Level 8 remains unresolved.
+The false flag with the visible world and maps gives a 50% current-action ceiling. Original check 5 failed, leaving 13/14. Four previously hard-coded checks now use measured counts. All amended equalities hold. Level 8 remains unresolved.
 
 **3.45E-Q complete** · [Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
 

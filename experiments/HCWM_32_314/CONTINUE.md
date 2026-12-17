@@ -1,3 +1,15 @@
+# HCWM 3.45E-R | Correction complete and reproduced
+
+[Findings](study345er/RESULTS.md) · [Original scoring](study345er/results/original_criteria.csv) · [Amendment](study345er/PLAN.md) · [Replay](study345er/RUN_LOG.md)
+
+Source 76356f5db2c1e6a200dc01831b5177132e7e5727. First archive 98a993869060d7b91ec7576b16b9b7a88b1f4536. Verified all files before running and before replay. Six CSVs, manifest and log reproduced byte for byte. The original 14/14 claim is withdrawn. Checks 3–6 now use measured counts. Original check 5 failed with 4,608/9,216 correct versus its .25 claim. The other 13 hold. The .50 amendment is retrospective. E-R trained no learner. A factorized rule remains sufficient. Level 8 is unresolved.
+
+The next unused stage is exploratory E-S. Compare a learned bottleneck with equal-information first-order, copy, tabular, reward-based and recurrent controls and a matched external map. Use a learner's operative reader. Hold out world–memory–reader combinations and partial panels, and include both stale and never-true memories. Require independent world action and forecasts, transfer across queries, targeted state transplantation, selective ablation, directionality and exclusivity. Score the false-flag strategy on the actual split. The 50% bound applies to E-R's uniform design. Break the coincidence between repair and falsity with some many-to-one readers or measure the specific action after repair. Inspect surviving factorized solutions and any equivalent relabeling. Publish exact thresholds and fresh seeds before any training. A qualifying study still needs separate fresh confirmation with unchanged criteria and controls.
+
+Check the live head and concurrent activity first. Use the workflow in WORKFLOW.md. Preserve all failures and first results before replay. Do not rerun E-R. Stop on independently confirmed Level 8 without proceeding to Level 9.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-R | First corrected outputs, verify before replay
 
 [First results](study345er/RESULTS.md) · [Counts](study345er/results/ceilings.csv) · [Source](https://github.com/CharithL/World-model/commit/76356f5db2c1e6a200dc01831b5177132e7e5727)

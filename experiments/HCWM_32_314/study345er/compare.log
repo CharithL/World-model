@@ -1,9 +1,12 @@
+ceilings.csv: OK
 checks.csv: OK
 interventions.csv: OK
+original_criteria.csv: OK
 states.csv: OK
 summary.csv: OK
-a4fb8234cbc091ed7ff137a5db63b8dd9f11e5f3f6bc8674e7ee1faec034eb2e  results/manifest.sha256
-a4fb8234cbc091ed7ff137a5db63b8dd9f11e5f3f6bc8674e7ee1faec034eb2e  replay/manifest.sha256
-17054c0279f91e733904bb92ff156387057b8203384f9808354f70500b255da7  results.log
-17054c0279f91e733904bb92ff156387057b8203384f9808354f70500b255da7  replay.log
-Directories and logs identical
+63e0fa8785d3c2fc399ce986748a59d25e6f7f4051fa451273670a8764cd5204  results/manifest.sha256
+63e0fa8785d3c2fc399ce986748a59d25e6f7f4051fa451273670a8764cd5204  replay/manifest.sha256
+f6568e7876f838b84ae15275124d19c805ce6394164b73344f815506b5276ffe  results.log
+f6568e7876f838b84ae15275124d19c805ce6394164b73344f815506b5276ffe  replay.log
+Enumeration matches original df86146.
+Manifest, recursively compared outputs and console logs are byte-identical.
