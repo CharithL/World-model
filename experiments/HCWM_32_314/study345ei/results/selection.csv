@@ -1,0 +1,2 @@
+status,hazard,probe_cost,horizon,active_per_step,no_probe_per_step,memoryless_per_step,always_probe_per_step,fixed_interval_per_step,best_fixed_interval,gain_no_probe,gain_memoryless,gain_always,gain_fixed,probe_rate,memoryless_probe_rate,fixed_probe_rate
+QUALIFIED,0.125,0.25,64,0.473086528119438,0.3671875,0.4375,0.375,0.4544677734375,3,0.10589902811943802,0.03558652811943802,0.09808652811943802,0.01861875468193802,0.35886527194976825,0.28125,0.34375

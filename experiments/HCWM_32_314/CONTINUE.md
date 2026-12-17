@@ -1,3 +1,11 @@
+# HCWM 3.45E-I | First feasibility run complete
+
+[Protocol](study345ei/PLAN.md) · [Twelve decisions](study345ei/results/checks.csv) · [Selected cell](study345ei/results/selection.csv) · [Full grid](study345ei/results/grid.csv) · [First log](study345ei/first.log) · [Manifest](study345ei/results/manifest.sha256)
+
+Source 26449802c3029839fc98fa139f55e94a4e6b6498 preceded execution. All twelve checks passed. The selected cell has hazard 1/8, probe cost 1/4 and a 35.89% optimal probe rate. Exact belief control gained 0.10590 token per step over no probe, 0.03559 over memoryless optional probing, 0.09809 over always probing and 0.01862 over the best hazard-aware fixed interval. This qualifies a later neural E-J comparison. Exact Bayesian belief is still a sufficient simple representation, so Level 8 remains unresolved. Verify all outputs before replay or E-J design.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-I | Source checkpoint
 
 [Protocol](study345ei/PLAN.md) · [Reproduction](study345ei/README.md) · [Input hashes](study345ei/sources.sha256) · [Workflow](WORKFLOW.md)

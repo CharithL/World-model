@@ -1,0 +1,13 @@
+id,criterion,decision
+1,At least one grid cell satisfies all registered conditions,PASS
+2,Selected gain over no probe is at least .04,PASS
+3,Selected gain over memoryless is at least .03,PASS
+4,Selected gain over always probe is at least .015,PASS
+5,Selected gain over best fixed interval is at least .01,PASS
+6,Selected probe rate is between .05 and .50,PASS
+7,Selected hazard is strictly between zero and one half,PASS
+8,Active weakly beats no probe in every cell,PASS
+9,Active weakly beats memoryless in every cell,PASS
+10,Some active cell beats always probe by more than .015,PASS
+11,Some active cell beats best fixed interval by more than .01,PASS
+12,Exact Bayesian belief remains a sufficient simple representation,PASS
