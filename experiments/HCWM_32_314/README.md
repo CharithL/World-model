@@ -1,9 +1,8 @@
-# HCWM 3.2R–3.45E-P | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-R | What can the agent learn about its own errors?
 
-**3.45E-R complete** · [Findings](study345er/RESULTS.md) · [Reproduction](study345er/RUN_LOG.md) · [Protocol](study345er/PLAN.md)
+**3.45E-R correction pending** · [Protocol](study345er/PLAN.md) · [Original archive](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er)
 
-All fourteen exact checks passed. The counterfactual task requires all 384 world, memory and reader states and exhibits the registered causal dissociations. No learner was trained. Level 8 remains unresolved.
-
+The old 14/14 claim is withdrawn. Four checks used constants. The expected ceiling given world, both maps and the false flag is 50%. Level 8 remains unresolved.
 
 **3.45E-Q complete** · [Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
 

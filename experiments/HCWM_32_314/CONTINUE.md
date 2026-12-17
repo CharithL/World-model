@@ -1,3 +1,11 @@
+# HCWM 3.45E-R | Corrected sources awaiting execution
+
+[Amendment](study345er/PLAN.md) · [Instructions](study345er/README.md) · [Source hashes](study345er/sources.sha256) · [Original archive](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er)
+
+The prior 14/14 claim is withdrawn. Checks 3 through 6 were hard-coded and the original check 5 must be scored against its actual .25 equality as well as the corrected 1/2 equality. Existing outputs are v1. The current interactive run owns this correction while active. Do not duplicate. On interruption, verify the current head, all sources and the E-Q provenance. Retain any partial files before retrying. Run into a fresh directory and archive the first results, tests, manifest and log under the canonical paths. Verify before a separate replay. Do not advance to exploratory E-S until the replay and interpretation are published and verified. No Level 8 finding.
+
+## Historical checkpoints, including superseded v1 claims
+
 # HCWM 3.45E-R | Completed and reproduced
 
 [Findings](study345er/RESULTS.md) · [Reproduction](study345er/RUN_LOG.md) · [Protocol](study345er/PLAN.md)

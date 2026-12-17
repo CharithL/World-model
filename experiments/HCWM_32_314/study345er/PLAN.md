@@ -1,3 +1,28 @@
+# HCWM 3.45E-R | Correction to the exhaustive audit
+
+**Post hoc amendment, locked before re-execution.** The [original study](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er) reported four unconditional passes. Checks 3 through 6 and their summary values were constants. The original plan follows verbatim below. Score every original check in `original_criteria.csv`, including the original .25 requirement for check 5. Separately report the amended mathematical checks in `checks.csv`. The historical gate cannot be recovered by changing the expected value.
+
+## Estimand and decisions
+
+Use the same 9,216 equally weighted states, with no fitted learner, random draws or seed selection. For each observable tuple, count each target value and take the largest count. Sum these counts and divide by the population size using exact rational arithmetic. Record the observation, target, group count, numerator, denominator and fraction in `ceilings.csv`. No response fields enter the observations unless named. R and E are operative and external map indices.
+
+| Check | Visible | Target | Required equality |
+|---|---|---|---|
+| 3 | M, R, E | W | 1/4 |
+| 4 | W, R, E | R(M) | 1/4 |
+| 5 amended | W, R, E, F = 1[M differs from W] | R(M) | 1/2 |
+| 6 | W, M, E | each R(i), i = 0 through 3 | 1/4 for every i |
+
+A true memory has M = W. A false one leaves three equiprobable possibilities. Thus the expected fraction correct is 1/4 × 1 + 3/4 × 1/3 = 1/2. Report both strata independently. As diagnostics also score F as the sole input, which discards W and R as well, and the joint panel given W, M, E. Neither replaces a registered check. The summary reports the maximum of the four coordinate ceilings and check 6 tests all four.
+
+## Implementation safeguards and scope
+
+The regression suite checks unequal group sizes, duplicates a single case to break all four expectations and perturbs each decision input separately. These synthetic regression cases never enter the audit. Keep checks 1, 2 and 7 through 14 unchanged. Materialize the table on lexicographic map indices 0 through 17 and default to zero for each action on indices 18 through 23. Infer repair by comparing its current action to the predicted action for W. Evaluate the factorized solution via an inverse map. Rotate the external input explicitly, verify every coordinate changes and count observed response changes. Disconnection is structural. Falsity and repair coincide for bijections, and the constant-world interpretation of never-true contents supplies no temporal evidence about stale memories.
+
+Any original failure remains a failure. Only if the corrected mathematical checks and replay agree may an explicitly exploratory E-S investigate learning under the corrected bound, as separately requested. This does not satisfy the original gate or establish Level 8. On discrepancies preserve the output and inspect before retrying.
+
+---
+
 # HCWM 3.45E-R | Minimal state for world and false-memory counterfactuals
 
 **Prospective exhaustive representational audit** · Parent `b59acd5c49e1d0d920acdc462b7e4186dc8af90f`

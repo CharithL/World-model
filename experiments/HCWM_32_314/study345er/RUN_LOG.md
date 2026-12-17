@@ -1,7 +1,3 @@
-# HCWM 3.45E-R | Reproduction record
+# E-R correction | Awaiting first run
 
-[Verified source](https://github.com/CharithL/World-model/commit/32ef28edb0c83a1c228b7cb36f46e871bc3def11) · [Verified first outputs](https://github.com/CharithL/World-model/commit/e535ba23b1f68b5f5a4604a9915e3cf4a33b5ff1) · [Comparison](compare.log) · [First log](results.log) · [Replay log](replay.log)
-
-Both exhaustive runs used Python 3.12.16. Each verified its published sources and E-Q provenance before execution. All four CSV files, the manifest and console log reproduced byte for byte.
-
-The replay checks deterministic implementation. It is not a learned replication or a fresh confirmatory study.
+The original 14/14 claim is withdrawn. Checks 3–6 were unconditional and check 5 has a wrong mathematical target. See the [amendment](PLAN.md) and [historical archive](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er). All output files here still refer to the old version until the corrected first archive is verified.
