@@ -1,0 +1,173 @@
+Wed Dec 16 23:52:00 UTC 2026
+bash run.sh run /workspace/scratch/fe159cb56f55/HCWM-3.45C/output 8
+PLAN.md: OK
+README.md: OK
+DATA.md: OK
+revision.hpp: OK
+study.cpp: OK
+score.py: OK
+run.sh: OK
+../study345b/learner.hpp: OK
+../study345b/world.hpp: OK
+../study345b/dev/lock.txt: OK
+../requirements.txt: OK
+online_bound 40632
+hidden_pair_5 PASS
+hidden_pair_6 PASS
+hidden_pair_7 PASS
+hidden_pair_8 PASS
+probe_means PASS
+no_evidence PASS
+sliding_window PASS
+clear_history PASS
+fresh_validation_0 PASS
+direction_0 PASS
+protected_0 PASS
+fresh_validation_1 PASS
+direction_1 PASS
+protected_1 PASS
+proposal_started PASS
+contradiction_veto PASS
+future_invariance PASS
+All synthetic checks passed. No confirmation streams used.
+Scoring boundaries PASS
+panel=natural cell=0 first=0 count=128
+panel=natural cell=0 first=128 count=128
+panel=natural cell=0 first=256 count=128
+panel=natural cell=0 first=384 count=128
+panel=natural cell=0 first=512 count=128
+panel=natural cell=0 first=640 count=128
+panel=natural cell=0 first=768 count=128
+panel=natural cell=0 first=896 count=128
+panel=natural cell=0 first=1024 count=128
+panel=natural cell=0 first=1152 count=128
+panel=natural cell=0 first=1280 count=128
+panel=natural cell=0 first=1408 count=128
+panel=natural cell=0 first=1536 count=128
+panel=natural cell=0 first=1664 count=128
+panel=natural cell=0 first=1792 count=128
+panel=natural cell=0 first=1920 count=128
+panel=natural cell=1 first=0 count=128
+panel=natural cell=1 first=128 count=128
+panel=natural cell=1 first=256 count=128
+panel=natural cell=1 first=384 count=128
+panel=natural cell=1 first=512 count=128
+panel=natural cell=1 first=640 count=128
+panel=natural cell=1 first=768 count=128
+panel=natural cell=1 first=896 count=128
+panel=natural cell=1 first=1024 count=128
+panel=natural cell=1 first=1152 count=128
+panel=natural cell=1 first=1280 count=128
+panel=natural cell=1 first=1408 count=128
+panel=natural cell=1 first=1536 count=128
+panel=natural cell=1 first=1664 count=128
+panel=natural cell=1 first=1792 count=128
+panel=natural cell=1 first=1920 count=128
+panel=natural cell=2 first=0 count=128
+panel=natural cell=2 first=128 count=128
+panel=natural cell=2 first=256 count=128
+panel=natural cell=2 first=384 count=128
+panel=natural cell=2 first=512 count=128
+panel=natural cell=2 first=640 count=128
+panel=natural cell=2 first=768 count=128
+panel=natural cell=2 first=896 count=128
+panel=natural cell=2 first=1024 count=128
+panel=natural cell=2 first=1152 count=128
+panel=natural cell=2 first=1280 count=128
+panel=natural cell=2 first=1408 count=128
+panel=natural cell=2 first=1536 count=128
+panel=natural cell=2 first=1664 count=128
+panel=natural cell=2 first=1792 count=128
+panel=natural cell=2 first=1920 count=128
+panel=natural cell=3 first=0 count=128
+panel=natural cell=3 first=128 count=128
+panel=natural cell=3 first=256 count=128
+panel=natural cell=3 first=384 count=128
+panel=natural cell=3 first=512 count=128
+panel=natural cell=3 first=640 count=128
+panel=natural cell=3 first=768 count=128
+panel=natural cell=3 first=896 count=128
+panel=natural cell=3 first=1024 count=128
+panel=natural cell=3 first=1152 count=128
+panel=natural cell=3 first=1280 count=128
+panel=natural cell=3 first=1408 count=128
+panel=natural cell=3 first=1536 count=128
+panel=natural cell=3 first=1664 count=128
+panel=natural cell=3 first=1792 count=128
+panel=natural cell=3 first=1920 count=128
+panel=natural cell=4 first=0 count=128
+panel=natural cell=4 first=128 count=128
+panel=natural cell=4 first=256 count=128
+panel=natural cell=4 first=384 count=128
+panel=natural cell=4 first=512 count=128
+panel=natural cell=4 first=640 count=128
+panel=natural cell=4 first=768 count=128
+panel=natural cell=4 first=896 count=128
+panel=natural cell=4 first=1024 count=128
+panel=natural cell=4 first=1152 count=128
+panel=natural cell=4 first=1280 count=128
+panel=natural cell=4 first=1408 count=128
+panel=natural cell=4 first=1536 count=128
+panel=natural cell=4 first=1664 count=128
+panel=natural cell=4 first=1792 count=128
+panel=natural cell=4 first=1920 count=128
+panel=natural cell=5 first=0 count=128
+panel=natural cell=5 first=128 count=128
+panel=natural cell=5 first=256 count=128
+panel=natural cell=5 first=384 count=128
+panel=natural cell=5 first=512 count=128
+panel=natural cell=5 first=640 count=128
+panel=natural cell=5 first=768 count=128
+panel=natural cell=5 first=896 count=128
+panel=natural cell=5 first=1024 count=128
+panel=natural cell=5 first=1152 count=128
+panel=natural cell=5 first=1280 count=128
+panel=natural cell=5 first=1408 count=128
+panel=natural cell=5 first=1536 count=128
+panel=natural cell=5 first=1664 count=128
+panel=natural cell=5 first=1792 count=128
+panel=natural cell=5 first=1920 count=128
+panel=natural cell=6 first=0 count=128
+panel=natural cell=6 first=128 count=128
+panel=natural cell=6 first=256 count=128
+panel=natural cell=6 first=384 count=128
+panel=natural cell=7 first=0 count=128
+panel=natural cell=7 first=128 count=128
+panel=natural cell=7 first=256 count=128
+panel=natural cell=7 first=384 count=128
+panel=natural cell=8 first=0 count=128
+panel=natural cell=8 first=128 count=128
+panel=natural cell=8 first=256 count=128
+panel=natural cell=8 first=384 count=128
+panel=probe cell=5 first=0 count=128
+panel=probe cell=5 first=128 count=128
+panel=probe cell=5 first=256 count=128
+panel=probe cell=5 first=384 count=128
+panel=probe cell=6 first=0 count=128
+panel=probe cell=6 first=128 count=128
+panel=probe cell=6 first=256 count=128
+panel=probe cell=6 first=384 count=128
+panel=probe cell=7 first=0 count=128
+panel=probe cell=7 first=128 count=128
+panel=probe cell=7 first=256 count=128
+panel=probe cell=7 first=384 count=128
+panel=probe cell=8 first=0 count=128
+panel=probe cell=8 first=128 count=128
+panel=probe cell=8 first=256 count=128
+panel=probe cell=8 first=384 count=128
+     group  n  passed  failed  inconclusive  group_pass
+   Natural  8       7       1             0       False
+Controlled  8       4       4             0       False
+    Causal  4       3       1             0       False
+   Utility  4       3       1             0       False
+Benchmarks  5       4       1             0       False
+Protection  6       6       0             0        True
+Full pass: False
+603bfd7ae47797657b33c7af33117c233f316cd3aaae2f177411e095dfd38f53  manifest.sha256
+Complete. See /workspace/scratch/fe159cb56f55/HCWM-3.45C/output/groups.csv and /workspace/scratch/fe159cb56f55/HCWM-3.45C/output/tests.csv. Preserve every failure.
+
+real	0m36.954s
+user	3m27.995s
+sys	0m3.624s
+exit=0
+Wed Dec 16 23:52:37 UTC 2026

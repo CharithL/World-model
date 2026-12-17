@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCWM 3.45C | Independent execution and audit</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f6;color:#192e3c;font:16px/1.55 system-ui,-apple-system,sans-serif}
+main{max-width:1110px;margin:auto;padding:0 4% 60px;background:white}
+header{background:#142f43;color:#fff;padding:36px 5% 32px;margin:0 -4.35% 24px;border-top:7px solid #16b39a}
+header p{margin:0;color:#c9e3e4;font-size:1.05rem}
+h1{font-size:clamp(2.5rem,5vw,3.6rem);letter-spacing:-.04em;line-height:1.25;margin:0}
+h2{font-size:1.57rem;line-height:1.25;border-top:1px solid #b7cbd0;padding-top:1rem;margin:2rem 0 1rem;break-after:avoid;scroll-margin-top:1rem}
+p,li{max-width:86ch}li{padding-bottom:.5em}a{color:#006859}
+nav{font-size:.88rem;line-height:1.45}nav ul{list-style-type:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:.4rem;padding:0;margin:1.2rem 0}nav li{padding:0}
+nav a{display:block;padding:.4rem .5rem;background:#eef5f4;color:#104b52;border-radius:.2rem;text-decoration:none}
+nav a:hover,nav a:focus{background:#c6e6de}
+.table{overflow-x:auto;margin:1rem 0 1.3rem}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.32;font-variant-numeric:tabular-nums}
+td,th{padding:.55rem .48rem;border-bottom:1px solid #dbe4e5;min-width:4.8em}
+td{vertical-align:top}th{background:#203e50;color:white;text-align:left;vertical-align:bottom;font-weight:600}
+tr:nth-child(even){background:#f1f6f6}tr{break-inside:avoid}tr:hover{background:#eef9f9}
+td:first-child{font-weight:600;min-width:3em}
+.pass{color:#04614f}.fail{color:#a13921}
+pre,code{font: .9em/1.55 ui-monospace,Consolas,monospace;background:#eef4f7;overflow-wrap:anywhere}pre{padding:1rem;white-space:pre-wrap}
+strong{font-weight:670}
+.overview{display:flex;max-width:44rem;gap:3rem;margin:22px 0 0;font-variant-numeric:tabular-nums}
+.overview b{font-size:2rem;line-height:1.2;display:block}
+.overview span{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#d4e8ef}
+.overview div:first-child b{color:#8eeed3}.overview div:nth-child(2) b{color:#ffb390}
+@media(max-width:660px){body{font-size:15px}.overview{gap:1.25rem}.table table{font-size:.82rem}}
+@media print{body{background:white;font-size:10pt}main{max-width:100%;padding:0}header{margin:0;color:#132f42;background:white;padding:12pt 0}header p{color:#193546}nav,.overview{display:none}.table{overflow:visible}table{font-size:8pt}th{background:#e0ecec;color:#112233}td,th{padding:4pt}h2{font-size:15pt}tr{break-inside:avoid}thead{display:table-header-group}p{orphans:3;widows:3}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>$title$</h1>
+<p>$subtitle$</p>
+<div class="overview"><div><b>27</b><span>Passed</span></div><div><b>8</b><span>Failed</span></div><div><b>0</b><span>Inconclusive</span></div></div>
+</header>
+<nav aria-label="Report sections">$table-of-contents$</nav>
+$body$
+</main>
+</body>
+</html>

@@ -1,3 +1,11 @@
+# Resume after the first HCWM 3.45C run
+
+[Run record and archive](study345c/results/README.md) · [Findings](study345c/results/HCWM-3.45C/HCWM-3.45C-report.md) · [All 35 decisions](study345c/results/HCWM-3.45C/output/tests.csv) · [Frozen plan](study345c/PLAN.md) · [Workflow](WORKFLOW.md)
+
+The independent eight-worker run of source `dc95691bce2627cc1838ed3f71ae4bb0f005e8c2` finished normally. Out of 35 registered tests, 27 passed, 8 failed and none were inconclusive. All failures were in T2. L7 sustained 136 of 182 natural corrections on C★ and 61 of 145 on T2. Fresh refitting also corrected these errors. Independent reflective self-modelling remains unresolved.
+
+The first run and audit are saved under `study345c/results/`. The original handoff below describes the source checkpoint. A separate worker-count replay is pending. For a future replay, follow the [run record](study345c/results/README.md) and retain the original output unchanged. No new study has started.
+
 # Resume at HCWM 3.45C | Design and code for independent execution
 
 [Runner handoff](study345c/README.md) · [Frozen design](study345c/PLAN.md) · [Output guide](study345c/DATA.md) · [Input hashes](study345c/sources.sha256) · [Workflow](WORKFLOW.md)

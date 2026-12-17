@@ -1,0 +1,9 @@
+manifest.sha256 134 verified 603bfd7ae47797657b33c7af33117c233f316cd3aaae2f177411e095dfd38f53
+raw.sha256 124 verified 19d94842b272227467c838de478410718ee62b44f0519aaf4dfd24813944c9c4
+Natural lives 13824 controlled futures 2048
+Last possible birth cases []
+Permutation, switches, injection sites, follow-up, hits, edits, first-write thresholds, gain components and no-write observables verified.
+35/35 decision and interval checks passed. Six group checks passed. Maximum absolute difference 2.3314683517128287e-15
+PASS [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 17, 18, 20, 21, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35]
+FAIL [8, 13, 14, 15, 16, 19, 22, 28]
+INCONCLUSIVE []

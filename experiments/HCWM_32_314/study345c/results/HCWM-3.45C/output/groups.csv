@@ -1,0 +1,7 @@
+group,n,passed,failed,inconclusive,group_pass
+Natural,8,7,1,0,False
+Controlled,8,4,4,0,False
+Causal,4,3,1,0,False
+Utility,4,3,1,0,False
+Benchmarks,5,4,1,0,False
+Protection,6,6,0,0,True
