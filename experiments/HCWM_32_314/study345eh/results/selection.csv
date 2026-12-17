@@ -1,0 +1,2 @@
+status,hazard,probe_cost,horizon,active_per_step,no_probe_per_step,memoryless_per_step,always_probe_per_step,gain_memoryless,gain_no_probe,gain_always,probe_rate,memoryless_probe_rate
+NO_QUALIFYING_CELL,,,,,,,,,,,,

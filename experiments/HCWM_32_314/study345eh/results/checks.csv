@@ -1,0 +1,11 @@
+id,criterion,decision
+1,At least one grid cell satisfies all value and probe bounds,FAIL
+2,Selected memoryless gain,FAIL
+3,Selected no-probe gain,FAIL
+4,Selected always-probe gain,FAIL
+5,Selected probe-rate bound,FAIL
+6,Selected nondegenerate hazard,FAIL
+7,Every active policy weakly beats no-probe Bayesian,PASS
+8,Every active policy weakly beats memoryless,PASS
+9,Some active policy strictly beats always probing,PASS
+10,Exact Bayesian tracker remains a sufficient simple control,PASS

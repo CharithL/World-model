@@ -1,3 +1,11 @@
+# HCWM 3.45E-H | First feasibility run complete
+
+[Protocol](study345eh/PLAN.md) · [Ten decisions](study345eh/results/checks.csv) · [Full grid](study345eh/results/grid.csv) · [First log](study345eh/first.log) · [Manifest](study345eh/results/manifest.sha256) · [Workflow](WORKFLOW.md)
+
+Source 1e1719fcc9f376b5146a594b52d87ef1eb99c605 preceded execution. No grid cell met all three registered value gaps while probing on 10% to 60% of trials. Four checks passed and six failed. The prospective decision is STOP_BEFORE_NEURAL_EI. Level 8 remains unresolved. Verify every archived output and branch head, then replay the same deterministic audit in a fresh directory. Do not weaken the thresholds or train E-I from this task.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-H | Source checkpoint
 
 [Protocol](study345eh/PLAN.md) · [Reproduction](study345eh/README.md) · [Input hashes](study345eh/sources.sha256) · [Workflow](WORKFLOW.md)
