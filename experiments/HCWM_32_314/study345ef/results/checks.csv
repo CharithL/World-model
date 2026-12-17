@@ -1,0 +1,11 @@
+id,criterion,decision
+1,Passive observation has identical likelihood under both sources,PASS
+2,Passive source classification equals chance,PASS
+3,One controlled perturbation identifies the source,PASS
+4,Passive repair regret is at least 3/16 token,PASS
+5,Intervention at cost 1/16 gains at least 3/16 token,PASS
+6,Optimal policy probes exactly 9/16 states at cost 1/8,PASS
+7,Contingent probing weakly beats always probing at every price,PASS
+8,Content-only rule has positive regret,PASS
+9,Causal perturbation is symmetric between X and Y,PASS
+10,Generic probe-and-update rule reaches the active optimum,PASS

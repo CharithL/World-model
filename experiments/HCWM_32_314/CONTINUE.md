@@ -1,3 +1,11 @@
+# HCWM 3.45E-F | First exact audit complete
+
+[Protocol](study345ef/PLAN.md) · [Checks](study345ef/results/checks.csv) · [Probe frontier](study345ef/results/prices.csv) · [First log](study345ef/first.log) · [Manifest](study345ef/results/manifest.sha256) · [Workflow](WORKFLOW.md)
+
+Source 0f2b087e4b923c90890f71de628244c20a34e36e preceded execution. All ten exact feasibility checks passed. Passive source classification is 50% and passive repair regret is 33/128 token. One controlled perturbation identifies the causal source exactly. At probe cost 1/16, contingent intervention gains 51/256 token. A generic causal rule attains the same optimum. Verify every output on the branch before replay. Do not start neural E-G until the replay and interpretation are published.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-F | Source checkpoint
 
 [Protocol](study345ef/PLAN.md) · [Reproduction](study345ef/README.md) · [Workflow](WORKFLOW.md)

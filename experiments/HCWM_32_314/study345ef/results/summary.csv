@@ -1,0 +1,2 @@
+passive_exact,passive,oracle_exact,oracle,passive_regret_exact,passive_regret,content_exact,content,content_regret_exact,content_regret,passive_source_accuracy,probe_source_accuracy
+47/128,0.3671875,5/8,0.625,33/128,0.2578125,41/128,0.3203125,39/128,0.3046875,1/2,1

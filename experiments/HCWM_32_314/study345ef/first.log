@@ -1,0 +1,19 @@
+PLAN.md: OK
+README.md: OK
+feasibility.py: OK
+run.sh: OK
+1 PASS Passive observation has identical likelihood under both sources
+2 PASS Passive source classification equals chance
+3 PASS One controlled perturbation identifies the source
+4 PASS Passive repair regret is at least 3/16 token
+5 PASS Intervention at cost 1/16 gains at least 3/16 token
+6 PASS Optimal policy probes exactly 9/16 states at cost 1/8
+7 PASS Contingent probing weakly beats always probing at every price
+8 PASS Content-only rule has positive regret
+9 PASS Causal perturbation is symmetric between X and Y
+10 PASS Generic probe-and-update rule reaches the active optimum
+files 4 manifest ddc3940c1f29893a7bd26f730b96738afcf0cf237daee6029f4a325eb938949a
+checks.csv: OK
+prices.csv: OK
+states.csv: OK
+summary.csv: OK
