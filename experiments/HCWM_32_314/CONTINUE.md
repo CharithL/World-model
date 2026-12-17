@@ -1,3 +1,11 @@
+# HCWM 3.45D | First results and records
+
+[Findings](study345d/RESULTS.md) · [All 28 tests](study345d/results/tests.csv) · [Lossless records](study345d/results/records/) · [First attempt](study345d/attempt1/README.md) · [Workflow](WORKFLOW.md)
+
+The original eight-worker simulation used fc178a1a293f61a107f2f345807e2372c7274721. Its first scoring check confused the end of a follow-up window with the end of life. The corrected scorer in 34c7b648846a9343a64888f8147f922d0e41aac0 recovered 11 passes and 17 failures from identical data. All 32 original raw hashes matched. No group passed in full.
+
+Next, verify all published files and the output manifest, then use the [runner](study345d/README.md) from the corrected commit to regenerate the full study in an unused directory with six workers. Compare with the archived results directory. Preserve mismatches. Do not change the protocol or add samples.
+
 # HCWM 3.45D | Corrected scorer
 
 [Correction](study345d/RECOVERY.md) · [Frozen protocol](study345d/PLAN.md) · [Runner](study345d/README.md)

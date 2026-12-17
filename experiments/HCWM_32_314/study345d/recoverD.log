@@ -1,0 +1,22 @@
+PLAN.md: OK
+README.md: OK
+monitor.hpp: OK
+study.cpp: OK
+score.py: OK
+run.sh: OK
+../study345c/study.cpp: OK
+../study345c/score.py: OK
+../study345c/revision.hpp: OK
+../study345b/world.hpp: OK
+../study345b/learner.hpp: OK
+../study345b/dev/lock.txt: OK
+../requirements.txt: OK
+      group  n  passed  failed  inconclusive  group_pass
+      Fresh  3       2       1             0       False
+      Value  7       1       6             0       False
+Specificity  5       2       3             0       False
+    Natural  7       5       2             0       False
+ Controlled  4       0       4             0       False
+  Benchmark  2       1       1             0       False
+Full pass: False
+968535d230f2ec920f220920cce829f36f814c877f6d93b8c0d9349625edfbc5  manifest.sha256

@@ -1,0 +1,66 @@
+PLAN.md: OK
+README.md: OK
+monitor.hpp: OK
+study.cpp: OK
+score.py: OK
+run.sh: OK
+../study345c/study.cpp: OK
+../study345c/score.py: OK
+../study345c/revision.hpp: OK
+../study345b/world.hpp: OK
+../study345b/learner.hpp: OK
+../study345b/dev/lock.txt: OK
+../requirements.txt: OK
+online_bound 40632
+hidden_pair_5 PASS
+hidden_pair_6 PASS
+hidden_pair_7 PASS
+hidden_pair_8 PASS
+probe_means PASS
+no_evidence PASS
+sliding_window PASS
+clear_history PASS
+fresh_validation_0 PASS
+direction_0 PASS
+protected_0 PASS
+fresh_validation_1 PASS
+direction_1 PASS
+protected_1 PASS
+proposal_started PASS
+contradiction_veto PASS
+future_invariance PASS
+All synthetic checks passed. No confirmation streams used.
+3.45D memory, routing, validation, cooldown and veto PASS
+online_bound_D 40800
+Scoring boundaries PASS
+Lineages 0 to 63
+Lineages 64 to 127
+Lineages 128 to 191
+Lineages 192 to 255
+Lineages 256 to 319
+Lineages 320 to 383
+Lineages 384 to 447
+Lineages 448 to 511
+Lineages 512 to 575
+Lineages 576 to 639
+Lineages 640 to 703
+Lineages 704 to 767
+Lineages 768 to 831
+Lineages 832 to 895
+Lineages 896 to 959
+Lineages 960 to 1023
+Traceback (most recent call last):
+  File "/workspace/scratch/1b5f8448c34c/c345/experiments/HCWM_32_314/study345d/score.py", line 168, in <module>
+    analyze(Path(sys.argv[1]))
+  File "/workspace/scratch/1b5f8448c34c/c345/experiments/HCWM_32_314/study345d/score.py", line 56, in analyze
+    d,h = data(root)
+          ^^^^^^^^^^
+  File "/workspace/scratch/1b5f8448c34c/c345/experiments/HCWM_32_314/study345d/score.py", line 50, in data
+    require((d.loc[d.stable==1,"target"]==d.loc[d.stable==1,"endmask"]).all(), "retention")
+  File "/workspace/scratch/1b5f8448c34c/c345/experiments/HCWM_32_314/study345c/score.py", line 21, in require
+    raise ValueError(reason)
+ValueError: retention
+
+real	1m10.155s
+user	7m8.749s
+sys	0m3.156s

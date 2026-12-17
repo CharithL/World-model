@@ -1,6 +1,6 @@
 # HCWM 3.2R–3.45D | What can the agent learn about its own errors?
 
-**3.45D source checkpoint** · [Design and tests](study345d/PLAN.md) · [Run guide](study345d/README.md) · [Resume](CONTINUE.md)
+**3.45D results** · [Findings](study345d/RESULTS.md) · [11 of 28 passed](study345d/results/tests.csv) · [Records](study345d/results/records/) · [Design and tests](study345d/PLAN.md) · [Run guide](study345d/README.md) · [Resume](CONTINUE.md)
 
 **3.45C complete** · [Independent results](study345c/results/README.md) · [Replay](study345c/REPLAY.md). 27/35 passed, all eight failures in T2. All 134 entries matched.
 

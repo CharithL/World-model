@@ -1,0 +1,22 @@
+online_bound 40632
+hidden_pair_5 PASS
+hidden_pair_6 PASS
+hidden_pair_7 PASS
+hidden_pair_8 PASS
+probe_means PASS
+no_evidence PASS
+sliding_window PASS
+clear_history PASS
+fresh_validation_0 PASS
+direction_0 PASS
+protected_0 PASS
+fresh_validation_1 PASS
+direction_1 PASS
+protected_1 PASS
+proposal_started PASS
+contradiction_veto PASS
+future_invariance PASS
+All synthetic checks passed. No confirmation streams used.
+3.45D memory, routing, validation, cooldown and veto PASS
+online_bound_D 40800
+Scoring boundaries PASS
