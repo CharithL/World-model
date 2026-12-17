@@ -1,0 +1,50 @@
+audit.py: OK
+run.sh: OK
+PLAN.md: OK
+README.md: OK
+../study345eu/PLAN.md: OK
+../study345eu/run.py: OK
+../study345eu/results/manifest.sha256: OK
+3452101.b85: OK
+3452101.json: OK
+3452102.b85: OK
+3452102.json: OK
+3452103.b85: OK
+3452103.json: OK
+3452104.b85: OK
+3452104.json: OK
+3452105.b85: OK
+3452105.json: OK
+3452106.b85: OK
+3452106.json: OK
+3452107.b85: OK
+3452107.json: OK
+3452108.b85: OK
+3452108.json: OK
+3452109.b85: OK
+3452109.json: OK
+3452110.b85: OK
+3452110.json: OK
+3452111.b85: OK
+3452111.json: OK
+3452112.b85: OK
+3452112.json: OK
+3452113.b85: OK
+3452113.json: OK
+3452114.b85: OK
+3452114.json: OK
+3452115.b85: OK
+3452115.json: OK
+3452116.b85: OK
+3452116.json: OK
+summary.json: OK
+Traceback (most recent call last):
+  File "/workspace/scratch/1094bff823b5/study345ev/audit.py", line 72, in <module>
+    rows.append(audit(seed))
+                ^^^^^^^^^^^
+  File "/workspace/scratch/1094bff823b5/study345ev/audit.py", line 26, in audit
+    d=json.loads(zlib.decompress(base64.b85decode((src/f'{seed}.b85').read_bytes())))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/base64.py", line 488, in b85decode
+    raise ValueError('bad base85 character at position %d'
+ValueError: bad base85 character at position 26502
