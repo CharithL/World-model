@@ -1,0 +1,23 @@
+PLAN.md: OK
+README.md: OK
+world.py: OK
+probes.py: OK
+analyze.py: OK
+run.sh: OK
+4ab2fbc34d7b70ceba031fd27cbb43de325d1606b2154617f1ff02958e5f0f50  manifest.sha256
+4ab2fbc34d7b70ceba031fd27cbb43de325d1606b2154617f1ff02958e5f0f50  manifest.sha256
+identical access.csv
+identical atoms.csv
+identical breakpoints.csv
+identical by_case.csv
+identical capacity.csv
+identical full_policy.csv
+identical gates.csv
+identical interventions.csv
+identical messages.csv
+identical never_true.csv
+identical record.csv
+identical training_support.csv
+identical values.csv
+identical verdict.json
+Manifest and all listed files are byte-identical.

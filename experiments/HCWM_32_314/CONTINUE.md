@@ -1,3 +1,15 @@
+# HCWM 3.45E-A | Completed and reproduced
+
+[Findings](study345ea/RESULTS.md) · [All 13 checks](study345ea/results/gates.csv) · [Replay and restart](study345ea/RUN_LOG.md) · [Design](study345ea/PLAN.md) · [Workflow](WORKFLOW.md)
+
+All 14 output entries and the manifest reproduced byte for byte. The source checkpoint is 19c424b437504123a81bdc8c7003b0ed7c6b16cc. Use a5954fa18a4cd990895692c295d6ba66e5c2c3ad to reproduce with the archived outputs.
+
+Decision STOP_LEVEL8_CLAIM. The task has value for measuring content access and storage. All eight information checks passed, and all five tests for excluding first-order alternatives failed. A low-complexity hand rule matched optimal reward in all 21 conditions. A literal copy produced the proposed double dissociation. No neural learner was trained. No job is running.
+
+Stop here for researcher review. A future study could test how a learner acquires reader-dependent predictions, with explicitly bounded controls, equal access and unseen combinations. No 3.45E-B is authorized by this checkpoint. Publish and verify any new code before running it.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-A | First analysis complete
 
 [Protocol](study345ea/PLAN.md) · [13 criteria](study345ea/results/gates.csv) · [First run](study345ea/first.log) · [Manifest](study345ea/results/manifest.sha256) · [Workflow](WORKFLOW.md)

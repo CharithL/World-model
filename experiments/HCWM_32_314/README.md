@@ -1,6 +1,8 @@
 # HCWM 3.2R–3.45E-A | What can the agent learn about its own errors?
 
-**3.45E-A source** · [Mathematical preflight](study345ea/PLAN.md) · [Reproduction instructions](study345ea/README.md) · [Status](CONTINUE.md)
+**3.45E-A complete** · [Findings](study345ea/RESULTS.md) · [14 outputs replayed](study345ea/RUN_LOG.md) · [Mathematical preflight](study345ea/PLAN.md) · [Reproduction instructions](study345ea/README.md) · [Status](CONTINUE.md)
+
+An ordinary copy rule matched the optimal score at every tested price. Two buffers also reproduced the selective causal effects. This task measures content access and retention but leaves the stronger Level 8 claim unresolved.
 
 **3.45D complete** · [All 40 outputs reproduced](study345d/RUN_LOG.md) · [Findings](study345d/RESULTS.md) · [11 of 28 passed](study345d/results/tests.csv) · [Records](study345d/results/records/) · [Design and tests](study345d/PLAN.md) · [Run guide](study345d/README.md) · [Resume](CONTINUE.md)
 
