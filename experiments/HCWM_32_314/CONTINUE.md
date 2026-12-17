@@ -1,3 +1,13 @@
+# HCWM 3.45E-Q | Completed and reproduced
+
+[Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
+
+Source b454d107b66610763071e39f4d9fd5415c4b20c5. First archive e9b7eba56a83b6ae9f5d0d51af1b3bb7f2a36734. Six of twelve checks passed. No registered price qualified because exact control bought both probes at every price. It still beat no probing and fixed plans, but greedy interval search matched it. Level 8 remains unresolved.
+
+Next unused stage is E-R. Return to simultaneous world action and prediction of a learned reader under never-true contents. Require discovery of content and reader factors, unseen composition and reader-update transfer, with complete causal double dissociation. Retain direct lookup, copy, reward-only, discovered-factor, exact forward and matched external controls. Publish and verify before execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Q | First exact audit complete
 
 [Protocol](study345eq/PLAN.md) · [Checks](study345eq/results/checks.csv) · [Grid](study345eq/results/grid.csv) · [Policy](study345eq/results/policy.csv) · [Manifest](study345eq/results/manifest.sha256) · [Log](study345eq/results.log)

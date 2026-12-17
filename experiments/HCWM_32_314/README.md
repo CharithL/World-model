@@ -1,5 +1,10 @@
 # HCWM 3.2R–3.45E-P | What can the agent learn about its own errors?
 
+**3.45E-Q complete** · [Findings](study345eq/RESULTS.md) · [Reproduction](study345eq/RUN_LOG.md) · [Protocol](study345eq/PLAN.md)
+
+Six of twelve checks passed. Active rule identification had value, but no price qualified and ordinary interval search matched exact control. Level 8 remains unresolved.
+
+
 **3.45E-P complete** · [Findings](study345ep/RESULTS.md) · [Reproduction](study345ep/RUN_LOG.md) · [Protocol](study345ep/PLAN.md)
 
 Eight of ten descriptive checks passed on the 16 frozen E-O networks. At .23, 2,048 of 2,094 errors were delayed switches. All transitions were monotone, but only 8/16 seeds met the mean-delay threshold. Level 8 remains unresolved.

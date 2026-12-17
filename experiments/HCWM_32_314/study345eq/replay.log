@@ -1,0 +1,30 @@
+PLAN.md: OK
+README.md: OK
+audit.py: OK
+run.sh: OK
+../study345ep/RESULTS.md: OK
+price 0.25 active 0.9181547619047619 fixed 0.894345238095238 greedy 0.9181547619047619 probes 2.0
+price 0.5 active 0.9077380952380953 fixed 0.8839285714285713 greedy 0.9077380952380952 probes 2.0
+price 0.75 active 0.8973214285714285 fixed 0.8735119047619047 greedy 0.8973214285714285 probes 2.0
+price 1.0 active 0.8869047619047619 fixed 0.863095238095238 greedy 0.8869047619047619 probes 2.0
+price 1.25 active 0.8764880952380952 fixed 0.8526785714285713 greedy 0.8764880952380952 probes 2.0
+price 1.5 active 0.8660714285714285 fixed 0.8422619047619047 greedy 0.8660714285714285 probes 2.0
+price 2.0 active 0.8452380952380952 fixed 0.8214285714285713 greedy 0.8452380952380952 probes 2.0
+1 PASS All rules agree at training rates
+2 PASS Passive accuracy is below .85
+3 FAIL At least one price qualifies
+4 FAIL Selected gain over no probe is at least .05
+5 FAIL Selected gain over fixed is at least .005
+6 FAIL Selected probe count is strictly between 1.05 and 1.95
+7 PASS Active weakly beats fixed at every price
+8 PASS Active weakly beats greedy at every price
+9 FAIL Selected greedy gap is at most .005
+10 FAIL First outcome changes the second action
+11 PASS Subset table equals dynamic program
+12 PASS External service is identical
+manifest c5f520d0682034b2624e286ddd64b1809177454f51639304060f4fc1248e2296
+checks.csv: OK
+external.csv: OK
+grid.csv: OK
+policy.csv: OK
+selection.csv: OK
