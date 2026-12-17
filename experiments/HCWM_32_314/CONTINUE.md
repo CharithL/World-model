@@ -1,3 +1,11 @@
+# HCWM 3.45E-F | Source checkpoint
+
+[Protocol](study345ef/PLAN.md) · [Reproduction](study345ef/README.md) · [Workflow](WORKFLOW.md)
+
+E-E is complete. E-F is an exact feasibility audit of two passively matched sources, one causally connected to a downstream reader. No E-F code has run at this checkpoint. Verify the remote files and branch head before execution. Publish and verify all first outputs before replay. No neural E-G is authorized by this checkpoint until feasibility results are recorded.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-E | Completed and reproduced
 
 [Findings](study345ee/RESULTS.md) · [All 20 decisions](study345ee/results/gates.csv) · [Execution record](study345ee/RUN_LOG.md) · [Protocol](study345ee/PLAN.md) · [Preserved failed run](study345ee/FAILED.md) · [Workflow](WORKFLOW.md)
