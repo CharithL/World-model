@@ -1,3 +1,9 @@
+# HCWM 3.45E-W | Reproduced, E-X proposed
+
+[Results](study345ew/RESULTS.md) · [Replay](study345ew/RUN_LOG.md) · [Next](study345ew/NEXT.md). All 16 failed checks 14 and 16 despite exact new forecasts and choices. Level 8 unresolved. Verify workflow, head and concurrency before E-X. Do not refit or count replay as evidence.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-W | First archive, replay pending
 
 [Source](https://github.com/CharithL/World-model/commit/cd56031514147ebffda01a67d0ee075a44784d68) · [Manifest](study345ew/results/manifest.sha256) · [Summary](study345ew/results/summary.json) · [Restart](study345ew/README.md). Zero joint passes. Checks 14 and 16 failed for all seeds. This continuation owns replay while active. Check overlap and workflow. Verify all remote bytes and inputs before separate replay only. Level 8 unresolved.
