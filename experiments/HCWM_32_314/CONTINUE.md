@@ -1,3 +1,11 @@
+# HCWM 3.45E-P | Source checkpoint
+
+Reconstruct all 16 E-O models and locate their switch errors without retraining. Exploratory diagnostic only.
+
+[Plan](study345ep/PLAN.md) · [Run](study345ep/README.md) · [Hashes](study345ep/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-O | Completed and reproduced
 
 [Findings](study345eo/RESULTS.md) · [Reproduction](study345eo/RUN_LOG.md) · [Protocol](study345eo/PLAN.md)
