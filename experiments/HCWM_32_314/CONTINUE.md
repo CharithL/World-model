@@ -1,3 +1,11 @@
+# HCWM 3.45E-A | First analysis complete
+
+[Protocol](study345ea/PLAN.md) · [13 criteria](study345ea/results/gates.csv) · [First run](study345ea/first.log) · [Manifest](study345ea/results/manifest.sha256) · [Workflow](WORKFLOW.md)
+
+The source was published at 19c424b437504123a81bdc8c7003b0ed7c6b16cc before execution. All eight information checks passed. All five tests for excluding simpler explanations failed. The compare-and-copy rule matched optimal reward in all 21 panel-price settings. The registered decision is STOP_LEVEL8_CLAIM. No training occurred.
+
+Next verify the published output and frozen inputs, run the same source in an unused directory with hash seed 731 and compare every output with study345ea/results. Preserve any mismatch. Do not start the next stage automatically.
+
 # HCWM 3.45E-A | Source checkpoint
 
 [Prospective design](study345ea/PLAN.md) · [Exact runner](study345ea/README.md) · [Input hashes](study345ea/sources.sha256) · [Workflow](WORKFLOW.md)

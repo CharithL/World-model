@@ -1,0 +1,9 @@
+model,messages,world,reader,accuracy
+constant,1,1/4,1/4,1/4
+world,4,1,1/4,5/8
+memory,4,1/4,1,5/8
+agreement,2,1/4,1/4,1/4
+world_match,8,1,1/2,3/4
+memory_match,8,1/2,1,3/4
+unordered,10,5/8,5/8,5/8
+two_copies,16,1,1,1

@@ -1,0 +1,7 @@
+{
+  "decision": "STOP_LEVEL8_CLAIM",
+  "information": true,
+  "source_manifest_sha256": "a7bc7c33771c4b3fbbfb3ae5ce3d0b09059ab1971f57cf33605287ee32d78924",
+  "specificity": false,
+  "trained_agents": 0
+}

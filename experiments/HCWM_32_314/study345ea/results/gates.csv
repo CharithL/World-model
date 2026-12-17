@@ -1,0 +1,14 @@
+id,family,criterion,decision
+1,information,N history below full after look,PASS
+2,information,Core pays for memory access at fee 1/10,PASS
+3,information,Record improves both H vs N identification and expected value,PASS
+4,information,Hidden change observationally ambiguous until look,PASS
+5,information,Joint change observationally ambiguous until look,PASS
+6,information,Cheap look useful in core and useless before independent resampling,PASS
+7,information,Late query separates four from sixteen messages,PASS
+8,information,Aligned training cannot identify reader on conflicts,PASS
+9,specificity,Full beats the explicit compare-and-copy rule somewhere,FAIL
+10,specificity,Full beats matched flat action values somewhere,FAIL
+11,specificity,A content bit cannot saturate the N reader,FAIL
+12,specificity,Two literal copies cannot saturate the delayed probe,FAIL
+13,specificity,A buffered copy cannot mimic the selective causal pattern,FAIL

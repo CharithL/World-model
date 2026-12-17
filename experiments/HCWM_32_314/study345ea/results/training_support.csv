@@ -1,0 +1,5 @@
+cohort,rule,cases,correct,identical_payoff_vector
+aligned,stored,96,1,1
+aligned,world,96,1,1
+conflict,stored,288,1,1
+conflict,world,288,0,0

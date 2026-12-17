@@ -1,0 +1,28 @@
+Python 3.12.16
+PYTHONHASHSEED=0
+PLAN.md: OK
+README.md: OK
+world.py: OK
+probes.py: OK
+analyze.py: OK
+run.sh: OK
+{"decision": "STOP_LEVEL8_CLAIM", "information": true, "source_manifest_sha256": "a7bc7c33771c4b3fbbfb3ae5ce3d0b09059ab1971f57cf33605287ee32d78924", "specificity": false, "trained_agents": 0}
+files 14 manifest 4ab2fbc34d7b70ceba031fd27cbb43de325d1606b2154617f1ff02958e5f0f50
+access.csv: OK
+atoms.csv: OK
+breakpoints.csv: OK
+by_case.csv: OK
+capacity.csv: OK
+full_policy.csv: OK
+gates.csv: OK
+interventions.csv: OK
+messages.csv: OK
+never_true.csv: OK
+record.csv: OK
+training_support.csv: OK
+values.csv: OK
+verdict.json: OK
+
+real	0m0.547s
+user	0m0.470s
+sys	0m0.076s

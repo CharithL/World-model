@@ -1,0 +1,7 @@
+edit,cases,world,reader,follows_Q_write,follows_R_write,Z_decodes_M
+intact,1152,1,1,0,0,1
+set_R,1152,1,0,0,1,1
+set_Q,1152,0,1,1,0,1
+erase_R,1152,1,1/4,0,1/4,1
+erase_Q,1152,1/4,1,1/4,0,1
+set_Z,1152,1,1,0,0,0
