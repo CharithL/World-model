@@ -1,4 +1,9 @@
-# HCWM 3.2R–3.45E-N | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-O | What can the agent learn about its own errors?
+
+**3.45E-O complete** · [Findings](study345eo/RESULTS.md) · [Reproduction](study345eo/RUN_LOG.md) · [Protocol](study345eo/PLAN.md)
+
+Eleven of 12 checks passed. Neural and reward-table scores were both perfect on new profiles and assignments at training rates. At rate .23 only 77.78% of changed actions were forecast correctly. The new-rate criterion failed. Level 8 is unresolved.
+
 
 **3.45E-N complete** · [Findings](study345en/RESULTS.md) · [Reproduction](study345en/RUN_LOG.md) · [Protocol](study345en/PLAN.md)
 

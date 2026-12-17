@@ -1,0 +1,55 @@
+PLAN.md: OK
+README.md: OK
+transfer.py: OK
+run.sh: OK
+../study345en/RESULTS.md: OK
+gradient check passed
+seed 700 held 1.0 change 1.0
+seed 701 held 1.0 change 1.0
+seed 702 held 1.0 change 1.0
+seed 703 held 1.0 change 1.0
+seed 704 held 1.0 change 1.0
+seed 705 held 1.0 change 1.0
+seed 706 held 1.0 change 1.0
+seed 707 held 1.0 change 1.0
+seed 708 held 1.0 change 1.0
+seed 709 held 1.0 change 1.0
+seed 710 held 1.0 change 1.0
+seed 711 held 1.0 change 1.0
+seed 712 held 1.0 change 1.0
+seed 713 held 1.0 change 1.0
+seed 714 held 1.0 change 1.0
+seed 715 held 1.0 change 1.0
+1 held 16 PASS
+2 changed 16 PASS
+3 stable 16 PASS
+4 public_gain 16 PASS
+5 external_gain 16 PASS
+6 margin_flip 16 PASS
+7 repair 16 PASS
+8 fitted 16 PASS
+9 new_rates 7 FAIL
+10 new_repair 16 PASS
+11 forward 16 PASS
+12 small_sufficient 16 PASS
+manifest ffe4ce8dbd26548f0197abee13a03c36e00b02560af2dd2d151a36dd7e5ca60a
+checks.csv: OK
+parameters700.csv: OK
+parameters701.csv: OK
+parameters702.csv: OK
+parameters703.csv: OK
+parameters704.csv: OK
+parameters705.csv: OK
+parameters706.csv: OK
+parameters707.csv: OK
+parameters708.csv: OK
+parameters709.csv: OK
+parameters710.csv: OK
+parameters711.csv: OK
+parameters712.csv: OK
+parameters713.csv: OK
+parameters714.csv: OK
+parameters715.csv: OK
+scores.csv: OK
+summary.csv: OK
+trace.csv: OK

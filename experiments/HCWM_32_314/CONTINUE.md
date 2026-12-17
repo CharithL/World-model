@@ -1,3 +1,13 @@
+# HCWM 3.45E-O | Completed and reproduced
+
+[Findings](study345eo/RESULTS.md) · [Reproduction](study345eo/RUN_LOG.md) · [Protocol](study345eo/PLAN.md)
+
+Source ff196b172633f70ec712faa38abd604ce5731064. First archive 8ff7673caef25f4d30b7e46e64e760d263fb77a8. Eleven of 12 checks passed. Neural and reward-table scores were both perfect on new profiles and assignments at training rates. At rate .23 only 77.78% of changed actions were forecast correctly. The new-rate criterion failed. Level 8 is unresolved.
+
+Next is E-P, a diagnostic on the frozen E-O models. Sweep update rates around the analytic switch points, count premature and delayed decisions and verify the original .23 scores. Then choose a fresh-seed direction. Publish and verify before running.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-O | First results
 
 Source ff196b172633f70ec712faa38abd604ce5731064. Eleven of 12 checks passed. All 16 neural predictors and the reward table were perfect on held assignments at training rates. Only 7 of 16 cleared both new-rate criteria jointly. Level 8 remains unresolved.
