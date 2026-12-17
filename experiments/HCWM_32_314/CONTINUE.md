@@ -1,3 +1,11 @@
+# HCWM 3.45E-G | Source checkpoint
+
+[Protocol](study345eg/PLAN.md) · [Reproduction](study345eg/README.md) · [Workflow](WORKFLOW.md)
+
+E-F is complete. E-G uses fresh seeds 300–331 to learn contingent probing and source-specific repair from selected transitions and final-action rewards. No E-G source has run at this checkpoint. Verify every source byte and the branch head before execution. Publish and verify all parameters and outcomes before a separate replay. Preserve every failure.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-F | Completed and reproduced
 
 [Findings](study345ef/RESULTS.md) · [Ten checks](study345ef/results/checks.csv) · [Probe frontier](study345ef/results/prices.csv) · [Replay](study345ef/RUN_LOG.md) · [Protocol](study345ef/PLAN.md) · [Workflow](WORKFLOW.md)
