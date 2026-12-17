@@ -1,3 +1,9 @@
+# HCWM 3.45E-Y | First complete archive, replay pending
+
+[Fixed source](https://github.com/CharithL/World-model/commit/68d17b10a2e69cbcfc9a4dbf460a753e968768e6) · [Manifest](study345ey/results/manifest.sha256) · [Summary](study345ey/results/summary.json) · [Restart](study345ey/README.md). Zero joint passes. Check 8 failed for every seed. This continuation owns replay while active. Check overlap and workflow. Verify all remote bytes and inputs before separate replay only. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Y | Lookup fix ready, no completed seeds
 
 [First failure](https://github.com/CharithL/World-model/commit/283990b19d125abcfa90fb8f2fb74bd393da31ac) · [Recovery](study345ey/README.md). This continuation owns recovery while active. Verify all sources, then run all 16 unchanged seeds. Preserve and verify outcomes before replay. Level 8 unresolved.

@@ -1,0 +1,78 @@
+{
+ "checks": [
+  16,
+  16,
+  16,
+  16,
+  16,
+  16,
+  16,
+  0,
+  16,
+  3,
+  7
+ ],
+ "direct": 16,
+ "forecast": {
+  "all": 1.0,
+  "current": 1.0,
+  "never_read": 1.0,
+  "old": 1.0,
+  "panel": 1.0,
+  "removal_stable": 1.0,
+  "route_adv": 0.7702065302290373,
+  "route_full": 1.0,
+  "route_primary": 1.0,
+  "stale_read": 1.0,
+  "world": 1.0
+ },
+ "joint": {
+  "causal": 3,
+  "choices": {
+   "accuracy": 1.0,
+   "keep": 1.0,
+   "regret": 0.0,
+   "write": 1.0
+  },
+  "combined": 3,
+  "means": {
+   "external": 1.0,
+   "never": 1.0,
+   "removal_loss": 0.5,
+   "sham": 0.054693256992588285,
+   "short_both": 0.0,
+   "specific": 0.35688114598699217,
+   "stale": 1.0,
+   "static_both": 0.0,
+   "transplant": 0.6326678525060967,
+   "unchanged": 1.0,
+   "whole": 1.0
+  },
+  "policy": 16
+ },
+ "passed": 0,
+ "reward": {
+  "causal": 1,
+  "choices": {
+   "accuracy": 1.0,
+   "keep": 1.0,
+   "regret": 0.0,
+   "write": 1.0
+  },
+  "combined": 1,
+  "means": {
+   "external": 1.0,
+   "never": 1.0,
+   "removal_loss": 0.5,
+   "sham": 0.053252037240483774,
+   "short_both": 0.0,
+   "specific": 0.3541367658086598,
+   "stale": 1.0,
+   "static_both": 0.0,
+   "transplant": 0.4986951745567969,
+   "unchanged": 1.0,
+   "whole": 1.0
+  },
+  "policy": 16
+ }
+}

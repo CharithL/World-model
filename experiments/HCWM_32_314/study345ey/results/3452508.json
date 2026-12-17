@@ -1,0 +1,217 @@
+{
+ "bounds": {
+  "flip_count": 4688,
+  "full": 1,
+  "no_ack_both": 0,
+  "no_ack_choice": 0.928466796875,
+  "no_ack_current": 0.609375,
+  "no_ack_flips": 0.5,
+  "pairs": 4096
+ },
+ "checks": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  true,
+  false,
+  true
+ ],
+ "controls": {
+  "additive": {
+   "accuracy": 0.928466796875,
+   "keep": 0.9164408954798232,
+   "regret": 0.01788330078125,
+   "write": 1.0
+  },
+  "additive_both": 0.0,
+  "copy": 0.2496337890625,
+  "exact": 1.0,
+  "external": 0.3070068359375,
+  "flat": 0.2559814453125,
+  "last": 0.609375,
+  "parser_mse": [
+   0.24274301103726503,
+   0.12060866582624935,
+   0.24272105639787533,
+   0.1217995790894816,
+   0.24268274900390782,
+   0.12162857950364234,
+   0.24265732100682053,
+   1.9519518824083904e-21
+  ],
+  "pre": 0.254638671875,
+  "reward": {
+   "accuracy": 1.0,
+   "keep": 1.0,
+   "regret": 0.0,
+   "write": 1.0
+  },
+  "reward_both": 1.0,
+  "reward_external": 1.0,
+  "reward_port": 1,
+  "reward_tag": 3,
+  "sufficient": true
+ },
+ "joint": {
+  "all": 1.0,
+  "causal": false,
+  "change": 1.0,
+  "collision": 1.0,
+  "current": 1.0,
+  "external": 1.0,
+  "external_read": 1.0,
+  "grad_error": 2.7911450928286285e-11,
+  "held": 1.0,
+  "loss": [
+   3.362218021773696,
+   0.01316941544907755,
+   0.0014241588103412093,
+   0.0004522352761965924,
+   0.0003625388996850736,
+   0.00024735104269018546,
+   0.0002796970948519113,
+   0.00019253344528967083,
+   0.00025294200325492533,
+   0.00015002632192872472,
+   0.00012475986906092482,
+   4.344769941289854e-05,
+   4.1124231275613516e-05
+  ],
+  "loss_primary": 0.0,
+  "never": 1.0,
+  "never_read": 1.0,
+  "old": 1.0,
+  "panel": 1.0,
+  "policy": {
+   "accuracy": 1.0,
+   "keep": 1.0,
+   "regret": 0.0,
+   "write": 1.0
+  },
+  "policy_pass": true,
+  "removal_loss": 0.5,
+  "removal_stable": 1.0,
+  "repair": 1.0,
+  "rescue": 1.0,
+  "restore": 1.0,
+  "route_adv": 0.76796875,
+  "route_full": 1.0,
+  "route_preserved": 1.0,
+  "route_primary": 1.0,
+  "sham": 0.06143344709897611,
+  "short": {
+   "accuracy": 0.928466796875,
+   "keep": 0.9164408954798232,
+   "regret": 0.01788330078125,
+   "write": 1.0
+  },
+  "short_both": 0.0,
+  "specific": 0.3523890784982935,
+  "specific_primary": -0.051718750000000036,
+  "stale": 1.0,
+  "stale_read": 1.0,
+  "static": {
+   "accuracy": 0.928466796875,
+   "keep": 0.9164408954798232,
+   "regret": 0.01788330078125,
+   "write": 1.0
+  },
+  "static_both": 0.0,
+  "switch": [
+   {
+    "affected": 1.0,
+    "changed": 1.0,
+    "flip_count": 2324,
+    "full": 1.0,
+    "inactive": 1.0,
+    "inactive_all": 1.0,
+    "protected": 1.0,
+    "unchanged": 1.0
+   },
+   {
+    "affected": 1.0,
+    "changed": 1.0,
+    "flip_count": 2298,
+    "full": 1.0,
+    "inactive": 1.0,
+    "inactive_all": 1.0,
+    "protected": 1.0,
+    "unchanged": 1.0
+   }
+  ],
+  "transplant": 0.5102389078498294,
+  "unchanged": 1.0,
+  "whole": 1.0,
+  "world": 1.0
+ },
+ "passed": false,
+ "reward": {
+  "causal": false,
+  "external": 1.0,
+  "grad_error": 5.30656768527038e-12,
+  "loss": [
+   0.5086979449171031,
+   0.0017898757342884846,
+   0.0005358739439333657,
+   0.00021925128638073242,
+   0.00015660414341852138,
+   0.00010911389528022132,
+   0.0001451308854169369,
+   9.847290945690845e-05,
+   0.00010709841674053185,
+   6.405535204672639e-05,
+   8.850654816943387e-05,
+   1.8490266594782312e-05,
+   2.0761528521118523e-05
+  ],
+  "never": 1.0,
+  "policy": {
+   "accuracy": 1.0,
+   "keep": 1.0,
+   "regret": 0.0,
+   "write": 1.0
+  },
+  "policy_pass": true,
+  "removal_loss": 0.5,
+  "rescue": 1.0,
+  "sham": 0.05631399317406143,
+  "short": {
+   "accuracy": 0.928466796875,
+   "keep": 0.9164408954798232,
+   "regret": 0.01788330078125,
+   "write": 1.0
+  },
+  "short_both": 0.0,
+  "specific": 0.34662969283276446,
+  "stale": 1.0,
+  "static": {
+   "accuracy": 0.928466796875,
+   "keep": 0.9164408954798232,
+   "regret": 0.01788330078125,
+   "write": 1.0
+  },
+  "static_both": 0.0,
+  "switch": [
+   {
+    "affected": 1.0,
+    "flip_count": 2324,
+    "inactive": 1.0,
+    "unchanged": 1.0
+   },
+   {
+    "affected": 1.0,
+    "flip_count": 2298,
+    "inactive": 1.0,
+    "unchanged": 1.0
+   }
+  ],
+  "transplant": 0.3246587030716723,
+  "unchanged": 1.0,
+  "whole": 1.0
+ }
+}

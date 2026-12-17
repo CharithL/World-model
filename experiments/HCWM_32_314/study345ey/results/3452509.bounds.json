@@ -1,0 +1,9 @@
+{
+ "flip_count": 4610,
+ "full": 1,
+ "no_ack_both": 0,
+ "no_ack_choice": 0.929656982421875,
+ "no_ack_current": 0.6290283203125,
+ "no_ack_flips": 0.5,
+ "pairs": 4096
+}
