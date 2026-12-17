@@ -1,8 +1,10 @@
-# HCWM 3.45E-D | First assay complete
+# HCWM 3.45E-D | Completed and reproduced
 
-[Design](study345ed/PLAN.md) · [Checks](study345ed/results/checks.csv) · [First log](study345ed/first.log) · [Manifest](study345ed/results/manifest.sha256) · [Reproduction](study345ed/README.md)
+[Findings](study345ed/RESULTS.md) · [Checks](study345ed/results/checks.csv) · [Run log](study345ed/RUN_LOG.md) · [Protocol](study345ed/PLAN.md) · [Workflow](WORKFLOW.md)
 
-Source 083ef2d695e8fed0f64c7975a31326d8b9893250 preceded the run. Eight checks passed and two failed. Four delayed states were necessary overall. A fitted table and an early two-flag rule both matched the ideal. Verify these results before separate replay. Publish verification and findings before advancing.
+Source 083ef2d695e8fed0f64c7975a31326d8b9893250. Output archive 3de4e6e3316c325e9563705d509c8ab2e086c816. All nine output files reproduced. The frozen routed predictor plus supplied planner reached 99.88% ideal repair choices on 147,456 cases. The fitted table and early flags matched ideal. The full delayed task requires four states without side flags, but ordinary copying suffices. Level 8 remains unresolved.
+
+Next unused stage is 3.45E-E. Study acquisition of repair from selected-action feedback with the supplied planner removed. Use fresh seeds, a late goal and meaningful held-out tests. Control the availability of reader information and preserve learned first-order alternatives. Keep privileged bounds separate. The researcher requested an overnight series. Check for any subsequent instructions, active jobs and live branch changes before starting. Publish and verify design and code before execution. Publish and verify all results before replay or any new experiment.
 
 ## Earlier checkpoints
 
