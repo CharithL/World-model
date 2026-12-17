@@ -1,0 +1,12 @@
+metric,observed,target,subset,groups,correct,total,exact,value
+hidden_world,memory reader external,world,all,2304,2304,9216,1/4,0.25
+hidden_memory,world reader external,current,all,2304,2304,9216,1/4,0.25
+false_bit_memory,world reader external false,current,all,4608,4608,9216,1/2,0.5
+flag_0,world reader external false,current,false=0,2304,2304,2304,1,1.0
+flag_1,world reader external false,current,false=1,2304,2304,6912,1/3,0.3333333333333333
+only_bit_no_world_or_reader,false,current,all,2,2304,9216,1/4,0.25
+reader_0,world memory external,reader_0,all,384,2304,9216,1/4,0.25
+reader_1,world memory external,reader_1,all,384,2304,9216,1/4,0.25
+reader_2,world memory external,reader_2,all,384,2304,9216,1/4,0.25
+reader_3,world memory external,reader_3,all,384,2304,9216,1/4,0.25
+joint_panel,world memory external,panel,all,384,384,9216,1/24,0.041666666666666664

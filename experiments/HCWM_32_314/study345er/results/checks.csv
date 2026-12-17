@@ -3,8 +3,8 @@ id,criterion,decision
 2,Short response has fewer classes,PASS
 3,Hidden W ceiling is .25,PASS
 4,Hidden M current ceiling is .25,PASS
-5,False bit alone current ceiling is .25,PASS
-6,Hidden reader panel ceiling is .25,PASS
+5,M replaced by false bit with W R E visible gives .50,PASS
+6,Hidden reader ceiling is .25 at every panel coordinate,PASS
 7,Held flat reader accuracy is at most .25,PASS
 8,Factorized rule is exact,PASS
 9,Memory intervention is selective,PASS

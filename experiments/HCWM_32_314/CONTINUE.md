@@ -1,3 +1,9 @@
+# HCWM 3.45E-R | First corrected outputs, verify before replay
+
+[First results](study345er/RESULTS.md) · [Counts](study345er/results/ceilings.csv) · [Source](https://github.com/CharithL/World-model/commit/76356f5db2c1e6a200dc01831b5177132e7e5727)
+
+The corrected audit found 4,608/9,216 for the memory replacement condition. Original check 5 fails. Corrected checks pass. This interactive run owns the active replay. On interruption, check for other workers, verify the first archive and sources against this head, reproduce in a separate directory following study345er/README.md and compare the six CSVs, manifest and logs. Retain differences before any retry. Publish and verify the replay, interpretation and plan before advancing.
+
 # HCWM 3.45E-R | Corrected sources awaiting execution
 
 [Amendment](study345er/PLAN.md) · [Instructions](study345er/README.md) · [Source hashes](study345er/sources.sha256) · [Original archive](https://github.com/CharithL/World-model/tree/df86146ba2144fd4d8e041a1cb5698f186a6a8b8/experiments/HCWM_32_314/study345er)

@@ -5,8 +5,13 @@ states,9216
 never_fraction,0.75
 hidden_world_ceiling,0.25
 hidden_memory_ceiling,0.25
-false_bit_memory_ceiling,0.25
+false_bit_memory_ceiling,0.5
 hidden_reader_ceiling,0.25
 flat_current,0.25
 flat_panel,0.25
 flat_repair,0.25
+flat_held,2304
+flat_never_cases,1728
+flat_never_current,0.25
+flat_never_repair,0.0
+external_maps_rotated,9216

@@ -1,14 +1,24 @@
 PLAN.md: OK
 README.md: OK
 audit.py: OK
+test_audit.py: OK
 run.sh: OK
 ../study345eq/RESULTS.md: OK
+PASS cell maxima weighted by multiplicity
+PASS one duplicated case defeats all four fixed ceilings
+PASS decision detects change to hidden_world
+PASS decision detects change to hidden_memory
+PASS decision detects change to false_bit_memory
+PASS decision detects change to reader_0
+PASS decision detects change to reader_1
+PASS decision detects change to reader_2
+PASS decision detects change to reader_3
 1 PASS Full response has 384 classes
 2 PASS Short response has fewer classes
 3 PASS Hidden W ceiling is .25
 4 PASS Hidden M current ceiling is .25
-5 PASS False bit alone current ceiling is .25
-6 PASS Hidden reader panel ceiling is .25
+5 PASS M replaced by false bit with W R E visible gives .50
+6 PASS Hidden reader ceiling is .25 at every panel coordinate
 7 PASS Held flat reader accuracy is at most .25
 8 PASS Factorized rule is exact
 9 PASS Memory intervention is selective
@@ -17,10 +27,12 @@ run.sh: OK
 12 PASS External intervention has no effect
 13 PASS Never-true fraction is three quarters
 14 PASS Held flat current and repair are at most .25
+Original check 5 FAIL observed 1/2
 classes 384 32 states 9216
-held 0.25 0.25 0.25
-manifest a4fb8234cbc091ed7ff137a5db63b8dd9f11e5f3f6bc8674e7ee1faec034eb2e
+manifest 63e0fa8785d3c2fc399ce986748a59d25e6f7f4051fa451273670a8764cd5204
+ceilings.csv: OK
 checks.csv: OK
 interventions.csv: OK
+original_criteria.csv: OK
 states.csv: OK
 summary.csv: OK
