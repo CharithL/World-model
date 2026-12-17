@@ -1,4 +1,8 @@
-# HCWM 3.2R–3.45E-H | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-I | What can the agent learn about its own errors?
+
+**3.45E-I complete** · [Findings](study345ei/RESULTS.md) · [12 of 12 pass](study345ei/results/checks.csv) · [Replay](study345ei/RUN_LOG.md) · [Status](CONTINUE.md)
+
+Delayed outcome feedback produced a viable graded-belief task against no-probe, memoryless, always-probe and hazard-aware fixed-interval controls. The exact scalar Bayesian solution remains sufficient, so Level 8 remains unresolved.
 
 **3.45E-H complete** · [Findings](study345eh/RESULTS.md) · [4 pass, 6 fail](study345eh/results/checks.csv) · [Replay](study345eh/RUN_LOG.md) · [Status](CONTINUE.md)
 

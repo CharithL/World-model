@@ -1,3 +1,13 @@
+# HCWM 3.45E-I | Completed and reproduced
+
+[Findings](study345ei/RESULTS.md) · [Twelve decisions](study345ei/results/checks.csv) · [Selected cell](study345ei/results/selection.csv) · [Replay](study345ei/RUN_LOG.md) · [Protocol](study345ei/PLAN.md)
+
+Source 26449802c3029839fc98fa139f55e94a4e6b6498. First-result archive f045f6392f409339c7e1dc25b2c74efb68cf292c. All outputs and the log reproduced byte for byte. All twelve checks passed. The selected hazard 1/8, price 1/4 cell probes on 35.89% of trials and gains 0.01862 token per step over the best hazard-aware fixed interval. It also clears the no-probe, memoryless and always-probe gates. Exact scalar Bayesian belief remains sufficient and the external-service interpretation remains matched. Level 8 is unresolved.
+
+Next unused stage is neural E-J with fresh seeds. Freeze the comparison before training. Retain exact Bayesian, last-probe-plus-age, finite-history table, reward-only recurrence and observationally matched external-service controls. Include unseen hazards, prices, source-label permutations and causal state/signal interventions. Publish and verify code before execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-I | First feasibility run complete
 
 [Protocol](study345ei/PLAN.md) · [Twelve decisions](study345ei/results/checks.csv) · [Selected cell](study345ei/results/selection.csv) · [Full grid](study345ei/results/grid.csv) · [First log](study345ei/first.log) · [Manifest](study345ei/results/manifest.sha256)

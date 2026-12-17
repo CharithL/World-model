@@ -1,0 +1,5 @@
+First and replay output directories are byte-identical.
+a9064de4f9a78b39943b7c053045e425eec976a5449ac06d28ba36690d080216  first/manifest.sha256
+a9064de4f9a78b39943b7c053045e425eec976a5449ac06d28ba36690d080216  replay/manifest.sha256
+0a34048566dd1e6af7b8a3931ca34f7fe118e4bec662f4d3b3aeee866932f20b  first.log
+0a34048566dd1e6af7b8a3931ca34f7fe118e4bec662f4d3b3aeee866932f20b  replay.log
