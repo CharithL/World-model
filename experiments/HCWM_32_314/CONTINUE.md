@@ -1,3 +1,11 @@
+# HCWM 3.45E-O | Source checkpoint
+
+E-N qualified the interference panel. Fit neural forecasts and a small reward table on local scores. Evaluate held permutations and profiles, margin changes and new learning rates.
+
+[Plan](study345eo/PLAN.md) · [Run](study345eo/README.md) · [Hashes](study345eo/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-N | Completed and reproduced
 
 [Findings](study345en/RESULTS.md) · [Reproduction](study345en/RUN_LOG.md) · [Protocol](study345en/PLAN.md)
