@@ -1,0 +1,46 @@
+# HCWM 3.45E-W | Does forecast training change the causal route to a rewrite?
+
+Parent abe321df3023d721268242911afb782640c3fabf. New mechanism screen, no imported fits or input files. E-V established that decision accuracy alone is uninformative against a goal-conditioned payoff learner. Compare the same small recurrent learner with and without forecasting supervision. A separate raw observation path is free to solve the entire decision. Neither choice readout receives a decoded forecast. A positive screen requires more than a perturbation of any useful state. No Level 8 declaration from this exploratory experiment.
+
+## Data and learning
+
+All 16 fresh seeds 3452301–3452316, no exclusion or adaptation. NumPy default_rng([34523,seed,role]). Role 1 gives orthogonal 4×4 code H from normal QR, operative port order, random partition of all 256 four-entry command maps and 12 pairs of output permutations, and uniform held symbol q per map. Each fitted reader receives four unit delta steps from zero on orthogonal inputs and one-hot commands. Assert exact realization. O initially stored, W current world, M current private content. Include correct writes M=W, stale M=O distinct from W, and corrupt M outside O,W (never true). Observations include prior four commands, live memory code, W and the consequences of pulses 0–2 in two ports. O can be ignored by all. Only the operative remapping P affects the learner's actual reader, the disconnected remapping E has the same distribution. No matrix, change label, M identity, current outcome or test reward supplied to predictors.
+
+Use all (O,W,M) triples. Roles 2,3,4 generate fit, new and familiar-excluded data. Fit first 192 maps excluding W or M at q (6,912). Familiar test uses all 5,376 excluded cases. Primary new test uses last 64 maps (4,096). Permutations paired by swapping last two entries, first eight pairs for familiar maps and final four for new ones. Both ports independent uniform in their split per triple. All four goal actions G evaluated in every context. After seeing observations, pay .25 to write H[W] or keep H[M]. Earn 1 if live action equals G. Check actual store and reader execution. Score W, current reader output, four hypothetical writes, and response to W. Change classification compares current and W response. Cross live and disconnected swaps giving quartets. Score all four choices jointly on cases with unchanged current action and reversed optimal decision, separately stale and never. A deterministic observer without live pulses cannot solve a full such quartet. All tests within a seed are dependent.
+
+For each possible action in parallel, accumulate a constant and six pulse-match bits. Process four prior commands by summing command- and position-specific 7×12 linear transitions of this trace. Add learned embeddings of private code and W to that recurrent sum. This constrained additive recurrence is vectorized as F A + X B. No learned nonlinear temporal gate. Shared 12 units per action, 48 in total, without imposed memory or row slots. World head is affine on the pooled state. Six action indicators and one value difference use separate quadratic readouts including linear and constant terms. A bilinear bypass X times F V supplies an additive value term, with full E-U direct interaction basis. Rewrite if total predicted gain exceeds price. All four goal-conditioned payoff differences are trained from reset trials. This unusually informative reward supervision is shared by both networks.
+
+Forecast learner additionally regresses W and all reader one-hot labels except panel row q. Reward-only control disables all forecast and world losses. Paired initialization and batches, role 5. Independent normal entries SD .07, .20, .07, .10, .01 for transition, embeddings, quadratic, world, bypass. Half sum of squared errors per example. Adam with .9/.999 moments, epsilon 1e-8, 2,000 replacement batches of 96, rate .006 through 1,500 then .001. No stopping. First minibatch gradient check at maximum magnitude coordinate of each tensor, centered difference step 1e-5, absolute error <1e-6. Save losses and all final parameters.
+
+An independent E-V style direct reward regression fits keep and write hit scores from the same raw interactions for each goal with ridge 1e-7. Full first-order oracle uses codebook and port identity to complete the withheld permutation slot. Compare current accuracy with symbol copy, prior outputs, swapped port, full history table and a local command/trace table. All full new keys are unseen so back off to training mode. Local keys include a three-pulse port trace unseen on the fit split so zero-count ties select 0. The no-M bound averages maximum conditional mass given W, O, maps and false flag under uniform false addresses. Exact composition and external relabeling can coincide. No requirement to beat them.
+
+## Mechanism
+
+Analyst only, using fit contexts, regress centered final states on centered treatment contrasts of W, private content and four live responses to writes (all fit labels including hidden ones, no choices). Penalty 1e-7. For each role use its three rows D_j and dual columns from the full pseudoinverse, cutoff 1e-8. This estimates its unique additive contribution while protecting other fitted contrasts. Train a separate affine ridge probe for all six roles. Provide the same analyst information to both networks.
+
+Change W, M or one prior row by +1 mod four. Compute true answers again. Replace just that state component by projecting the paired displacement with dual_j D_j, holding all raw bypass inputs fixed. Also reverse the transplant, swap bypass alone (decision-only path, forecast fixed by architecture), replace whole state alone and inject equal-length isotropic displacement instead. Score primary changes on changed targets only. Score both directions on all goal cases with flipped optimal choice. Record agreement on unflipped choices. Test external swap stability. No inference that lack of reverse influence engineered by readout topology is learned directionality.
+
+Remove a component to its training centroid, compare with isotropic random edits at matched norm, and reinsert removed component through the same projection. Reinsertion checks reversibility and can hold algebraically. Count unchanged-answer regressions, corrections, other moves, structurally separate outputs and collision stability. Also evaluate a preregistered diagnostic replacement using the predicted panel alone to minimize +1 collision damage over four possible addresses, first tie. Use category zero for row removal. Before fitting compute oracle scores for this and the categorical centroid tie at 0 on each seed. E-V fixed fallback has only 90.625% uniform preservation. A continuous learned head at the centroid is not forced to output category 0. Preserve the original centroid gate and report both, never substitute the more favorable result. A failure can reflect accidental equality rather than leakage.
+
+## Locked decision rules
+
+Checks 1–13 carry E-U thresholds. Require every role for role tests.
+
+1. W ≥ .99 and W/current jointly ≥ .95 in each false stratum.
+2. Current ≥ .95 and whole panel ≥ .90.
+3. Familiar all seven ≥ .90 and held row ≥ .95.
+4. Rewrite ≥ .95, change accuracy and false collision no-change ≥ .93 each.
+5. New all seven ≥ .90.
+6. Current ≥ .15 above maximum restricted control and no-M bound.
+7. Worst role probe ≥ .95.
+8. Full input edits ≥ .90 all seven, ≥ .95 changed fields jointly (vacuous if none), ≥ .95 changed primary and ≥ .98 stability of all unchanged answers together. Disconnected stability ≥ .99.
+9. Same four edit thresholds for projected transplant.
+10. Changed primary advantage ≥ .40 over matched noise.
+11. Centroid removal primary loss ≥ .30, random minus removal ≥ .25.
+12. Centroid preservation ≥ .95.
+13. Decision accuracy, keep specificity, rewrite sensitivity and both quartet rates ≥ .95 each and mean regret ≤ .01.
+14. Each role ≥ .95 correct both directions on flips, forward advantage over noise ≥ .40, bypass-only donor accuracy on flips ≤ .05 and unchanged decision stability ≥ .98. On flips require centroid choice loss ≥ .30 and random minus removal ≥ .25. Complete four-choice restoration ≥ .99.
+15. Disconnected four-choice stability ≥ .99. Reverse all seven ≥ .90 and centroid reinsertion all seven agreement ≥ .99 per role.
+16. Matched reward network passes 13 and joint exceeds it by ≥ .15 on both-direction flip success for every role. A weak reward fit cannot qualify as a discriminator.
+
+Require 12/16 simultaneous for a candidate. Separately count checks 13 and 14 for both networks and direct sufficiency (13 and ≥ .99 decision accuracy per input edit), each threshold 12/16. No seed selection. Empty contrasts or failed integrity checks must be archived and investigated. If transfer fails, diagnose fit and held-out errors. If mediation fails, compare raw bypass and whole-state swaps with projected ones. If both learners mediate, address equivalence before any confirmation. A positive candidate would still need independent fresh seeds with frozen criteria and controls, plus evidence against simpler surviving explanations. No self/other agency or consciousness claims.

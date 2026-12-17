@@ -1,3 +1,9 @@
+# HCWM 3.45E-W | Source checkpoint, execution pending
+
+[Plan](study345ew/PLAN.md) · [Restart](study345ew/README.md) · [Hashes](study345ew/sources.sha256). This continuation owns E-W while active. Check for overlap, current head and WORKFLOW.md before resuming. Verify all source bytes before execution, preserve failures, publish and verify all outputs before separate replay. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-V | Reproduced, E-W unstarted
 
 [Findings](study345ev/RESULTS.md) · [Replay](study345ev/RUN_LOG.md) · [Proposed E-W](study345ev/NEXT.md) · [E-U](study345eu/RESULTS.md). Level 8 unresolved. E-U joint 0/16. E-V explained both removal scores in all seeds and frozen direct reward extension made zero errors over 75,497,472 utility decisions. Both studies reproduced exactly. No new confirmation. Check concurrent work and WORKFLOW.md before E-W. Publish and verify protocol, code, hashes and restart instructions before execution. Do not repeat completed studies as new evidence.
