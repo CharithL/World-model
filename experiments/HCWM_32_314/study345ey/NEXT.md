@@ -1,0 +1,5 @@
+# Proposed E-Z | Is a single pointer bit sufficient?
+
+Freeze all E-Y fits. The recurrent state never sees private contents. Replace it with one of two fit-only templates selected by the last accepted path inferred by the fitted first-order reward rule. Test original and reversed decisions, all seven answers, new private edits and policy outputs in both arms. Include wrong-template, collapsed template and full state controls. Test whether the orthogonal complement after removing the projected coordinate remains sufficient and whether the projection alone suffices. Distinguish categorical sufficiency from equality of continuous scores. No retraining or selection. Publish and verify exact criteria and code before running.
+
+If a pointer suffices, test fresh episodes in which proposals can no longer be read after writing, including histories with the same pointer but different stored content and independent remapping of the reader. Retain direct first-order memory controls. Restricting the interface alone is not evidence of self-modelling.

@@ -1,3 +1,9 @@
+# HCWM 3.45E-Y | Reproduced, E-Z proposed
+
+[Results](study345ey/RESULTS.md) · [Replay](study345ey/RUN_LOG.md) · [Next](study345ey/NEXT.md). Zero complete passes. Every projected twin forecast transferred but removing the same coordinate caused no forecast loss. Last-accepted-write parser sufficient. Level 8 unresolved. Check overlap and workflow before E-Z. No E-Y refitting.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Y | First complete archive, replay pending
 
 [Fixed source](https://github.com/CharithL/World-model/commit/68d17b10a2e69cbcfc9a4dbf460a753e968768e6) · [Manifest](study345ey/results/manifest.sha256) · [Summary](study345ey/results/summary.json) · [Restart](study345ey/README.md). Zero joint passes. Check 8 failed for every seed. This continuation owns replay while active. Check overlap and workflow. Verify all remote bytes and inputs before separate replay only. Level 8 unresolved.
