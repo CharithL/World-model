@@ -1,3 +1,13 @@
+# HCWM 3.45D | Completed and reproduced
+
+[Scientific findings](study345d/RESULTS.md) · [28 decisions](study345d/results/tests.csv) · [Replay and exact restart](study345d/RUN_LOG.md) · [32 archives](study345d/results/records/) · [Workflow](WORKFLOW.md)
+
+All 40 manifest entries and all 32 uncompressed batches matched between the eight-worker first simulation and six-worker replay. The scoring check was corrected before score recovery and replay. The result remains 11 passed, 17 failed, zero inconclusive. No execution is pending. Check out 0df21a6f899fd7b094a831d24fa7655cad2eeeae for both verified code and reference outputs. Use 34c7b648846a9343a64888f8147f922d0e41aac0 for corrected source without the reference results.
+
+No 3.45E study has started. A possible future study could separately vary practice difficulty and the use of short-term prediction versus long-term reward for assessing a proposed change. Retain the no-removal and fresh-evidence controls. Await the researcher's decision. Publish and verify future code before execution.
+
+## Earlier checkpoints
+
 # HCWM 3.45D | First results and records
 
 [Findings](study345d/RESULTS.md) · [All 28 tests](study345d/results/tests.csv) · [Lossless records](study345d/results/records/) · [First attempt](study345d/attempt1/README.md) · [Workflow](WORKFLOW.md)

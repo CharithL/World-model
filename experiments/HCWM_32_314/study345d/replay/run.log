@@ -1,0 +1,64 @@
+PLAN.md: OK
+README.md: OK
+monitor.hpp: OK
+study.cpp: OK
+score.py: OK
+run.sh: OK
+../study345c/study.cpp: OK
+../study345c/score.py: OK
+../study345c/revision.hpp: OK
+../study345b/world.hpp: OK
+../study345b/learner.hpp: OK
+../study345b/dev/lock.txt: OK
+../requirements.txt: OK
+online_bound 40632
+hidden_pair_5 PASS
+hidden_pair_6 PASS
+hidden_pair_7 PASS
+hidden_pair_8 PASS
+probe_means PASS
+no_evidence PASS
+sliding_window PASS
+clear_history PASS
+fresh_validation_0 PASS
+direction_0 PASS
+protected_0 PASS
+fresh_validation_1 PASS
+direction_1 PASS
+protected_1 PASS
+proposal_started PASS
+contradiction_veto PASS
+future_invariance PASS
+All synthetic checks passed. No confirmation streams used.
+3.45D memory, routing, validation, cooldown and veto PASS
+online_bound_D 40800
+Scoring boundaries PASS
+Lineages 0 to 63
+Lineages 64 to 127
+Lineages 128 to 191
+Lineages 192 to 255
+Lineages 256 to 319
+Lineages 320 to 383
+Lineages 384 to 447
+Lineages 448 to 511
+Lineages 512 to 575
+Lineages 576 to 639
+Lineages 640 to 703
+Lineages 704 to 767
+Lineages 768 to 831
+Lineages 832 to 895
+Lineages 896 to 959
+Lineages 960 to 1023
+      group  n  passed  failed  inconclusive  group_pass
+      Fresh  3       2       1             0       False
+      Value  7       1       6             0       False
+Specificity  5       2       3             0       False
+    Natural  7       5       2             0       False
+ Controlled  4       0       4             0       False
+  Benchmark  2       1       1             0       False
+Full pass: False
+968535d230f2ec920f220920cce829f36f814c877f6d93b8c0d9349625edfbc5  manifest.sha256
+
+real	1m24.382s
+user	6m41.873s
+sys	0m3.529s
