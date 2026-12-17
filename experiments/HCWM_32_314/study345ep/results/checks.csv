@@ -1,0 +1,11 @@
+id,criterion,decision
+1,archive,PASS
+2,training rates,PASS
+3,analytic,PASS
+4,decomposition,PASS
+5,late errors,PASS
+6,point20 errors,PASS
+7,monotonicity,PASS
+8,late seeds,FAIL
+9,early seeds,FAIL
+10,immutable parameters,PASS

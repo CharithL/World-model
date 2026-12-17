@@ -1,3 +1,11 @@
+# HCWM 3.45E-P | First results
+
+Source bfe073c6faec867ede0c2c30cc8b02e383b775bb. Eight of ten descriptive checks passed. At .23, 2,048 of 2,094 errors were late changes. The 12-seed threshold for mean delay was missed (8/16), and no seed reached the opposite early-switch threshold. Level 8 remains unresolved.
+
+[Protocol](study345ep/PLAN.md) · [Manifest](study345ep/results/manifest.sha256) · [Log](study345ep/results.log). Verify all outputs on GitHub before a fresh replay. Keep all decisions and verify the comparison before advancing.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-P | Source checkpoint
 
 Reconstruct all 16 E-O models and locate their switch errors without retraining. Exploratory diagnostic only.
