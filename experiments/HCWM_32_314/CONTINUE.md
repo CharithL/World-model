@@ -1,3 +1,13 @@
+# HCWM 3.45E-T | Complete and reproduced · E-U unstarted
+
+[E-T findings](study345et/RESULTS.md) · [31 decisions](study345et/results/checks.csv) · [Reproduction](study345et/RUN_LOG.md) · [Proposed E-U](study345et/NEXT.md) · [E-S reproduction](study345es/RUN_LOG.md) · [Workflow](WORKFLOW.md)
+
+E-S reproduced byte for byte on two workers, including 16 model archives. E-T source 473613b68526f14a5d5773fa6c3b4cc4bc224124. First E-T archive 16c67d6e66cc0f459102595f6eb566916277ca34. All 38 files, manifest and log reproduced. E-T used only frozen E-S fits. Original memory edits reached 28.42% changed-action accuracy, protected linear scores 36.88%, paired post-tanh directions 39.26%, and preactivation edits 97.89%. The last reproduced donor predictions exactly by the structure of the encoder. Input preservation still failed in every seed. No method passed all causal checks. A simpler reward model remains sufficient. Level 8 remains unresolved.
+
+This manual run is complete. E-U is a proposal only. Check concurrency, scheduling and live GitHub head before any further work. Read the E-T findings and next note. Do not repeat E-R, E-S or E-T as new evidence. Publish and verify the next protocol, code and hashes before running, then publish and verify results before replay. Stop at independently confirmed Level 8.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-T | First archive complete, verify before replay
 
 [Source](https://github.com/CharithL/World-model/commit/473613b68526f14a5d5773fa6c3b4cc4bc224124) · [Checks](study345et/results/checks.csv) · [Summary](study345et/results/summary.csv) · [Manifest](study345et/results/manifest.sha256) · [Reproduction](study345et/README.md)
