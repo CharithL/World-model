@@ -1,4 +1,8 @@
-# HCWM 3.2R–3.45E-G | What can the agent learn about its own errors?
+# HCWM 3.2R–3.45E-H | What can the agent learn about its own errors?
+
+**3.45E-H complete** · [Findings](study345eh/RESULTS.md) · [4 pass, 6 fail](study345eh/results/checks.csv) · [Replay](study345eh/RUN_LOG.md) · [Status](CONTINUE.md)
+
+No persistent-source grid cell met every prospective value and probe-use criterion, so no neural E-I was trained. Level 8 remains unresolved.
 
 **3.45E-G complete** · [Findings](study345eg/RESULTS.md) · [13 pass, 6 fail, 1 inconclusive](study345eg/results/gates.csv) · [Replay](study345eg/RUN_LOG.md) · [Status](CONTINUE.md)
 

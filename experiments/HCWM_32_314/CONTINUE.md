@@ -1,3 +1,13 @@
+# HCWM 3.45E-H | Completed and reproduced
+
+[Findings](study345eh/RESULTS.md) · [Ten decisions](study345eh/results/checks.csv) · [Full grid](study345eh/results/grid.csv) · [Replay](study345eh/RUN_LOG.md) · [Protocol](study345eh/PLAN.md) · [Workflow](WORKFLOW.md)
+
+Source 1e1719fcc9f376b5146a594b52d87ef1eb99c605. First-result archive 6de92020941b31e7e503988881bc96377a2cf0dc. Every output and the console log reproduced byte for byte. No grid cell met the registered three value gaps and 10% to 60% probe-rate bound. Four checks passed and six failed. The decision is STOP_BEFORE_NEURAL_EI. Level 8 remains unresolved.
+
+The closest cell, hazard 1/8 and probe cost 1/8, probed on 18.58% of trials. It beat no probing by 0.02363 and always probing by 0.02815 token per step, but beat memoryless by only 0.02034 against the frozen 0.03 threshold. Do not weaken E-H thresholds or train E-I from this task. A new study may first test delayed or aggregated feedback with a new prospective feasibility analysis and all simple controls retained.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-H | First feasibility run complete
 
 [Protocol](study345eh/PLAN.md) · [Ten decisions](study345eh/results/checks.csv) · [Full grid](study345eh/results/grid.csv) · [First log](study345eh/first.log) · [Manifest](study345eh/results/manifest.sha256) · [Workflow](WORKFLOW.md)
