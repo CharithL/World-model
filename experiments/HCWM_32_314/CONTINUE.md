@@ -1,3 +1,11 @@
+# HCWM 3.45E-N | Source checkpoint
+
+Replace E-M's unobservable switch with interference from actual training of a reader. Audit the incremental value of pre-update evidence over matched public and external information.
+
+[Plan](study345en/PLAN.md) · [Run](study345en/README.md) · [Hashes](study345en/sources.sha256). No code from this study has run at this checkpoint. Verify the head and source bytes first. Publish and verify the initial results before a fresh replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-M | Completed and reproduced
 
 [Findings](study345em/RESULTS.md) · [Reproduction](study345em/RUN_LOG.md) · [Protocol](study345em/PLAN.md)
