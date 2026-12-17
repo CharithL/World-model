@@ -1,0 +1,21 @@
+id,criterion,successes,n,fraction,lower,upper,decision
+1,Active regret <= .03,32,32,1.0,0.8114811535678302,1.0,PASS
+2,Active held-out regret <= .04,32,32,1.0,0.8114811535678302,1.0,PASS
+3,Active optimal-state fraction >= .85,32,32,1.0,0.8114811535678302,1.0,PASS
+4,Active held-out optimal fraction >= .80,32,32,1.0,0.8114811535678302,1.0,PASS
+5,Reward gain over passive >= .15,32,32,1.0,0.8114811535678302,1.0,PASS
+6,Reward gain over content-only >= .15,32,32,1.0,0.8114811535678302,1.0,PASS
+7,Held reward gain over flat table >= .10,32,32,1.0,0.8114811535678302,1.0,PASS
+8,Inverted-signal reward loss >= .15,32,32,1.0,0.8114811535678302,1.0,PASS
+9,Neutralized-signal reward loss >= .15,32,32,1.0,0.8114811535678302,1.0,PASS
+10,Probe rate at cost 1/2 <= .05,18,32,0.5625,0.29184787933077244,0.8086548457229872,INCONCLUSIVE
+11,Probe rate at cost 1/8 within .10 of 9/16,1,32,0.03125,3.908617054237589e-05,0.24829116835129902,FAIL
+12,Probe rate at cost 1/16 within .10 of 15/16,32,32,1.0,0.8114811535678302,1.0,PASS
+13,Source-flip final accuracy >= .90,32,32,1.0,0.8114811535678302,1.0,PASS
+14,Generic causal rule has zero regret,32,32,1.0,0.8114811535678302,1.0,PASS
+15,Active regret within .03 of equality table,32,32,1.0,0.8114811535678302,1.0,PASS
+16,Active reward gain over equality table >= .05,0,32,0.0,0.0,0.18851884643217034,FAIL
+17,Active reward gain over always probe >= .02,32,32,1.0,0.8114811535678302,1.0,PASS
+18,Active reward gain over generic rule >= .05,0,32,0.0,0.0,0.18851884643217034,FAIL
+19,Equality table has positive regret,0,32,0.0,0.0,0.18851884643217034,FAIL
+20,Generic one-bit rule has positive regret,0,32,0.0,0.0,0.18851884643217034,FAIL

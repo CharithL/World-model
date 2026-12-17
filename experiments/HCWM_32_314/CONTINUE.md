@@ -1,3 +1,11 @@
+# HCWM 3.45E-G | First run complete
+
+[Protocol](study345eg/PLAN.md) · [All 20 decisions](study345eg/results/gates.csv) · [Scores](study345eg/results/scores.csv) · [First log](study345eg/first.log) · [Manifest](study345eg/results/manifest.sha256) · [Workflow](WORKFLOW.md)
+
+Source adeb6051074c88ac621e66c41ea90679e97beaf6 preceded execution. Thirteen criteria passed, six failed and one was inconclusive. Active reward was 0.529901 versus the exact generic optimum 0.529994, with 0.000093 token regret. Held-out regret was 0.000072 and paired source-flip final accuracy was 98.33%. Signal inversion and neutralization caused large losses. Price calibration was imperfect: the learner over-probed at cost 1/8 and sometimes at 1/2. The equality table and generic one-bit rule were perfect. Level 8 remains unresolved. Verify every archived output before replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-G | Source checkpoint
 
 [Protocol](study345eg/PLAN.md) · [Reproduction](study345eg/README.md) · [Workflow](WORKFLOW.md)
