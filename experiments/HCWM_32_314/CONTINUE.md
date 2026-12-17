@@ -1,3 +1,9 @@
+# HCWM 3.45E-V | Frozen control audit ready
+
+[Plan](study345ev/PLAN.md) · [Restart](study345ev/README.md) · [Inputs](study345ev/sources.sha256). This continuation owns E-V while active. Check overlap, verify source, E-U archive and live head before execution. Preserve results before replay. No new fits or Level 8 claim.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-U | Reproduced, E-V proposed
 
 [Findings](study345eu/RESULTS.md) · [Replay](study345eu/RUN_LOG.md) · [Next](study345eu/NEXT.md). Joint 0/16, direct reward and recurrent controls sufficient in 16/16. Level 8 unresolved. Check live head, concurrent work and workflow before E-V. No E-U retraining or claim of confirmation.
