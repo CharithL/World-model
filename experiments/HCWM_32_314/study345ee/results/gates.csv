@@ -1,0 +1,21 @@
+id,criterion,successes,n,fraction,lower,upper,decision
+1,Exact anonymous pair selected,32,32,1.0,0.8114811535678302,1.0,PASS
+2,No admission after conditional shuffle,32,32,1.0,0.8114811535678302,1.0,PASS
+3,No admission on aligned memories,32,32,1.0,0.8114811535678302,1.0,PASS
+4,No singleton reaches threshold,32,32,1.0,0.8114811535678302,1.0,PASS
+5,Selected action accuracy >= .90,32,32,1.0,0.8114811535678302,1.0,PASS
+6,Selected held-out accuracy >= .80,32,32,1.0,0.8114811535678302,1.0,PASS
+7,Selected held-out regret <= .05,32,32,1.0,0.8114811535678302,1.0,PASS
+8,Accuracy gain over locked >= .20,32,32,1.0,0.8114811535678302,1.0,PASS
+9,Accuracy gain over random >= .20,31,32,0.96875,0.7517088316487015,0.9999609138294576,PASS
+10,Memory-edit accuracy >= .80,32,32,1.0,0.8114811535678302,1.0,PASS
+11,World-edit accuracy >= .80,32,32,1.0,0.8114811535678302,1.0,PASS
+12,Rekey and nuisance changes <= .05,32,32,1.0,0.8114811535678302,1.0,PASS
+13,Factor held-out accuracy >= .95,32,32,1.0,0.8114811535678302,1.0,PASS
+14,Factor held-out regret <= .01,32,32,1.0,0.8114811535678302,1.0,PASS
+15,Selected held-out within .05 of factor,32,32,1.0,0.8114811535678302,1.0,PASS
+16,Selected held-out gain over direct table >= .10,32,32,1.0,0.8114811535678302,1.0,PASS
+17,Selected held-out gain over full-channel RNN >= .05,0,32,0.0,0.0,0.18851884643217034,FAIL
+18,Selected held-out gain over factor >= .05,0,32,0.0,0.0,0.18851884643217034,FAIL
+19,Some raw and residual candidate scores differ,0,32,0.0,0.0,0.18851884643217034,FAIL
+20,Copy rule incurs positive held-out regret,0,32,0.0,0.0,0.18851884643217034,FAIL

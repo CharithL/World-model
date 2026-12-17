@@ -1,3 +1,11 @@
+# HCWM 3.45E-E | Corrected first run complete
+
+[Protocol](study345ee/PLAN.md) · [All 20 decisions](study345ee/results/gates.csv) · [First log](study345ee/first.log) · [Manifest](study345ee/results/manifest.sha256) · [Preserved failed run](study345ee/FAILED.md) · [Workflow](WORKFLOW.md)
+
+Corrected source 9bc44a67a63dedd05438e7cab46ce13b65b27e2c preceded execution. All 32 fresh seeds completed. Sixteen criteria passed and four failed. The selected network found the exact pair in all seeds, averaged 99.90% held-out action accuracy and 0.000251 token held-out regret. The factor model and privileged copy rule were perfect, the full-channel network was statistically equivalent, and raw reward reproduced the residual ranking. Level 8 remains unresolved. Verify every archived output and remote branch head before a separate replay. Do not advance before recording replay and interpretation.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-E | Corrected source checkpoint
 
 [Failure record](study345ee/FAILED.md) · [Protocol](study345ee/PLAN.md) · [Reproduction](study345ee/README.md) · [Workflow](WORKFLOW.md)

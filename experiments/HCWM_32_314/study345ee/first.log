@@ -1,0 +1,99 @@
+PLAN.md: OK
+README.md: OK
+qnet.py: OK
+study.py: OK
+score.py: OK
+run.py: OK
+run.sh: OK
+python 3.12.16 numpy 2.3.5 scipy 1.17.0
+gradient check passed
+completed 200
+completed 201
+completed 202
+completed 203
+completed 204
+completed 205
+completed 206
+completed 207
+completed 208
+completed 209
+completed 210
+completed 211
+completed 212
+completed 213
+completed 214
+completed 215
+completed 216
+completed 217
+completed 218
+completed 219
+completed 220
+completed 221
+completed 222
+completed 223
+completed 224
+completed 225
+completed 226
+completed 227
+completed 228
+completed 229
+completed 230
+completed 231
+1 PASS 32 / 32 Exact anonymous pair selected
+2 PASS 32 / 32 No admission after conditional shuffle
+3 PASS 32 / 32 No admission on aligned memories
+4 PASS 32 / 32 No singleton reaches threshold
+5 PASS 32 / 32 Selected action accuracy >= .90
+6 PASS 32 / 32 Selected held-out accuracy >= .80
+7 PASS 32 / 32 Selected held-out regret <= .05
+8 PASS 32 / 32 Accuracy gain over locked >= .20
+9 PASS 31 / 32 Accuracy gain over random >= .20
+10 PASS 32 / 32 Memory-edit accuracy >= .80
+11 PASS 32 / 32 World-edit accuracy >= .80
+12 PASS 32 / 32 Rekey and nuisance changes <= .05
+13 PASS 32 / 32 Factor held-out accuracy >= .95
+14 PASS 32 / 32 Factor held-out regret <= .01
+15 PASS 32 / 32 Selected held-out within .05 of factor
+16 PASS 32 / 32 Selected held-out gain over direct table >= .10
+17 FAIL 0 / 32 Selected held-out gain over full-channel RNN >= .05
+18 FAIL 0 / 32 Selected held-out gain over factor >= .05
+19 FAIL 0 / 32 Some raw and residual candidate scores differ
+20 FAIL 0 / 32 Copy rule incurs positive held-out regret
+files 37 manifest d48e9872ca974e01c343823f643e0627a16ccb83bb7050d6c3c5c1484d6e899e
+candidates.csv: OK
+gates.csv: OK
+scores.csv: OK
+selection.csv: OK
+summary.csv: OK
+weights/seed200.csv: OK
+weights/seed201.csv: OK
+weights/seed202.csv: OK
+weights/seed203.csv: OK
+weights/seed204.csv: OK
+weights/seed205.csv: OK
+weights/seed206.csv: OK
+weights/seed207.csv: OK
+weights/seed208.csv: OK
+weights/seed209.csv: OK
+weights/seed210.csv: OK
+weights/seed211.csv: OK
+weights/seed212.csv: OK
+weights/seed213.csv: OK
+weights/seed214.csv: OK
+weights/seed215.csv: OK
+weights/seed216.csv: OK
+weights/seed217.csv: OK
+weights/seed218.csv: OK
+weights/seed219.csv: OK
+weights/seed220.csv: OK
+weights/seed221.csv: OK
+weights/seed222.csv: OK
+weights/seed223.csv: OK
+weights/seed224.csv: OK
+weights/seed225.csv: OK
+weights/seed226.csv: OK
+weights/seed227.csv: OK
+weights/seed228.csv: OK
+weights/seed229.csv: OK
+weights/seed230.csv: OK
+weights/seed231.csv: OK
