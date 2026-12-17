@@ -1,3 +1,9 @@
+# HCWM 3.45E-Y | Source checkpoint, execution pending
+
+[Plan](study345ey/PLAN.md) · [Restart](study345ey/README.md) · [Hashes](study345ey/sources.sha256). This continuation owns E-Y while active. Check for overlap, current head and WORKFLOW.md before resuming. Verify all source bytes before execution, preserve failures, publish and verify all outputs before separate replay. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-X | Reproduced, E-Y unstarted
 
 [Findings](study345ex/RESULTS.md) · [Replay](study345ex/RUN_LOG.md) · [Next](study345ex/NEXT.md) · [E-W](study345ew/RESULTS.md). E-W joint 0/16. E-X shared contribution 15/16 for joint training, 9/16 for reward only. Neither path alone met the across-seed criterion. Level 8 unresolved. No stage running from this continuation. Check live head, concurrency and workflow before E-Y. Publish and verify before execution and before replay. No E-W or E-X reruns as fresh confirmation.
