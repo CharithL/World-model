@@ -1,3 +1,9 @@
+# HCWM 3.45E-U | Source checkpoint, execution pending
+
+[Plan](study345eu/PLAN.md) · [Restart](study345eu/README.md) · [Hashes](study345eu/sources.sha256). Level 8 unresolved. This continuation owns E-U while active. Check concurrent work and WORKFLOW.md before resuming. Verify remote head and all source bytes, execute only if no first archive, publish and verify all results before separate replay.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-T | Complete and reproduced · E-U unstarted
 
 [E-T findings](study345et/RESULTS.md) · [31 decisions](study345et/results/checks.csv) · [Reproduction](study345et/RUN_LOG.md) · [Proposed E-U](study345et/NEXT.md) · [E-S reproduction](study345es/RUN_LOG.md) · [Workflow](WORKFLOW.md)
