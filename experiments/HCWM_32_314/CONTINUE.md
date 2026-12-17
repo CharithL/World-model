@@ -1,3 +1,13 @@
+# HCWM 3.45E-S | Reproduced, E-T pending
+
+[Findings](study345es/RESULTS.md) · [Run log](study345es/RUN_LOG.md) · [First archive](https://github.com/CharithL/World-model/commit/28232bf4593dce066a0d24136d95f076515c10f4) · [Decisions](study345es/results/decisions.csv)
+
+All 39 output hashes, manifest and log matched on a fresh two-worker replay. All 16 seeds passed prediction checks 1–7 and none passed all twelve. The reward learner was sufficient. Level 8 remains unresolved.
+
+E-T is next. Investigate whether decoder overlap, the choice of edit direction or behavioral errors explain the failure on frozen E-S models. Check for concurrent work and verify this record before publishing the E-T protocol and code. Follow [WORKFLOW.md](WORKFLOW.md). No fresh training or confirmation is implied.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-S | First archive, replay pending
 
 [Source](https://github.com/CharithL/World-model/commit/44d1a7bbee450fc7d8fb44b1129962b05037ce8f) · [Checks](study345es/results/checks.csv) · [Per-seed values](study345es/results/metrics.csv) · [Interventions](study345es/results/interventions.csv) · [Manifest](study345es/results/manifest.sha256) · [First log](study345es/results.log)
