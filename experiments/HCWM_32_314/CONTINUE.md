@@ -1,3 +1,9 @@
+# HCWM 3.45E-A | Source checkpoint
+
+[Prospective design](study345ea/PLAN.md) · [Exact runner](study345ea/README.md) · [Input hashes](study345ea/sources.sha256) · [Workflow](WORKFLOW.md)
+
+The research question is now whether false-memory behavior and selective causal effects distinguish a representation of memory from ordinary copying. Verify the published files on hcwm-23 before execution. Run the deterministic analysis with hash seed 0. Preserve all output and failures. Once results are on GitHub and verified, replay in a fresh directory with hash seed 731. Record the comparison. No neural training or subsequent stage is authorized by this plan.
+
 # HCWM 3.45D | Completed and reproduced
 
 [Scientific findings](study345d/RESULTS.md) · [28 decisions](study345d/results/tests.csv) · [Replay and exact restart](study345d/RUN_LOG.md) · [32 archives](study345d/results/records/) · [Workflow](WORKFLOW.md)
