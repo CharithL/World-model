@@ -1,3 +1,9 @@
+# HCWM 3.45E-Z | Source ready
+
+[Plan](study345ez/PLAN.md) · [Inputs](study345ez/sources.sha256) · [Restart](study345ez/README.md). This continuation owns E-Z while active. Check concurrent work and workflow. Verify all sources and E-Y archive before execution, save and verify first results before replay. Level 8 unresolved.
+
+## Earlier checkpoints
+
 # HCWM 3.45E-Y | Reproduced, E-Z proposed
 
 [Results](study345ey/RESULTS.md) · [Replay](study345ey/RUN_LOG.md) · [Next](study345ey/NEXT.md). Zero complete passes. Every projected twin forecast transferred but removing the same coordinate caused no forecast loss. Last-accepted-write parser sufficient. Level 8 unresolved. Check overlap and workflow before E-Z. No E-Y refitting.
